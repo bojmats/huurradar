@@ -1,73 +1,232 @@
 # ============================================================
-#  Handmatige lijst nieuwbouwprojecten (huur) in je gebieden
-#  Deze komen naast de automatisch gevonden projecten (Vesteda, Woonstad)
-#  in het tabblad "Nieuwbouw". Voeg gerust projecten toe of pas de status aan.
+#  Kansen om te huren in je gebieden (handmatige lijst)
+#  Komt samen met de automatisch gevonden projecten (Vesteda, Woonstad) in het
+#  tabblad "Nieuwbouw & kansen". Voeg gerust toe of pas de status aan.
 #
-#  status: In planning | In aanbouw | Binnenkort in verhuur | In verhuur | Opgeleverd
+#  categorie: Nieuwbouw | Transformatie & sloop/nieuwbouw | Student & jongeren |
+#             Tijdelijk & flex | Inschrijven bij verhuurder
+#  status:    In planning | In aanbouw | Binnenkort in verhuur | In verhuur | Opgeleverd | Doorlopend
+#  Laatst nagelopen: 30 november 2026
 # ============================================================
 projecten:
+  # ---------------- Rotterdam ----------------
   - naam: Nieuw Kralingen (deelplannen F en Q)
     plaats: Rotterdam
     wijk: Kralingen-Crooswijk
+    categorie: Nieuwbouw
     status: In planning
     type: Nog niet bekend
     link: https://www.rotterdam.nl/media/7471
-    notitie: Nieuwbouw-appartementen aan de Gijs van Wijkstraat en Johanna van Muijlwijkstraat. Plannen besproken bij de commissie omgevingskwaliteit (april 2026), nog in conceptfase.
+    notitie: Nieuwbouw-appartementen aan de Gijs van Wijkstraat en Johanna van Muijlwijkstraat. Plannen zijn besproken bij de commissie omgevingskwaliteit, nog in conceptfase.
 
   - naam: Prinsendock
     plaats: Rotterdam
     wijk: "'s-Gravenland (Kralingen)"
+    categorie: Nieuwbouw
     status: In verhuur
     type: Vrije sector (gemeubileerd, short stay)
     prijs: "vanaf ca. € 2.400"
     link: https://www.funda.nl/detail/huur/rotterdam/appartement-s-gravenweg-659-k/89605005/
-    notitie: Nieuw complex aan de 's-Gravenweg, vooral gemeubileerde short-stay appartementen. Boven je budget.
+    notitie: Nieuw complex aan de 's-Gravenweg met vooral gemeubileerde short-stay appartementen. Boven je budget.
 
   - naam: Buitenhuys Kralingen
     plaats: Rotterdam
     wijk: Kralingen-Oost
+    categorie: Nieuwbouw
     status: In verhuur
     type: Vrije sector
     prijs: "vanaf ca. € 1.295"
     link: https://www.funda.nl/en/detail/huur/rotterdam/appartement-louise-de-colignylaan-438/89601759/
-    notitie: Complex aan de Louise de Colignylaan met 2- en 3-kamerwoningen (ca. 50-111 m²) en gedeelde voorzieningen. Komen regelmatig vrij.
+    notitie: Complex aan de Louise de Colignylaan met 2- en 3-kamerwoningen. Woningen komen regelmatig vrij.
+
+  - naam: De Kralen (Van de Leckestraat / Gerdesiaweg)
+    plaats: Rotterdam
+    wijk: Kralingen-West
+    categorie: Transformatie & sloop/nieuwbouw
+    status: In aanbouw
+    type: Sociale huur (148) + mogelijk betaalbare koop (59)
+    link: https://wrf-prod-app-cms.azurewebsites.net/media/bqtfguch/202512_def_wr_1023_nieuwsbrief_lvds_web_3.pdf
+    notitie: Woonstad sloopt en bouwt 207 nieuwe woningen; de sloop is afgerond (nieuwsbrief december 2025). Sociale huur gaat via Woonnet Rijnmond.
+
+  - naam: Hoofdweg 256-260 (Alexanderknoop)
+    plaats: Rotterdam
+    wijk: Prins Alexander
+    categorie: Transformatie & sloop/nieuwbouw
+    status: In planning
+    type: Appartementen + studentenwoningen
+    link: https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0599.BP2190Hfdw256260-va01/vb_NL.IMRO.0599.BP2190Hfdw256260-va01.pdf
+    notitie: Kantoorpanden bij station Alexander worden herontwikkeld tot twee gebouwen met appartementen, kantoren en studentenwoningen.
+
+  - naam: Studentenwoningen Hoofdweg (DUWO)
+    plaats: Rotterdam
+    wijk: Prins Alexander
+    categorie: Student & jongeren
+    status: In planning
+    type: Studentenhuisvesting (286 woningen)
+    link: https://www.erasmusmagazine.nl/en/?p=168591
+    notitie: De gemeente bouwt 286 studentenwoningen bij station Alexander, met gedeelde woonkamer, wasserette en binnentuin. DUWO is de beoogde verhuurder. Interessant zolang je student bent.
+
+  - naam: Prins Alexanderplein 25
+    plaats: Rotterdam
+    wijk: Prins Alexander
+    categorie: Transformatie & sloop/nieuwbouw
+    status: In planning
+    type: Studentenwoningen
+    link: https://zoek.officielebekendmakingen.nl/gmb-2026-2644.pdf
+    notitie: Aanvraag (januari 2026) om een bestaand kantoorpand om te bouwen tot studentenwoningen.
+
+  - naam: Zomerhofkwartier (ZOHO)
+    plaats: Rotterdam
+    wijk: Agniesebuurt (Noord)
+    categorie: Nieuwbouw
+    status: In planning
+    type: Nog niet bekend
+    link: https://zoek.officielebekendmakingen.nl/gmb-2026-327594.pdf
+    notitie: Gebiedsontwikkeling aan het toekomstige Hofbogenpark; de omgevingsvergunning is in juli 2026 gewijzigd. Hou de verhuur in de gaten.
 
   - naam: Finesse / Common Green Nesselande
     plaats: Rotterdam
     wijk: Nesselande
+    categorie: Nieuwbouw
     status: Status onbekend, check de link
     type: Sociale huur / Vrije sector
     link: https://www.woonstadrotterdam.nl/themas/nieuwbouw
-    notitie: Woonstad-project met 3 woontorens aan de Wollefoppenweg / Siciliëboulevard. 54 driekamerwoningen in de vrije sector en 62 sociale huurwoningen. De bouw stond gepland vanaf 2022.
+    notitie: Woonstad-project met 54 driekamerwoningen in de vrije sector en 62 sociale huurwoningen.
 
+  - naam: StartR flexwoningen (o.a. Nesselande)
+    plaats: Rotterdam
+    wijk: Nesselande en andere locaties
+    categorie: Tijdelijk & flex
+    status: Doorlopend
+    type: Flexwoningen voor starters (via Woonnet Rijnmond)
+    link: https://www.rotterdam.nl/startr
+    notitie: Rotterdam wil 2.000 betaalbare flexwoningen bouwen voor starters en herstarters; StartR Nesselande is een van de eerste locaties. Verhuur via Woonnet Rijnmond, contracten voor studenten 5 jaar, anderen max 2 jaar.
+
+  - naam: Woonstad nieuwbouw-lotingen (vrije sector)
+    plaats: Rotterdam
+    wijk: Diverse wijken
+    categorie: Inschrijven bij verhuurder
+    status: Doorlopend
+    type: Vrije sector
+    link: https://www.woonstadrotterdam.nl/nieuwsbrief/aanbod-vrije-sector/
+    notitie: Woonstad verloot vrije-sectorwoningen in nieuwbouwprojecten via een notaris. Met hun nieuwsbrief hoor je het als eerste.
+
+  - naam: NMG Wonen (Prinsenland)
+    plaats: Rotterdam
+    wijk: Prinsenland
+    categorie: Inschrijven bij verhuurder
+    status: Doorlopend
+    type: Vrije sector (ca. € 1.500)
+    link: https://www.nmgwonen.nl/huur
+    notitie: Verhuurt 3-kamerwoningen in Prinsenland rond € 1.500 die snel weg zijn. Gratis inschrijven, daarna kun je reageren.
+
+  - naam: Livable (tijdelijke huur / antikraak)
+    plaats: Rotterdam
+    wijk: Diverse wijken
+    categorie: Tijdelijk & flex
+    status: Doorlopend
+    type: Tijdelijk (leegstandwet / bruikleen)
+    link: https://www.pararius.com/real-estate-agents/rotterdam/livable
+    notitie: Tijdelijke woonruimte voor weinig geld, met korte opzegtermijn (3 maanden huur, 28 dagen bruikleen). Gratis inschrijven.
+
+  - naam: Alvast (tijdelijke huur bij sloop/renovatie)
+    plaats: Rotterdam
+    wijk: Zuid-Holland
+    categorie: Tijdelijk & flex
+    status: Doorlopend
+    type: Tijdelijk
+    link: https://alvast.nl/aanbod/
+    notitie: Verhuurt woningen tijdelijk tot sloop of grote renovatie; hoofdkantoor in Rotterdam. Nu geen aanbod in je regio. Schrijf je in voor de nieuwsbrief.
+
+  # ---------------- Zoetermeer ----------------
   - naam: Engelandlaan 270
     plaats: Zoetermeer
     wijk: Engelse buurt (Centrum)
+    categorie: Nieuwbouw
     status: In verhuur
     type: Vrije sector / Middenhuur
     link: https://www.huurwoningen.nl/in/zoetermeer/
-    notitie: Nieuw complex in het centrum. Op Huurwoningen.nl en Pararius staan veel woningen met postcode 2711 DZ uit dit project. Die staan ook al in je gewone overzicht.
+    notitie: Nieuw complex in het centrum; veel studio's met postcode 2711 DZ staan ook in je gewone overzicht.
 
   - naam: SAM (Italiëlaan)
     plaats: Zoetermeer
     wijk: Centrum-Oost
+    categorie: Nieuwbouw
     status: In verhuur
     type: Sociale huur / Middenhuur / Vrije sector
     link: https://www.funda.nl/en/detail/huur/zoetermeer/appartement-italielaan-29-3/43136749
-    notitie: Nieuwbouw met studio's tot 4-kamerappartementen in alle huursegmenten.
+    notitie: Toren met 201 huurappartementen, bouwjaar 2026, in alle huursegmenten.
 
-  - naam: Lavendel (Zuidplaspolder)
-    plaats: Zevenhuizen
-    wijk: Zuidplaspolder
+  - naam: Hart van 079 (Westwaarts)
+    plaats: Zoetermeer
+    wijk: Centrum-Midden
+    categorie: Nieuwbouw
     status: In verhuur
-    type: Sociale huur / Middenhuur
-    link: https://www.funda.nl/detail/huur/zevenhuizen-zh/appartement-lavendel-1/44493107/
-    notitie: Nieuwbouwproject waarbij doorstromers met een grote sociale huurwoning in Zevenhuizen of Zuidplas voorrang krijgen.
+    type: Vrije sector
+    link: https://www.funda.nl/en/huur/zoetermeer/huurcomplex-42529694-hart-van-079
+    notitie: 66 turn-key huurappartementen in het centrum. Een 83 m²-woning was in maart 2026 binnen 2 weken verhuurd voor € 1.595, dus snel reageren.
+
+  - naam: Zalkerbos (Meerzicht)
+    plaats: Zoetermeer
+    wijk: Meerzicht
+    categorie: Nieuwbouw
+    status: Opgeleverd
+    type: Huur via VDP Vastgoed
+    link: https://en.zoetermeer.nl/zalkerbos
+    notitie: Nieuw complex, sleutels in april 2026. Verhuur via VDPVastgoed.nl; daar komen vrijkomende woningen.
+
+  - naam: Roggeakker en Van Aalstlaan (Vidomes)
+    plaats: Zoetermeer
+    wijk: Diverse
+    categorie: Nieuwbouw
+    status: In planning
+    type: Sociale huur (ca. 173), o.a. voor starters en jongeren
+    link: https://en.zoetermeer.nl/nieuwe-stap-voor-173-sociale-huurwoningen-aan-roggeakker-en-van-aalstlaan
+    notitie: Afspraken getekend tussen gemeente en Vidomes. Sociale huur in Zoetermeer gaat via Woonnet Haaglanden (aparte inschrijving).
+
+  - naam: Tijdelijke woonvoorziening Orfeoschouw
+    plaats: Zoetermeer
+    wijk: Oosterheem
+    categorie: Tijdelijk & flex
+    status: In aanbouw
+    type: Tijdelijke woonruimte (40 appartementen)
+    link: https://en.zoetermeer.nl/tijdelijke-woonvoorziening-orfeoschouw-en-boerhaavelaan
+    notitie: 40 appartementen, waarvan de gemeente er 20 verhuurt. Bewoners kunnen er naar verwachting in december 2026 in.
+
+  # ---------------- Gouda ----------------
+  - naam: 1828 Gouda (Spoorzone)
+    plaats: Gouda
+    wijk: Spoorzone (Burgemeester Jamessingel)
+    categorie: Student & jongeren
+    status: In verhuur
+    type: Sociale huur (217) + middenhuur (30), 18-28 jaar
+    link: https://stedenbouw.nl/en/?p=36491
+    notitie: 247 appartementen voor jongeren van 18 tot 28 met eigen keuken en badkamer en gedeelde ruimtes. Contract voor 5 jaar.
 
   - naam: Westergouwe – woontoren bij Voorzieningencluster
     plaats: Gouda
     wijk: Westergouwe
+    categorie: Nieuwbouw
     status: In aanbouw
     type: Nog niet bekend
     link: https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/302203/documenten/9716310/content
-    notitie: Gemeente Gouda bouwt in nieuwbouwwijk Westergouwe een voorzieningencluster met een woontoren (gegund in 2023). Hou de verhuur in de gaten.
+    notitie: Woontoren in nieuwbouwwijk Westergouwe. Hou de verhuur in de gaten.
+
+  # ---------------- Zuidplas ----------------
+  - naam: Lavendel (Zuidplaspolder)
+    plaats: Zevenhuizen
+    wijk: Zuidplaspolder
+    categorie: Nieuwbouw
+    status: In verhuur
+    type: Sociale huur / Middenhuur
+    link: https://www.funda.nl/detail/huur/zevenhuizen-zh/appartement-lavendel-1/44493107/
+    notitie: Nieuwbouw, voorrang voor doorstromers uit Zevenhuizen/Zuidplas.
+
+  - naam: "'s-Gravenweg 224b – woningen voor jongeren"
+    plaats: Nieuwerkerk aan den IJssel
+    wijk: "'s-Gravenweg"
+    categorie: Student & jongeren
+    status: In planning
+    type: Jongerenhuisvesting
+    link: https://zoek.officielebekendmakingen.nl/gmb-2026-35572.pdf
+    notitie: De gemeente Zuidplas heeft in januari 2026 een overeenkomst gesloten voor woningen voor jongeren op dit perceel.

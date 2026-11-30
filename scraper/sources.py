@@ -337,9 +337,23 @@ def in_area(project: dict, gebied: dict | None, cfg: dict) -> bool:
     return (project.get("city") or "").lower() == gebied["naam"].lower() or gebied["naam"].lower() in hay
 
 
+def _categorie(p: dict) -> str:
+    t = f"{p.get('name') or ''} {p.get('text') or ''}".lower()
+    if "flex" in t or "tijdelijk" in t:
+        return "Tijdelijk & flex"
+    if "student" in t or "jongeren" in t:
+        return "Student & jongeren"
+    if "sloop" in t or "transformatie" in t or "renovatie" in t:
+        return "Transformatie & sloop/nieuwbouw"
+    if str(p.get("status", "")).startswith("Complex"):
+        return "Inschrijven bij verhuurder"
+    return "Nieuwbouw"
+
+
 def add_project(p: dict, gebied: dict | None, cfg: dict) -> None:
     if not in_area(p, gebied, cfg):
         return
+    p.setdefault("categorie", _categorie(p))
     p["area"] = gebied["naam"]
     NIEUWBOUW.setdefault(p["id"], p)
 
@@ -552,3 +566,111 @@ EXTRA_SCRAPERS.update({
     "kamernet": scrape_kamernet,
     "ikwilhuren": scrape_ikwilhuren,
 })
+
+
+# ------------------------------------------------------------------ Stadswonen Rotterdam (studenten & jongeren t/m 27)
+
+STADSWONEN_API = "https://wrf-prod-app-api-gateway.azurewebsites.net/api/stadswonen/search/nl/aanbod"
+
+
+def _stadswonen_all() -> list[dict]:
+    if "stadswonen" in _CACHE:
+        return _CACHE["stadswonen"]
+    items = []
+    for page in range(1, 11):
+        q = f"filter:(),list:(page:{page},sort:default,type:list)"
+        try:
+            r = core.http.get(STADSWONEN_API, params={"qson": q, "size": 50},
+                              headers={**core.HEADERS, "Accept": "application/json", "Origin": "https://www.stadswonenrotterdam.nl"},
+                              timeout=30, **core.IMPERSONATE)
+            data = r.json() if r.status_code == 200 else None
+        except Exception as e:
+            core.log(f"   ! stadswonen: {e}")
+            data = None
+        if not data or not data.get("items"):
+            break
+        SOURCE_OK.add("stadswonen")
+        items += data["items"]
+        if len(data["items"]) < 50:
+            break
+    _CACHE["stadswonen"] = items
+    return items
+
+
+def scrape_stadswonen(gebied: dict, cfg: dict) -> list[dict]:
+    if gebied["slug"] != "rotterdam":
+        return []
+    out = []
+    for x in _stadswonen_all():
+        typ = (x.get("objectType") or "Woonruimte")
+        if typ.lower() == "kamer" and not cfg.get("kamers", False):
+            continue
+        url = f"https://www.stadswonenrotterdam.nl/aanbod/{x.get('url') or x.get('id')}"
+        doel = "/".join(x.get("target") or []) or "jongeren"
+        voorw = f"{doel}, {x.get('ageMin', 17)}-{x.get('ageMax', 27)} jaar" + (
+            f", max inkomen € {int(x['incomeMax']):,}".replace(",", ".") if x.get("incomeMax") else "")
+        price = (x.get("price") or 0) + (x.get("serviceCosts") or 0)
+        l = _listing("stadswonen", url, f"{typ} {(x.get('name') or '').strip()}", price or None,
+                     f"Rotterdam ({x.get('district') or x.get('region') or ''})", wijk=x.get("district"),
+                     rooms=x.get("rooms") or None, surface=x.get("surface"), image=(x.get("image") or {}).get("url"),
+                     extra=f"{voorw}. Reageren t/m {x.get('until', '')}. Beschikbaar {x.get('available', '')}. Complex {x.get('complexName', '')}",
+                     segment="student/jongeren")
+        l["lat"], l["lng"] = x.get("latitude"), x.get("longitude")
+        out.append(l)
+    return out
+
+
+# ------------------------------------------------------------------ Ad Hoc (tijdelijke huur / antikraak)
+
+def _adhoc_all() -> list[dict]:
+    if "adhoc" in _CACHE:
+        return _CACHE["adhoc"]
+    _CACHE["adhoc"] = []
+    html = core.fetch("https://www.adhocbeheer.nl/aanbod/")
+    if not html:
+        return []
+    SOURCE_OK.add("adhoc")
+    out = []
+    for c in BeautifulSoup(html, "html.parser").select("article.wpgb-card"):
+        title = core.text_of(c.select_one("h3"))
+        soort = core.text_of(c.select_one(".wpgb-block-5"))
+        if not title.lower().startswith("woonruimte") or "woonruimte" not in soort.lower():
+            continue
+        a = c.select_one("a.wpgb-card-layer-link[href], a.wpgb-card-thumb-link[href]")
+        if not a:
+            continue
+        txt = core.text_of(c)
+        img = c.select_one(".wpgb-card-thumb-wrap img")
+        sm = re.search(r"([\d.]+)\s*m2", txt)
+        l = _listing("adhoc", a["href"], f"{title} – {soort}", None, title.split(" in ", 1)[-1],
+                     surface=int(float(sm.group(1))) if sm else None, image=img.get("src") if img else None,
+                     extra=f"{soort}. Tijdelijk: korte opzegtermijn.", segment="tijdelijk")
+        l["city"] = title.split(" in ", 1)[-1].strip()
+        out.append(l)
+    _CACHE["adhoc"] = out
+    return out
+
+
+def scrape_adhoc(gebied: dict, cfg: dict) -> list[dict]:
+    out = []
+    for l in _adhoc_all():
+        if l["city"].lower() != gebied["naam"].lower():
+            continue
+        l = dict(l)
+        if gebied.get("postcodes"):  # Rotterdam: adres staat alleen op de detailpagina
+            old = EXISTING.get(l["id"])
+            if old and old.get("postcode"):
+                l["postcode"] = old["postcode"]
+            else:
+                html = core.fetch(l["url"])
+                if html:
+                    t = core.text_of(BeautifulSoup(html, "html.parser"))
+                    l["postcode"] = core.find_postcode(t)
+                    pm = re.search(r"€\s?([\d.,]+)", t)
+                    if pm:
+                        l["price"] = core.parse_int(pm.group(1).split(",")[0])
+        out.append(l)
+    return out
+
+
+EXTRA_SCRAPERS.update({"stadswonen": scrape_stadswonen, "adhoc": scrape_adhoc})

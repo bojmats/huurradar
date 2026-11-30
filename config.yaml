@@ -31,6 +31,8 @@ bronnen:
   househunting: true
   kamernet: true
   ikwilhuren: true     # MVGM (ikwilhuren.nu)
+  stadswonen: true     # Stadswonen Rotterdam: studenten en jongeren t/m 27 jaar
+  adhoc: true          # Ad Hoc: tijdelijke huur en antikraak
 
 # Deze sites blokkeren de servers van GitHub. Ze worden alleen opgehaald door de scan op je eigen Mac
 # (zie lokaal/README.md). GitHub slaat ze over.
@@ -122,7 +124,7 @@ nieuwbouw_extra_trefwoorden:
 nieuwbouw_kaartvakken:
   rotterdam:
     - [51.925, 4.455, 51.950, 4.495]   # Rotterdam Noord
-    - [51.912, 4.495, 51.940, 4.545]   # Kralingen
+    - [51.903, 4.495, 51.940, 4.545]   # Kralingen (incl. De Esch)
     - [51.940, 4.520, 51.990, 4.620]   # Prins Alexander, Ommoord, Zevenkamp, Nesselande
-    - [51.905, 4.462, 51.927, 4.500]   # Centrum
-    - [51.900, 4.405, 51.930, 4.462]   # Delfshaven / West
+    - [51.910, 4.462, 51.927, 4.500]   # Centrum (tot de Maas)
+    - [51.903, 4.405, 51.930, 4.462]   # Delfshaven / West

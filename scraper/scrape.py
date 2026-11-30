@@ -360,7 +360,7 @@ def write_nieuwbouw(cfg: dict, sources, stamp: str) -> None:
             projects[pid] = {"id": pid, "source": "handmatig", "name": p["naam"], "city": p.get("plaats"),
                              "wijk": p.get("wijk"), "area": p.get("plaats"), "url": p.get("link"), "status": p.get("status"),
                              "segment": p.get("type"), "price": p.get("prijs", ""), "text": p.get("notitie", ""),
-                             "image": p.get("foto")}
+                             "image": p.get("foto"), "categorie": p.get("categorie") or "Nieuwbouw"}
     old = {}
     if NIEUWBOUW_PATH.exists():
         try:
