@@ -1,0 +1,39 @@
+[
+ {
+  "i": 0,
+  "url": "https://zoeken.schepvastgoedmanagers.nl/",
+  "final": "https://zoeken.schepvastgoedmanagers.nl/",
+  "status": 200,
+  "bytes": 301976,
+  "xhr": 10
+ },
+ {
+  "i": 1,
+  "url": "https://www.rebogroep.nl/particulier/huren",
+  "final": "https://www.rebogroep.nl/particulier/huren",
+  "status": 429,
+  "bytes": 19911,
+  "xhr": 2
+ },
+ {
+  "i": 2,
+  "url": "https://asrrealassets.nl/huren-en-erfpachten/woningen",
+  "final": "https://asrrealassets.nl/huren-en-erfpachten/woningen",
+  "status": 200,
+  "bytes": 326744,
+  "xhr": 9
+ },
+ {
+  "i": 3,
+  "url": "https://holland2stay.com/residences.html",
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://holland2stay.com/residences.html\", waiting until \"networkidle\"\n"
+ },
+ {
+  "i": 4,
+  "url": "https://www.havensteder.nl/",
+  "final": "https://www.havensteder.nl/",
+  "status": 200,
+  "bytes": 58033,
+  "xhr": 17
+ }
+]
