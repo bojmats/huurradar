@@ -1,0 +1,34 @@
+[
+ {
+  "i": 0,
+  "url": "https://www.stadswonenrotterdam.nl/aanbod",
+  "final": "https://www.stadswonenrotterdam.nl/nl/aanbod",
+  "status": 200,
+  "bytes": 950264,
+  "xhr": 12
+ },
+ {
+  "i": 1,
+  "url": "https://www.adhocbeheer.nl/aanbod/",
+  "final": "https://www.adhocbeheer.nl/aanbod/",
+  "status": 200,
+  "bytes": 700957,
+  "xhr": 6
+ },
+ {
+  "i": 2,
+  "url": "https://livable.nl/aanbod/",
+  "final": "https://livable.nl/aanbod/",
+  "status": 404,
+  "bytes": 129023,
+  "xhr": 1
+ },
+ {
+  "i": 3,
+  "url": "https://alvast.nl/aanbod/",
+  "final": "https://alvast.nl/aanbod/",
+  "status": 200,
+  "bytes": 278698,
+  "xhr": 2
+ }
+]
