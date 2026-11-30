@@ -54,6 +54,8 @@ gebieden:
       - "3059"        # Nesselande
       - "3061-3063"   # Kralingen
       - "3064-3069"   # Prins Alexander (Ommoord, Zevenkamp, Het Lage Land, Oosterflank, Prinsenland)
+      - "3011-3016"   # Centrum (Stadsdriehoek, Cool, CS-kwartier, Oude Westen, Dijkzigt, Nieuwe Werk)
+      - "3021-3029"   # Delfshaven / West (Middelland, Nieuwe Westen, Delfshaven, Bospolder, Tussendijken, Spangen, Oud-Mathenesse, Schiemond)
     wijken:
       - noord
       - blijdorp
@@ -70,6 +72,22 @@ gebieden:
       - lage land
       - oosterflank
       - prinsenland
+      - centrum
+      - stadsdriehoek
+      - cool
+      - oude westen
+      - dijkzigt
+      - nieuwe werk
+      - cs kwartier
+      - delfshaven
+      - middelland
+      - nieuwe westen
+      - bospolder
+      - tussendijken
+      - spangen
+      - oud mathenesse
+      - witte dorp
+      - schiemond
   - naam: Nieuwerkerk aan den IJssel
     slug: nieuwerkerk-aan-den-ijssel
     postcodes: ["2911-2914"]
@@ -84,7 +102,7 @@ gebieden:
     postcodes: ["2711-2729"]
 
 # Hoeveel resultaatpagina's per site per plaats maximaal (nieuwste staan bovenaan)
-max_paginas: 3
+max_paginas: 5
 
 # Per scan max zoveel nieuwe woningen openen voor foto + woningruil-check
 max_detailpaginas: 15
@@ -106,3 +124,5 @@ nieuwbouw_kaartvakken:
     - [51.925, 4.455, 51.950, 4.495]   # Rotterdam Noord
     - [51.912, 4.495, 51.940, 4.545]   # Kralingen
     - [51.940, 4.520, 51.990, 4.620]   # Prins Alexander, Ommoord, Zevenkamp, Nesselande
+    - [51.905, 4.462, 51.927, 4.500]   # Centrum
+    - [51.900, 4.405, 51.930, 4.462]   # Delfshaven / West
