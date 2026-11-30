@@ -674,3 +674,55 @@ def scrape_adhoc(gebied: dict, cfg: dict) -> list[dict]:
 
 
 EXTRA_SCRAPERS.update({"stadswonen": scrape_stadswonen, "adhoc": scrape_adhoc})
+
+
+# ------------------------------------------------------------------ Schep Vastgoedmanagers (o.a. namens beleggers)
+
+SCHEP_API = "https://zoeken.schepvastgoedmanagers.nl/api/ms/listing/properties"
+
+
+def _schep_all() -> list[dict]:
+    if "schep" in _CACHE:
+        return _CACHE["schep"]
+    items = []
+    for page in range(1, 6):
+        try:
+            r = core.http.get(SCHEP_API, params={"perPage": 100, "page": page, "sort": "-published_at",
+                                                 "filter[stage]": "available", "filter[import_type]": "RentResident"},
+                              headers={**core.HEADERS, "Accept": "application/json"}, timeout=30, **core.IMPERSONATE)
+            d = r.json() if r.status_code == 200 else None
+        except Exception as e:
+            core.log(f"   ! schep: {e}")
+            d = None
+        if not d or not d.get("data"):
+            break
+        SOURCE_OK.add("schep")
+        items += d["data"]
+        if page >= (d.get("meta") or {}).get("last_page", 1):
+            break
+    _CACHE["schep"] = items
+    return items
+
+
+def scrape_schep(gebied: dict, cfg: dict) -> list[dict]:
+    out = []
+    for x in _schep_all():
+        a, ch, h = x.get("address") or {}, x.get("characteristic") or {}, x.get("handover") or {}
+        if (a.get("location") or "").lower() != gebied["naam"].lower():
+            continue
+        street = f"{a.get('street', '')} {a.get('house_number', '')}{a.get('house_number_extension') or ''}".strip()
+        photos = (x.get("media") or {}).get("public_photos") or (x.get("project") or {}).get("media") or []
+        l = _listing("schep", f"https://zoeken.schepvastgoedmanagers.nl/huur/woningen/{x.get('slug')}",
+                     f"{(ch.get('type') or 'woning').capitalize()} {street}", h.get("price"),
+                     f"{a.get('postal_code', '')} {a.get('location', '')}", postcode=a.get("postal_code"),
+                     wijk=a.get("neighborhood") or a.get("district"),
+                     rooms=(ch.get("layout") or {}).get("number_of_rooms"), surface=ch.get("living_area"),
+                     image=photos[0] if photos else None,
+                     extra=f"{(x.get('project') or {}).get('title', '')}. {x.get('available_at_label', '')}. "
+                           f"Inschrijving via MyProperty nodig.")
+        l["lat"], l["lng"] = a.get("position_lat"), a.get("position_long")
+        out.append(l)
+    return out
+
+
+EXTRA_SCRAPERS["schep"] = scrape_schep

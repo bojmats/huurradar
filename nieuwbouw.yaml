@@ -138,6 +138,42 @@ projecten:
     link: https://alvast.nl/aanbod/
     notitie: Verhuurt woningen tijdelijk tot sloop of grote renovatie; hoofdkantoor in Rotterdam. Nu geen aanbod in je regio. Schrijf je in voor de nieuwsbrief.
 
+  - naam: REBO Vastgoed Groep
+    plaats: Rotterdam
+    wijk: Regio
+    categorie: Inschrijven bij verhuurder
+    status: Doorlopend
+    type: Middenhuur / vrije sector
+    link: https://www.rebogroep.nl/particulier/huren
+    notitie: Verhuurt middenhuur- en vrije-sectorwoningen namens pensioenfondsen en beleggers. Hun site blokkeert automatisch ophalen, dus schrijf je daar in voor alerts.
+
+  - naam: a.s.r. real assets (nieuwbouw)
+    plaats: Rotterdam
+    wijk: Randstad
+    categorie: Inschrijven bij verhuurder
+    status: Doorlopend
+    type: Vrije sector / middenhuur
+    link: https://asrrealassets.nl/huren-en-erfpachten/woningen
+    notitie: Je schrijft je in via de website van elk nieuwbouwproject; bestaande woningen gaan via hun verhuurmanagers. Kijk bij "Woningaanbod nieuwbouw".
+
+  - naam: Holland2Stay
+    plaats: Rotterdam
+    wijk: Rotterdam en Zoetermeer
+    categorie: Inschrijven bij verhuurder
+    status: Doorlopend
+    type: Studio's en appartementen (vaak gemeubileerd)
+    link: https://holland2stay.com/
+    notitie: Nieuwe complexen met studio's en appartementen. Er wordt per complex verloot, dus schrijf je in en reageer snel als een complex opengaat.
+
+  - naam: Havensteder (vrije sector en projecten)
+    plaats: Rotterdam
+    wijk: Diverse wijken
+    categorie: Inschrijven bij verhuurder
+    status: Doorlopend
+    type: Sociaal (via Woonnet Rijnmond) en vrije sector
+    link: https://www.havensteder.nl/projecten
+    notitie: Corporatie met ruim 40.000 woningen in de regio. Hun vrije-sectorwoningen staan ook op Pararius en komen dus binnen via je Mac-scan; nieuwe projecten staan op hun projectenpagina.
+
   # ---------------- Zoetermeer ----------------
   - naam: Engelandlaan 270
     plaats: Zoetermeer
