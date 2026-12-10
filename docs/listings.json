@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:30:33+00:00",
+ "updated": "2026-12-10T07:10:38+00:00",
  "criteria": {
   "max_prijs": 1500,
   "min_kamers": 0,
@@ -18,7 +18,7 @@
   },
   "huurwoningen": {
    "ok": true,
-   "count": 138
+   "count": 140
   },
   "funda": {
    "ok": false,
@@ -78,11 +78,6 @@
   }
  },
  "scans": [
-  {
-   "time": "2026-11-30T20:41:09+00:00",
-   "new": 70,
-   "modus": "lokaal"
-  },
   {
    "time": "2026-11-30T20:55:15+00:00",
    "new": 0,
@@ -227,9 +222,58 @@
    "time": "2026-12-09T22:30:33+00:00",
    "new": 7,
    "modus": "cloud"
+  },
+  {
+   "time": "2026-12-10T07:10:38+00:00",
+   "new": 2,
+   "modus": "lokaal"
   }
  ],
  "listings": [
+  {
+   "id": "huurwoningen-c645046c9693",
+   "source": "huurwoningen",
+   "title": "Appartement Nieuwehaven",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/e43859f2/nieuwehaven/",
+   "price": 1193,
+   "price_text": "€ 1.193 per maand",
+   "address": "3011 VN Rotterdam (Stadsdriehoek)",
+   "postcode": "3011 VN",
+   "wijk": "Stadsdriehoek",
+   "rooms": 3,
+   "surface": 75,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/e43859f2-8dab-5f30-a5e8-a7ec7a88d04f/39c4d3c1-817f-5a43-816d-6ac0ffdab35c?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4002%2FpublicPhotos%2Fa802f0ab-abc0-4e0f-a317-0b7f2a5169f5%2F59c648c8-5f4f-4f41-b961-c49e350.webp&sig=59489faadaa7b8b2bd6c379b531405fd30c364fedd587093a04d6563db0cb4ab&width=1200&auto=webp&quality=60",
+   "extra": "Nieuw Appartement Nieuwehaven Bewaar als favoriet 3011 VN Rotterdam (Stadsdriehoek) € 1.193 per maand 75 m² 3 kamers 1989",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-10T07:10:38+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Appartement te huur Nieuwehaven Rotterdam: huur p/m € 1.193, - 3 kamers - 75 m² - Galerijflat. Appartement huren aan de Nieuwehaven in Rotterdam Zoek Home Rotterdam Centrum Rotterdam Centrum Stadsdriehoek Nieuwehaven Vorige afbeelding Volgende afbeelding 8 foto's Bewaar als favoriet Nieuw Appartement Nieuwehaven in Rotterdam Bekijk kaart 3011 VN (Stadsdriehoek) € 1.193 per maand 75 m² 3 kamers 1989 Over deze woning Riant driekamerappartement van circa 76 m² op de eerste verdieping. De ruime, lichte woonkamer heeft toegang tot het balkon. De woning beschikt over twee slaapkamers en een badkamer met ligbad en wastafel. Het complex heeft een lift, een huismeester en een externe privéberging. Een parkeerplaats ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.193 per maand Prijs per m² € 16 Aangeboden sinds 10-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 75 m² Bouw Type woning Appartement Bekijk alle appartementen in Rotterdam Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 1989 Indeling Aantal kamers 3 Aantal slaapkamers 2 Aantal badkamers 1 Voorzieningen Bad Energie Energielabel A Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een a"
+  },
+  {
+   "id": "huurwoningen-e1019880d553",
+   "source": "huurwoningen",
+   "title": "Appartement Plateelstraat",
+   "url": "https://www.huurwoningen.nl/huren/gouda/18986261/plateelstraat/",
+   "price": 1423,
+   "price_text": "€ 1.423 per maand",
+   "address": "2801 WH Gouda (Raam e.o.)",
+   "postcode": "2801 WH",
+   "wijk": "Raam e.o.",
+   "rooms": 3,
+   "surface": 88,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/18986261-2b4f-55fa-b4b4-cf6d3b35646b/dd4fe40f-7272-528c-99d0-970746edb0df?original_uri=https%3A%2F%2Fvbtverhuurmakelaars.nl%2Fimages%2Fa6981d-w900-s-fwj%2F0_plateelstraat-76&sig=d64c0e2e0255b6161358f0075cdbb6767821835d69f5f0d18eb7576b7689b213&width=1200&auto=webp&quality=60",
+   "extra": "Nieuw Appartement Plateelstraat Bewaar als favoriet 2801 WH Gouda (Raam e.o.) € 1.423 per maand 88 m² 3 kamers 2015",
+   "area": "Gouda",
+   "first_seen": "2026-12-10T07:10:38+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Appartement te huur Plateelstraat Gouda: huur p/m € 1.423, - 3 kamers - 88 m² - Galerijflat. Appartement huren aan de Plateelstraat in Gouda Zoek Home Gouda Binnenstad Raam e.o. Plateelstraat Vorige afbeelding Volgende afbeelding 7 foto's Bewaar als favoriet Nieuw Appartement Plateelstraat in Gouda Bekijk kaart 2801 WH (Raam e.o.) € 1.423 per maand 88 m² 3 kamers 2015 Over deze woning Comfortabel driekamerappartement in het centrum, met een moderne afwerking, twee slaapkamers en een balkon. De lichte woonkamer met halfopen keuken heeft grote raampartijen en biedt ruimte voor een zit- en eethoek. De keuken is voorzien van luxe inbouwapparatuur. De grootste slaapkamer biedt plaats ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.423 per maand Prijs per m² € 16 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per 01-01-2027 Oppervlakte en inhoud Woonoppervlakte 88 m² Bouw Type woning Appartement Bekijk alle appartementen in Gouda Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2015 Indeling Aantal kamers 3 Aantal slaapkamers 2 Aantal badkamers 1 Voorzieningen Bad Energie Energielabel A Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de woning?"
+  },
   {
    "id": "kamernet-59d30e99bb17",
    "source": "kamernet",
@@ -421,11 +465,9 @@
    "extra": "Nieuw Appartement Mariniersweg 262 Bewaar als favoriet 3011 ZZ Rotterdam (Stadsdriehoek) € 1.350 per maand 57 m² 2 kamers 1985 Nationaal Grondbezit",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Mariniersweg 262, Rotterdam te huur voor € 1.350, 57 m². Appartement huren aan de Mariniersweg 262 in Rotterdam? Kijk op Pararius. Huur Rotterdam Centrum Rotterdam Centrum Stadsdriehoek Mariniersweg Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Nieuw Te huur: Appartement Mariniersweg 262 in Rotterdam Bekijk kaart 3011 ZZ (Stadsdriehoek) € 1.350 per maand 57 m² 2 kamers 1985 Beschrijving Enkel online reageren mogelijk. Beschikbaar per DIRECT. Geen woningdelers. Locatie: Dit 2-kamer appartement is ideaal gelegen een keurig complex (Laurensveste) in het centrum, op slechts enkele minuten van de iconische Markthal, de gezellige Oude Haven en station Blaak. Met een divers aanbod aan restaurants, winkels en uitgaansgelegenheden om de hoek, geniet je hier van alles wat de stad te bieden heeft. Indeling: Op de 4e verdieping bevindt zich dit gezellige appartement, bereikbaar met de trap of lift. Naast een aanzienlijke woonkamer met open keuken, beschikt dit appartement ook over een ruime slaapkamer met aangrenzend balkon. Entree, hal met toegang tot alle vertrekken. Woonkamer met open keuken. Balkon bereikbaar via slaapkamer. Badkamer v.v. bad met douche, wastafel en wasmachine aansluiting. Op de vierde verdieping is buiten de woning nog een bergkast van 2m2 en in de onder"
+   "missed": 0
   },
   {
    "id": "pararius-ff5050281c9a",
@@ -443,11 +485,9 @@
    "extra": "Nieuw Appartement Bosranklaan 279 Bewaar als favoriet 2803 VH Gouda (Windrooskwartier en Heesterbuurt) € 642 per maand 45 m² 1 kamer 1971 Nationaal Grondbezit",
    "area": "Gouda",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Bosranklaan 279, Gouda te huur voor € 642, 45 m². Appartement huren aan de Bosranklaan 279 in Gouda? Kijk op Pararius. Huur Gouda Bloemendaal Windrooskwartier en Heesterbuurt Bosranklaan Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Nieuw Te huur: Appartement Bosranklaan 279 in Gouda Bekijk kaart 2803 VH (Windrooskwartier en Heesterbuurt) € 642 per maand 45 m² 1 kamer 1971 Beschrijving Per 1 januari beschikbaar. Leuke studio (45m2) op de 8e etage van de Bosrank! Indeling; Ruim, licht en netjes afgewerkt studio met woonkamer van ca. 27 m², halfopen keuken, balkon en berging in de onderbouw. Badkamer met douche, wastafel en toilet. Afgesloten portiek met lift en berging in de onderbouw. Locatie; De Bosranklaan is gelegen in de wijk Bloemendaal, in de buurt Windrooskwartier en Heesterbuurt in Gouda. Het is een prettige woonomgeving met diverse voorzieningen in de directe nabijheid. Voor de dagelijkse boodschappen zijn onder andere supermarkten zoals PLUS en Hoogvliet op korte afstand gelegen. Ook zijn er diverse scholen en groenvoorzieningen in de omgeving. De ligging biedt bovendien goede verbindingen met het openbaar vervoer, waardoor je je gemakkelijk binnen Gouda en richting omliggende steden kunt verplaatsen. Ook het historische en gezellige stadscentrum van Gou"
+   "missed": 0
   },
   {
    "id": "huurwoningen-16f8d89e7d9b",
@@ -465,11 +505,9 @@
    "extra": "Nieuw Appartement Loods Bali Bewaar als favoriet 3024 WE Rotterdam (Schiemond) € 1.380 per maand 65 m² 2 kamers 2024",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Loods Bali Rotterdam: huur p/m € 1.380, - 2 kamers - 65 m² - Galerijflat. Appartement huren aan de Loods Bali in Rotterdam Zoek Home Rotterdam West Delfshaven Schiemond Loods Bali Vorige afbeelding Volgende afbeelding 17 foto's Bewaar als favoriet Nieuw Appartement Loods Bali in Rotterdam Bekijk kaart 3024 WE (Schiemond) € 1.380 per maand 65 m² 2 kamers 2024 Over deze woning Modern en energiezuinig galerijappartement in project Lloyd Yard, ideaal voor professionals die comfortabel willen wonen in een dynamische stadsomgeving. Circa 65 m² woonoppervlakte met een leefgalerij waarin woonkamer en keuken samen een fijne basis vormen. De woning heeft één slaapkamer, een ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.380 per maand Prijs per m² € 21 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 65 m² Bouw Type woning Appartement Bekijk alle appartementen in Rotterdam Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2024 Indeling Aantal kamers 2 Aantal slaapkamers 1 Aantal badkamers 1 Energie Energielabel A+++ Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de woning? Vertel he"
+   "missed": 0
   },
   {
    "id": "huurwoningen-d479cabe8ef8",
@@ -487,11 +525,9 @@
    "extra": "Nieuw Appartement Kratonkade Bewaar als favoriet 3024 ES Rotterdam (Schiemond) € 1.231 per maand 53 m² 2 kamers 2025",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Kratonkade Rotterdam: huur p/m € 1.231, - 2 kamers - 53 m² - Galerijflat. Appartement huren aan de Kratonkade in Rotterdam Zoek Home Rotterdam West Delfshaven Schiemond Kratonkade Vorige afbeelding Volgende afbeelding 8 foto's Bewaar als favoriet Nieuw Appartement Kratonkade in Rotterdam Bekijk kaart 3024 ES (Schiemond) € 1.231 per maand 53 m² 2 kamers 2025 Over deze woning Dit appartement van circa 53 m² met energielabel A+ maakt deel uit van SAWA, een houten woongebouw met groene terrassen en een gemeenschappelijk dek. Kenmerken: moderne keuken en badkamer, eigen buitenruimte, mogelijkheid om een parkeerplaats te huren afhankelijk van beschikbaarheid en gebruik van ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.231 per maand Prijs per m² € 23 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 53 m² Bouw Type woning Appartement Bekijk alle appartementen in Rotterdam Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2025 Indeling Aantal kamers 2 Aantal badkamers 1 Energie Energielabel A+ Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de woning? Vertel het ons! Bewaar als fa"
+   "missed": 0
   },
   {
    "id": "huurwoningen-11ddd7c412bb",
@@ -509,11 +545,9 @@
    "extra": "Nieuw Appartement Mariniersweg Bewaar als favoriet 3011 ZZ Rotterdam (Stadsdriehoek) € 1.350 per maand 57 m² 2 kamers 1985",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Mariniersweg Rotterdam: huur p/m € 1.350, - 2 kamers - 57 m² - Portiekflat. Appartement huren aan de Mariniersweg in Rotterdam Zoek Home Rotterdam Centrum Rotterdam Centrum Stadsdriehoek Mariniersweg Vorige afbeelding Volgende afbeelding 22 foto's Bewaar als favoriet Nieuw Appartement Mariniersweg in Rotterdam Bekijk kaart 3011 ZZ (Stadsdriehoek) € 1.350 per maand 57 m² 2 kamers 1985 Over deze woning Enkel online reageren mogelijk. Beschikbaar per DIRECT. Geen woningdelers. Locatie: Dit 2-kamer appartement is ideaal gelegen een keurig complex (Laurensveste) in het centrum, op slechts enkele minuten van de iconische Markthal, de gezellige Oude Haven en station Blaak. Met een divers aanbod aan ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.350 per maand Prijs per m² € 24 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per 16-12-2026 Oppervlakte en inhoud Woonoppervlakte 57 m² Bouw Type woning Appartement Bekijk alle appartementen in Rotterdam Soort woning Portiekflat Soort bouw Bestaande bouw Bouwjaar 1985 Indeling Aantal kamers 2 Aantal slaapkamers 1 Aantal badkamers 1 Aantal woonlagen 1 Voorzieningen Lift Energie Energielabel A Parkeergelegenheid Aanwezig Nee Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook Whats"
+   "missed": 0
   },
   {
    "id": "huurwoningen-37a3e3b6c026",
@@ -531,11 +565,9 @@
    "extra": "Nieuw Appartement Burgemeester van Walsumweg Bewaar als favoriet 3011 MZ Rotterdam (Stadsdriehoek) € 1.166 per maand 71 m² 3 kamers 1989",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Burgemeester van Walsumweg Rotterdam: huur p/m € 1.166, - 3 kamers - 71 m² - Galerijflat. Appartement huren aan de Burgemeester van Walsumweg in Rotterdam Zoek Home Rotterdam Centrum Rotterdam Centrum Stadsdriehoek Burgemeester van Walsumweg Vorige afbeelding Volgende afbeelding 8 foto's Bewaar als favoriet Nieuw Appartement Burgemeester van Walsumweg in Rotterdam Bekijk kaart 3011 MZ (Stadsdriehoek) € 1.166 per maand 71 m² 3 kamers 1989 Over deze woning Ruim driekamerappartement van circa 72 m² op de eerste woonlaag. De lichte woonkamer is zeer ruim, er zijn twee ruime slaapkamers, een keuken en een badkamer met bad. Het complex beschikt over lift, huismeester, een eigen berging en een parkeerplaats te huur in de ondergelegen parkeergarage. Een ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.166 per maand Prijs per m² € 16 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 71 m² Bouw Type woning Appartement Bekijk alle appartementen in Rotterdam Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 1989 Indeling Aantal kamers 3 Aantal slaapkamers 2 Aantal badkamers 1 Voorzieningen Bad Energie Energielabel A Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsA"
+   "missed": 0
   },
   {
    "id": "huurwoningen-36ca24cd81ac",
@@ -549,15 +581,13 @@
    "wijk": "Nieuwe Park Oost",
    "rooms": 4,
    "surface": 85,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/16fca160-7abc-51e0-873d-5ea8b5d2d9a1/dc6c623a-50c4-525e-9eb7-f92ae3205f2b?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4059%2FpublicPhotos%2F0a0d2e5e-544d-40f2-99c1-ff0ed657028e%2Ff954737c-7967-47a6-b604-649dbb1.webp&sig=72c38367f11b741bd3be731ca36d5558d72b11b9cb3da82aebb7274d3cf9de6d&width=1200&auto=webp&quality=60",
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/16fca160-7abc-51e0-873d-5ea8b5d2d9a1/04b91a93-a593-5006-89c7-1951c145ce34?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4059%2FpublicPhotos%2Fb08eaf28-f6d8-4243-b4ef-a8d261b3c90a%2F53f086cc-28e2-4a2d-a668-5572609.webp&sig=c5a7e56886e1ad042ee695727303f3ba444c15449463a59a87bc0bb63f455190&width=1200&auto=webp&quality=60",
    "extra": "Nieuw Appartement Crabethpark Bewaar als favoriet 2801 AR Gouda (Nieuwe Park Oost) € 1.093 per maand 85 m² 4 kamers 1965",
    "area": "Gouda",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Crabethpark Gouda: huur p/m € 1.093, - 4 kamers - 85 m² - Galerijflat. Appartement huren aan de Crabethpark in Gouda Zoek Home Gouda Binnenstad Nieuwe Park Oost Crabethpark Vorige afbeelding Volgende afbeelding 7 foto's Bewaar als favoriet Nieuw Appartement Crabethpark in Gouda Bekijk kaart 2801 AR (Nieuwe Park Oost) € 1.093 per maand 85 m² 4 kamers 1965 Over deze woning Ruim vierkamerappartement van 80 m² op de 3e verdieping van een appartementencomplex. De ruime woonkamer heeft grote raampartijen en er is een separate keuken. Er zijn drie slaapkamers, een badkamer met ligbad en wastafel en een separaat toilet in de hal. Het appartement heeft een fijn balkon en ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.093 per maand Prijs per m² € 13 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 85 m² Bouw Type woning Appartement Bekijk alle appartementen in Gouda Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 1965 Indeling Aantal kamers 4 Aantal slaapkamers 3 Aantal badkamers 1 Voorzieningen Bad Energie Energielabel C Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de woning? "
+   "missed": 0
   },
   {
    "id": "huurwoningen-22906fa10f55",
@@ -575,11 +605,9 @@
    "extra": "Nieuw Appartement Bosranklaan Bewaar als favoriet 2803 VH Gouda (Windrooskwartier en Heesterbuurt) € 642 per maand 45 m² 1 kamer 1971",
    "area": "Gouda",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Bosranklaan Gouda: huur p/m € 642, - 1 kamer - 45 m² - Portiekflat. Appartement huren aan de Bosranklaan in Gouda Zoek Home Gouda Bloemendaal Windrooskwartier en Heesterbuurt Bosranklaan Vorige afbeelding Volgende afbeelding 8 foto's Bewaar als favoriet Nieuw Appartement Bosranklaan in Gouda Bekijk kaart 2803 VH (Windrooskwartier en Heesterbuurt) € 642 per maand 45 m² 1 kamer 1971 Over deze woning Per 1 januari beschikbaar. Leuke studio (45m2) op de 8e etage van de Bosrank! Indeling; Ruim, licht en netjes afgewerkt studio met woonkamer van ca. 27 m², halfopen keuken, balkon en berging in de onderbouw. Badkamer met douche, wastafel en toilet. Afgesloten portiek met lift en berging in de ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 642 per maand Prijs per m² € 14 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per 01-01-2027 Oppervlakte en inhoud Woonoppervlakte 45 m² Bouw Type woning Appartement Bekijk alle appartementen in Gouda Soort woning Portiekflat Soort bouw Bestaande bouw Bouwjaar 1971 Indeling Aantal kamers 1 Aantal slaapkamers 1 Aantal badkamers 1 Aantal woonlagen 1 Voorzieningen Lift Energie Energielabel E Parkeergelegenheid Aanwezig Nee Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter "
+   "missed": 0
   },
   {
    "id": "huurwoningen-c2465478f98d",
@@ -593,15 +621,13 @@
    "wijk": "Centrum-Oost",
    "rooms": 1,
    "surface": 78,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/ec7956b9-424d-5f89-9e42-e8b384894e9b/8b099711-d831-50ad-856b-5aaa30abc85a?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4036%2FpublicPhotos%2F6a6d4256-b87e-495a-8ccf-b266fb91a881%2F92b3b399-21cd-4cea-94d9-a3f85c1.webp&sig=760b236bda13aaab7b87ef414d2b7203e13dcb26e5edad287f95a88dac6256ed&width=1200&auto=webp&quality=60",
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/ec7956b9-424d-5f89-9e42-e8b384894e9b/8670a79f-3392-52e4-b91a-5bcae024d8c5?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4036%2FpublicPhotos%2F4f8b050d-00f6-4009-ae3c-62ac0506d1ba%2F6dc39ef8-e7e5-4a68-8204-1fd711e.webp&sig=21086f8767182aaf2a904bd87e6480d15c1f452a957b4f8bab5ea36fc32982a4&width=1200&auto=webp&quality=60",
    "extra": "Nieuw Appartement Luxemburglaan Bewaar als favoriet 2711 BC Zoetermeer (Centrum-Oost) € 1.435 per maand 78 m² 1 kamer 2024",
    "area": "Zoetermeer",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Luxemburglaan Zoetermeer: huur p/m € 1.435, - 1 kamer - 78 m² - Galerijflat. Appartement huren aan de Luxemburglaan in Zoetermeer Zoek Home Zoetermeer Stadscentrum Centrum-Oost Luxemburglaan Vorige afbeelding Volgende afbeelding 6 foto's Bewaar als favoriet Nieuw Appartement Luxemburglaan in Zoetermeer Bekijk kaart 2711 BC (Centrum-Oost) € 1.435 per maand 78 m² 1 kamer 2024 Over deze woning Luxe, duurzaam nieuwbouwappartement op de 9e verdieping van een iconische woontoren in het centrum. Het driekamerappartement heeft een woonoppervlakte van 78,6 m² en twee slaapkamers. De moderne keuken is voorzien van een elektrische kookplaat, combioven, koelkast met vriesvak en vaatwasser. De ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.435 per maand Prijs per m² € 18 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 78 m² Bouw Type woning Appartement Bekijk alle appartementen in Zoetermeer Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2024 Indeling Aantal kamers 1 Aantal slaapkamers 2 Aantal badkamers 1 Energie Energielabel A+++ Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de"
+   "missed": 0
   },
   {
    "id": "huurwoningen-1ab6facd0814",
@@ -615,15 +641,13 @@
    "wijk": "Centrum-Oost",
    "rooms": 3,
    "surface": 76,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/d2729fe2-cca6-5dd7-870f-f6f3a401f16b/f77de23f-48b6-56c9-8eca-10167e64d220?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4036%2FpublicPhotos%2F66f7569c-849c-4d5c-8584-0dcfeeb4ddab%2F881a337f-3f03-4298-a341-8a71813.webp&sig=275e7d87872d6880b8fdba3594c6fae381a7b504eaabf20f7292e5a90af0817e&width=1200&auto=webp&quality=60",
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/d2729fe2-cca6-5dd7-870f-f6f3a401f16b/c272ed87-ddd4-5405-9321-4d4321264095?original_uri=https%3A%2F%2Fcdn.realmark.cloud%2Fmarketsuite%2Fmedia%2Fprojects%2F4036%2FpublicPhotos%2F4196e43f-b251-4acb-9c69-7b00623702d0%2F820a5a61-070c-40b2-8ebf-39d9206.webp&sig=573956b48df0ec430c798737a8499dda68b939061351488453f916cd750c7713&width=1200&auto=webp&quality=60",
    "extra": "Nieuw Appartement Luxemburglaan Bewaar als favoriet 2711 BC Zoetermeer (Centrum-Oost) € 1.425 per maand 76 m² 3 kamers 2024",
    "area": "Zoetermeer",
    "first_seen": "2026-12-09T17:05:08+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Appartement te huur Luxemburglaan Zoetermeer: huur p/m € 1.425, - 3 kamers - 76 m² - Galerijflat. Appartement huren aan de Luxemburglaan in Zoetermeer Zoek Home Zoetermeer Stadscentrum Centrum-Oost Luxemburglaan Vorige afbeelding Volgende afbeelding 6 foto's Bewaar als favoriet Nieuw Appartement Luxemburglaan in Zoetermeer Bekijk kaart 2711 BC (Centrum-Oost) € 1.425 per maand 76 m² 3 kamers 2024 Over deze woning Luxe driekamerappartement op de 13e verdieping van een nieuwbouw woontoren in het Stadshart. Woonoppervlakte van 76,9 m² met twee slaapkamers. De moderne keuken is voorzien van elektrische kookplaat, combioven, koelkast met vriesvak en vaatwasser. De luxe badkamer heeft een inloopdouche en ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.425 per maand Prijs per m² € 19 Aangeboden sinds 09-12-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 76 m² Bouw Type woning Appartement Bekijk alle appartementen in Zoetermeer Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2024 Indeling Aantal kamers 3 Aantal slaapkamers 2 Aantal badkamers 1 Energie Energielabel A+++ Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de wo"
+   "missed": 0
   },
   {
    "id": "pararius-729f40830880",
@@ -638,10 +662,10 @@
    "rooms": 2,
    "surface": 35,
    "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/d6f25716-0d75-56df-8808-db826cb8e493/71fe7f00-a8df-5d1e-8559-5fc91341e288?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10633%2Ffiles%2Fphotos%2Foriginals%2Ffc3b86b33c4b185540c65d022b549a251707b0a05f5766a389a5e4eea0f3f256.jpg&sig=6172272cd175776f241fc2ed846a5c6c1c68c7802d5610692e68396fa3a70099&width=1200&auto=webp",
-   "extra": "Nieuw Appartement Schiedamseweg Bewaar als favoriet 3026 AG Rotterdam (Tussendijken) € 1.200 per maand 35 m² 2 kamers Gemeubileerd Expat Quality Housing",
+   "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AG Rotterdam (Tussendijken) € 1.200 per maand 35 m² 2 kamers Gemeubileerd Expat Quality Housing",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T07:16:59+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -658,10 +682,10 @@
    "rooms": 2,
    "surface": 35,
    "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/de79260e-e621-5fad-bbf2-3c891c31f324/71fe7f00-a8df-5d1e-8559-5fc91341e288?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10633%2Ffiles%2Fphotos%2Foriginals%2Ffc3b86b33c4b185540c65d022b549a251707b0a05f5766a389a5e4eea0f3f256.jpg&sig=6172272cd175776f241fc2ed846a5c6c1c68c7802d5610692e68396fa3a70099&width=1200&auto=webp",
-   "extra": "Nieuw Appartement Schiedamseweg Bewaar als favoriet 3026 AG Rotterdam (Tussendijken) € 1.200 per maand 35 m² 2 kamers Gemeubileerd",
+   "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AG Rotterdam (Tussendijken) € 1.200 per maand 35 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-09T07:16:59+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -794,7 +818,7 @@
    "extra": "Appartement Mauritsstraat Bewaar als favoriet 3012 CH Rotterdam (Cool) € 1.495 per maand 37 m² 3 kamers Gestoffeerd of gemeubileerd Hospitality Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -814,7 +838,7 @@
    "extra": "Kamer Mathenesserweg Bewaar als favoriet 3026 HC Rotterdam (Spangen) € 645 per maand Transparant Meer informatie 18 m² 1 kamer Gemeubileerd City Rental",
    "area": "Rotterdam",
    "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -834,7 +858,7 @@
    "extra": "Kamer Dennekruid 210 1,2,3,4,5,6,7 Bewaar als favoriet 3068 SM Rotterdam (Ommoord) € 611 per maand 137 m² 1 kamer Gestoffeerd Aperta Estate Management",
    "area": "Rotterdam",
    "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -854,7 +878,7 @@
    "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.390 per maand 39 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -874,7 +898,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.199 per maand 37 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -894,7 +918,127 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.192 per maand 38 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-9f4eedfbc754",
+   "source": "huurwoningen",
+   "title": "Appartement Coolhaven",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/28f9efa2/coolhaven/",
+   "price": 1350,
+   "price_text": "€ 1.350 per maand",
+   "address": "3024 AR Rotterdam (Delfshaven)",
+   "postcode": "3024 AR",
+   "wijk": "Delfshaven",
+   "rooms": 2,
+   "surface": 75,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/28f9efa2-2df9-5fe7-9db5-0e51ec82cc8e/75cee243-a086-531f-9cab-508502f5e688?original_uri=https%3A%2F%2Fwww.maashave.com%2Fassets%2Ffiles%2Fdsc04561-1.1280x0.jpg&sig=ac9a9d1e99fb457766d9a50d97d5b4641ad95b119ed914be19cd36af3ad3755b&width=1200&auto=webp&quality=60",
+   "extra": "Appartement Coolhaven Bewaar als favoriet 3024 AR Rotterdam (Delfshaven) € 1.350 per maand 75 m² 2 kamers",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-08T17:05:07+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-54945b98383b",
+   "source": "huurwoningen",
+   "title": "Studio G.H. Betzweg",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/f7f18cd3/g-h-betzweg/",
+   "price": 1390,
+   "price_text": "€ 1.390 per maand",
+   "address": "3068 AZ Rotterdam (Oosterflank)",
+   "postcode": "3068 AZ",
+   "wijk": "Oosterflank",
+   "rooms": 1,
+   "surface": 39,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/f7f18cd3-6094-5cce-83ca-4f233dfa85cc/c65b9143-9b43-5113-8f56-c93e39f0a457?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_4f989e2d-7d2d-45d1-8f5f-2fcf935105f1%2Flistings%2Flisting_6f56e2ed-a04f-4bc0-93a0-c69c5b8ab70c%2Fmedia%2FBTZ-A-2.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb180Zjk4OWUyZC03ZDJkLTQ1ZDEtOGY1Zi0yZmNmOTM1MTA1ZjEvbGlzdGluZ3MvbGlzdGluZ182ZjU2ZTJlZC1hMDRmLTRiYzAtOTNhMC1jNjljNWI4YWI3MGMvbWVkaWEvQlRaLUEtMi5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DfZ4sPx7H5fynYs8yUSQSp1%252B05pObj0ii3gVQXp%252BzIO3uyKI4mSP6olkVGdk%252FeJGQfBWhBUM3duU2nt8gvoZxdGObENaEdHEOKN1ZE2fJkFijH2AYolvzLlZMrp4KBRRA92rszKy5AiUBGD5rjjlNeh%252BCqjSysL%252BRqyyAfs5ZR7Ppw4Gumflrr1Q%252FQDD74V4vLoAgM3ZukQz0JP42%252Fec2XOqXlp0dwhXKw7ImfEllY6Wt%252BA10D4OXkp2SIbpUIbTp8BgGS8DbEXsUjCNqawtDAC%252B%252BgsItGRDPIufVRhIJReTMRsXJtA29lXVoUO5kzgjCZ%252F8JLBSdpDt0yB7b4l944Q%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=cd15ebff6dca834c63ccf86727f3b54e4b85f8755f30db04c224a0feba8abbd2&width=1200&auto=webp",
+   "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.390 per maand 39 m² 1 kamer Gemeubileerd",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-08T17:05:07+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-836e0c43d30a",
+   "source": "huurwoningen",
+   "title": "Kamer Mathenesserweg",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/ce4a3bb0/mathenesserweg/",
+   "price": 645,
+   "price_text": "Kale huurprijs € 645 per maand Totale huurprijs Transparant € 875 per maand",
+   "address": "3026 HC Rotterdam (Spangen)",
+   "postcode": "3026 HC",
+   "wijk": "Spangen",
+   "rooms": 1,
+   "surface": 18,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/ce4a3bb0-a06a-508f-8313-0f0d4a4b7c32/448aeb3d-1736-5225-8e88-754619139131?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10647%2Ffiles%2Fphotos%2Foriginals%2F3263202272d72b21f4bcf1f4f7533cfaaa82721f15aa6ec68bcb42e2c7b9cbcd.jpg&sig=1e10f44144f6fd5bba3b0fb8e290137e903ca6a41e20ca4319a242d429479f26&width=1200&auto=webp",
+   "extra": "Kamer Mathenesserweg Bewaar als favoriet 3026 HC Rotterdam (Spangen) Kale huurprijs € 645 per maand Totale huurprijs Transparant € 875 per maand 18 m² 1 kamer Gemeubileerd",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-08T17:05:07+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-53e8658434d4",
+   "source": "huurwoningen",
+   "title": "Kamer Dennekruid",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/8cf7ae66/dennekruid/",
+   "price": 611,
+   "price_text": "€ 611 per maand",
+   "address": "3068 SM Rotterdam (Ommoord)",
+   "postcode": "3068 SM",
+   "wijk": "Ommoord",
+   "rooms": 1,
+   "surface": 137,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/8cf7ae66-55ae-54cd-ba88-3006427f7ab7/8ad5b27e-45b6-5f2a-8201-9ad9bf3dd603?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F16598%2Ffiles%2Fphotos%2Foriginals%2Fcc2885cdb15cff0bc0fbf588b108fbba647630b6845f97c40c694c7b5d33ee3c.jpg&sig=d38a202b4a772d1fc1951265e9f0fb10562ac1734c798672b9edc75005024085&width=1200&auto=webp",
+   "extra": "Kamer Dennekruid Bewaar als favoriet 3068 SM Rotterdam (Ommoord) € 611 per maand 137 m² 1 kamer Gestoffeerd",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-08T17:05:07+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-d23dfaab3bb9",
+   "source": "huurwoningen",
+   "title": "Studio Engelandlaan",
+   "url": "https://www.huurwoningen.nl/huren/zoetermeer/5c1d84a7/engelandlaan/",
+   "price": 1192,
+   "price_text": "€ 1.192 per maand",
+   "address": "2711 DZ Zoetermeer (Engelse buurt)",
+   "postcode": "2711 DZ",
+   "wijk": "Engelse buurt",
+   "rooms": 1,
+   "surface": 38,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/5c1d84a7-1757-5f07-9fc9-a52206adee8d/49b3b83e-ff0c-5c27-973a-f8942b536aa5?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_4f989e2d-7d2d-45d1-8f5f-2fcf935105f1%2Flistings%2Flisting_d4515745-5f22-49a9-b984-7be64c25154d%2Fmedia%2Fsea-s-5.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb180Zjk4OWUyZC03ZDJkLTQ1ZDEtOGY1Zi0yZmNmOTM1MTA1ZjEvbGlzdGluZ3MvbGlzdGluZ19kNDUxNTc0NS01ZjIyLTQ5YTktYjk4NC03YmU2NGMyNTE1NGQvbWVkaWEvc2VhLXMtNS5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DmkDX738H4Z8kLFWFQMB0KEbHo7fHW3lZOecK3KhrRKciaHrJu1xD%252Bxp86UGQIfNK4bPq3toGTVvhxqm8XFmCTZyUTjFf3H%252FlktUOEEk9gMYTOwuWLFYOVMSkCqI0xBzOdpmlxRwC7PlIE%252F347aMxe91MWYzak6ZnygiIOqyB%252BbZlZg4sY3fTmy4nD7LhYrabLJev2pt%252BdYQN5%252FO1Wzlli6EmzD0ibC04B2usMVX4NTGBENoAfQDKj7BPoNpRWXqRpTXIl5dII0YeTPO80BGRckHtzLlTfetP8uJSYkSmIzetUwCJQ0DB5sU8rESqIazt9u1KMd7d6%252BB0JW4n22w9zg%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=e99f43b353df6e54af6dde83b9f196763b34d883a52ade83a72b2a887272bed6&width=1200&auto=webp",
+   "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.192 per maand 38 m² 1 kamer Gestoffeerd",
+   "area": "Zoetermeer",
+   "first_seen": "2026-12-08T17:05:07+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-a69e705d6488",
+   "source": "huurwoningen",
+   "title": "Studio Engelandlaan",
+   "url": "https://www.huurwoningen.nl/huren/zoetermeer/88351078/engelandlaan/",
+   "price": 1199,
+   "price_text": "€ 1.199 per maand",
+   "address": "2711 DZ Zoetermeer (Engelse buurt)",
+   "postcode": "2711 DZ",
+   "wijk": "Engelse buurt",
+   "rooms": 1,
+   "surface": 37,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/88351078-e5bd-5b41-9990-8a31bfe851df/44e04a19-a827-557f-bef1-38878a6e18f3?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_4f989e2d-7d2d-45d1-8f5f-2fcf935105f1%2Flistings%2Flisting_7b00c731-aa02-4f38-8205-4388ef3a7ef6%2Fmedia%2Fsea-s-6.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb180Zjk4OWUyZC03ZDJkLTQ1ZDEtOGY1Zi0yZmNmOTM1MTA1ZjEvbGlzdGluZ3MvbGlzdGluZ183YjAwYzczMS1hYTAyLTRmMzgtODIwNS00Mzg4ZWYzYTdlZjYvbWVkaWEvc2VhLXMtNi5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DOpunCNHmvhvZMFmb0XJnP2ZJYKCeHuSZ8RI58zsGXMAPjkGWiNvvCo831j8DD0hTvWP%252BZEXQhx5CfWEnRPD%252BklUQqy0xkSt0gyqYpC85DbiHkjFAlHgjFbyje4wo5hGQQrdqC6a38cFk4DqS1j5J5S44ScauOx0Aa6EE9CboVCln5YubNlIk0HMSsGyd06%252BOkDKccRm3RSVtKoAx2ganGrfY40oLg9p3YW94xycq8pQO%252F0ugMOuPWPCn5kyVGX3ovk%252B1VMB4u4bgPTyucef6Tz2MUFkE1A4QJJADPmPQYl6lfAz%252Bc41s%252F5Ba4I%252Bb73sgt7RTQo1B6W64msZJXbK3vg%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=172df478c5afd056ab5a3690d7b4ed91dd9b7b8d0369f792bdcfc2a9693605b0&width=1200&auto=webp",
+   "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.199 per maand 37 m² 1 kamer Gestoffeerd",
+   "area": "Zoetermeer",
+   "first_seen": "2026-12-08T17:05:07+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -916,127 +1060,7 @@
    "first_seen": "2026-12-08T17:05:07+00:00",
    "last_seen": "2026-12-09T17:05:08+00:00",
    "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-9f4eedfbc754",
-   "source": "huurwoningen",
-   "title": "Appartement Coolhaven",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/28f9efa2/coolhaven/",
-   "price": 1350,
-   "price_text": "€ 1.350 per maand",
-   "address": "3024 AR Rotterdam (Delfshaven)",
-   "postcode": "3024 AR",
-   "wijk": "Delfshaven",
-   "rooms": 2,
-   "surface": 75,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/28f9efa2-2df9-5fe7-9db5-0e51ec82cc8e/75cee243-a086-531f-9cab-508502f5e688?original_uri=https%3A%2F%2Fwww.maashave.com%2Fassets%2Ffiles%2Fdsc04561-1.1280x0.jpg&sig=ac9a9d1e99fb457766d9a50d97d5b4641ad95b119ed914be19cd36af3ad3755b&width=1200&auto=webp&quality=60",
-   "extra": "Appartement Coolhaven Bewaar als favoriet 3024 AR Rotterdam (Delfshaven) € 1.350 per maand 75 m² 2 kamers",
-   "area": "Rotterdam",
-   "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-54945b98383b",
-   "source": "huurwoningen",
-   "title": "Studio G.H. Betzweg",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/f7f18cd3/g-h-betzweg/",
-   "price": 1390,
-   "price_text": "€ 1.390 per maand",
-   "address": "3068 AZ Rotterdam (Oosterflank)",
-   "postcode": "3068 AZ",
-   "wijk": "Oosterflank",
-   "rooms": 1,
-   "surface": 39,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/f7f18cd3-6094-5cce-83ca-4f233dfa85cc/c65b9143-9b43-5113-8f56-c93e39f0a457?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_4f989e2d-7d2d-45d1-8f5f-2fcf935105f1%2Flistings%2Flisting_6f56e2ed-a04f-4bc0-93a0-c69c5b8ab70c%2Fmedia%2FBTZ-A-2.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb180Zjk4OWUyZC03ZDJkLTQ1ZDEtOGY1Zi0yZmNmOTM1MTA1ZjEvbGlzdGluZ3MvbGlzdGluZ182ZjU2ZTJlZC1hMDRmLTRiYzAtOTNhMC1jNjljNWI4YWI3MGMvbWVkaWEvQlRaLUEtMi5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DfZ4sPx7H5fynYs8yUSQSp1%252B05pObj0ii3gVQXp%252BzIO3uyKI4mSP6olkVGdk%252FeJGQfBWhBUM3duU2nt8gvoZxdGObENaEdHEOKN1ZE2fJkFijH2AYolvzLlZMrp4KBRRA92rszKy5AiUBGD5rjjlNeh%252BCqjSysL%252BRqyyAfs5ZR7Ppw4Gumflrr1Q%252FQDD74V4vLoAgM3ZukQz0JP42%252Fec2XOqXlp0dwhXKw7ImfEllY6Wt%252BA10D4OXkp2SIbpUIbTp8BgGS8DbEXsUjCNqawtDAC%252B%252BgsItGRDPIufVRhIJReTMRsXJtA29lXVoUO5kzgjCZ%252F8JLBSdpDt0yB7b4l944Q%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=cd15ebff6dca834c63ccf86727f3b54e4b85f8755f30db04c224a0feba8abbd2&width=1200&auto=webp",
-   "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.390 per maand 39 m² 1 kamer Gemeubileerd",
-   "area": "Rotterdam",
-   "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-836e0c43d30a",
-   "source": "huurwoningen",
-   "title": "Kamer Mathenesserweg",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/ce4a3bb0/mathenesserweg/",
-   "price": 645,
-   "price_text": "Kale huurprijs € 645 per maand Totale huurprijs Transparant € 875 per maand",
-   "address": "3026 HC Rotterdam (Spangen)",
-   "postcode": "3026 HC",
-   "wijk": "Spangen",
-   "rooms": 1,
-   "surface": 18,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/ce4a3bb0-a06a-508f-8313-0f0d4a4b7c32/448aeb3d-1736-5225-8e88-754619139131?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10647%2Ffiles%2Fphotos%2Foriginals%2F3263202272d72b21f4bcf1f4f7533cfaaa82721f15aa6ec68bcb42e2c7b9cbcd.jpg&sig=1e10f44144f6fd5bba3b0fb8e290137e903ca6a41e20ca4319a242d429479f26&width=1200&auto=webp",
-   "extra": "Kamer Mathenesserweg Bewaar als favoriet 3026 HC Rotterdam (Spangen) Kale huurprijs € 645 per maand Totale huurprijs Transparant € 875 per maand 18 m² 1 kamer Gemeubileerd",
-   "area": "Rotterdam",
-   "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-53e8658434d4",
-   "source": "huurwoningen",
-   "title": "Kamer Dennekruid",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/8cf7ae66/dennekruid/",
-   "price": 611,
-   "price_text": "€ 611 per maand",
-   "address": "3068 SM Rotterdam (Ommoord)",
-   "postcode": "3068 SM",
-   "wijk": "Ommoord",
-   "rooms": 1,
-   "surface": 137,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/8cf7ae66-55ae-54cd-ba88-3006427f7ab7/8ad5b27e-45b6-5f2a-8201-9ad9bf3dd603?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F16598%2Ffiles%2Fphotos%2Foriginals%2Fcc2885cdb15cff0bc0fbf588b108fbba647630b6845f97c40c694c7b5d33ee3c.jpg&sig=d38a202b4a772d1fc1951265e9f0fb10562ac1734c798672b9edc75005024085&width=1200&auto=webp",
-   "extra": "Kamer Dennekruid Bewaar als favoriet 3068 SM Rotterdam (Ommoord) € 611 per maand 137 m² 1 kamer Gestoffeerd",
-   "area": "Rotterdam",
-   "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-d23dfaab3bb9",
-   "source": "huurwoningen",
-   "title": "Studio Engelandlaan",
-   "url": "https://www.huurwoningen.nl/huren/zoetermeer/5c1d84a7/engelandlaan/",
-   "price": 1192,
-   "price_text": "€ 1.192 per maand",
-   "address": "2711 DZ Zoetermeer (Engelse buurt)",
-   "postcode": "2711 DZ",
-   "wijk": "Engelse buurt",
-   "rooms": 1,
-   "surface": 38,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/5c1d84a7-1757-5f07-9fc9-a52206adee8d/49b3b83e-ff0c-5c27-973a-f8942b536aa5?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_4f989e2d-7d2d-45d1-8f5f-2fcf935105f1%2Flistings%2Flisting_d4515745-5f22-49a9-b984-7be64c25154d%2Fmedia%2Fsea-s-5.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb180Zjk4OWUyZC03ZDJkLTQ1ZDEtOGY1Zi0yZmNmOTM1MTA1ZjEvbGlzdGluZ3MvbGlzdGluZ19kNDUxNTc0NS01ZjIyLTQ5YTktYjk4NC03YmU2NGMyNTE1NGQvbWVkaWEvc2VhLXMtNS5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DmkDX738H4Z8kLFWFQMB0KEbHo7fHW3lZOecK3KhrRKciaHrJu1xD%252Bxp86UGQIfNK4bPq3toGTVvhxqm8XFmCTZyUTjFf3H%252FlktUOEEk9gMYTOwuWLFYOVMSkCqI0xBzOdpmlxRwC7PlIE%252F347aMxe91MWYzak6ZnygiIOqyB%252BbZlZg4sY3fTmy4nD7LhYrabLJev2pt%252BdYQN5%252FO1Wzlli6EmzD0ibC04B2usMVX4NTGBENoAfQDKj7BPoNpRWXqRpTXIl5dII0YeTPO80BGRckHtzLlTfetP8uJSYkSmIzetUwCJQ0DB5sU8rESqIazt9u1KMd7d6%252BB0JW4n22w9zg%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=e99f43b353df6e54af6dde83b9f196763b34d883a52ade83a72b2a887272bed6&width=1200&auto=webp",
-   "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.192 per maand 38 m² 1 kamer Gestoffeerd",
-   "area": "Zoetermeer",
-   "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-a69e705d6488",
-   "source": "huurwoningen",
-   "title": "Studio Engelandlaan",
-   "url": "https://www.huurwoningen.nl/huren/zoetermeer/88351078/engelandlaan/",
-   "price": 1199,
-   "price_text": "€ 1.199 per maand",
-   "address": "2711 DZ Zoetermeer (Engelse buurt)",
-   "postcode": "2711 DZ",
-   "wijk": "Engelse buurt",
-   "rooms": 1,
-   "surface": 37,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/88351078-e5bd-5b41-9990-8a31bfe851df/44e04a19-a827-557f-bef1-38878a6e18f3?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_4f989e2d-7d2d-45d1-8f5f-2fcf935105f1%2Flistings%2Flisting_7b00c731-aa02-4f38-8205-4388ef3a7ef6%2Fmedia%2Fsea-s-6.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb180Zjk4OWUyZC03ZDJkLTQ1ZDEtOGY1Zi0yZmNmOTM1MTA1ZjEvbGlzdGluZ3MvbGlzdGluZ183YjAwYzczMS1hYTAyLTRmMzgtODIwNS00Mzg4ZWYzYTdlZjYvbWVkaWEvc2VhLXMtNi5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DOpunCNHmvhvZMFmb0XJnP2ZJYKCeHuSZ8RI58zsGXMAPjkGWiNvvCo831j8DD0hTvWP%252BZEXQhx5CfWEnRPD%252BklUQqy0xkSt0gyqYpC85DbiHkjFAlHgjFbyje4wo5hGQQrdqC6a38cFk4DqS1j5J5S44ScauOx0Aa6EE9CboVCln5YubNlIk0HMSsGyd06%252BOkDKccRm3RSVtKoAx2ganGrfY40oLg9p3YW94xycq8pQO%252F0ugMOuPWPCn5kyVGX3ovk%252B1VMB4u4bgPTyucef6Tz2MUFkE1A4QJJADPmPQYl6lfAz%252Bc41s%252F5Ba4I%252Bb73sgt7RTQo1B6W64msZJXbK3vg%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=172df478c5afd056ab5a3690d7b4ed91dd9b7b8d0369f792bdcfc2a9693605b0&width=1200&auto=webp",
-   "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.199 per maand 37 m² 1 kamer Gestoffeerd",
-   "area": "Zoetermeer",
-   "first_seen": "2026-12-08T17:05:07+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "woonstad-2926c28c99a8",
@@ -1230,7 +1254,7 @@
    "extra": "Kamer 1e Jerichostraat 60 B 02 Bewaar als favoriet 3061 GH Rotterdam (Kralingen West) € 924 per maand 97 m² 1 kamer Kaal Aperta Estate Management",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1250,7 +1274,7 @@
    "extra": "Kamer Bergselaan Bewaar als favoriet 3038 CB Rotterdam (Bergpolder) € 672 per maand 20 m² 1 kamer Gestoffeerd Rent an Apartment",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1270,7 +1294,7 @@
    "extra": "Kamer Claes de Vrieselaan Bewaar als favoriet 3021 JJ Rotterdam (Middelland) Prijs op aanvraag 10 m² 1 kamer Gestoffeerd Max Rental",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1290,7 +1314,7 @@
    "extra": "Kamer Claes de Vrieselaan Bewaar als favoriet 3021 JJ Rotterdam (Middelland) € 859 per maand 18 m² 1 kamer Gestoffeerd Max Rental",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1310,7 +1334,7 @@
    "extra": "Huis Meent Bewaar als favoriet 3011 JN Rotterdam (Stadsdriehoek) € 1.500 per maand 85 m² 3 kamers Gestoffeerd Your Rental Assistant",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1330,7 +1354,7 @@
    "extra": "Kamer Speldenmakerssteeg Bewaar als favoriet 2801 XM Gouda (Nieuwe Markt e.o.) € 650 per maand 20 m² 5 kamers Gestoffeerd Living Today",
    "area": "Gouda",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1350,7 +1374,7 @@
    "extra": "Appartement Buitenbassinweg Bewaar als favoriet 3063 TC Rotterdam (De Esch) € 1.450 per maand 81 m² 3 kamers 1991",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1370,7 +1394,7 @@
    "extra": "Kamer Claes de Vrieselaan Bewaar als favoriet 3021 JJ Rotterdam (Middelland) € 859 per maand 18 m² 1 kamer Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1390,7 +1414,7 @@
    "extra": "Kamer Bergselaan Bewaar als favoriet 3038 CB Rotterdam (Bergpolder) € 672 per maand 20 m² 1 kamer Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1410,7 +1434,7 @@
    "extra": "Kamer 1e Jerichostraat Bewaar als favoriet 3061 GH Rotterdam (Kralingen West) € 924 per maand 97 m² 1 kamer Kaal",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1430,7 +1454,7 @@
    "extra": "Kamer Claes de Vrieselaan Bewaar als favoriet 3021 JJ Rotterdam (Middelland) Prijs op aanvraag 10 m² 1 kamer Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1450,7 +1474,7 @@
    "extra": "Huis Meent Bewaar als favoriet 3011 JN Rotterdam (Stadsdriehoek) € 1.500 per maand 85 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1470,7 +1494,7 @@
    "extra": "Kamer Speldenmakerssteeg Bewaar als favoriet 2801 XM Gouda (Nieuwe Markt e.o.) € 650 per maand 20 m² 5 kamers Gestoffeerd",
    "area": "Gouda",
    "first_seen": "2026-12-07T17:41:45+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1559,7 +1583,7 @@
    "extra": "Appartement Pasteursingel Bewaar als favoriet 3028 EH Rotterdam (Oud Mathenesse) Kale huurprijs € 970 per maand Totale huurprijs Transparant € 1.010 per maand 80 m² 3 kamers Gestoffeerd Rotsvast Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-12-05T17:08:29+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1581,7 +1605,7 @@
    "first_seen": "2026-12-05T17:08:29+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "huurwoningen-90a0085a4587",
@@ -1601,7 +1625,7 @@
    "first_seen": "2026-12-05T07:07:40+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-e8d172a220ac",
@@ -1621,7 +1645,7 @@
    "first_seen": "2026-12-05T07:07:40+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "schep-bed07eca67ee",
@@ -1662,7 +1686,7 @@
    "extra": "Appartement Pasteursingel Bewaar als favoriet 3028 EH Rotterdam (Oud Mathenesse) Kale huurprijs € 970 per maand Totale huurprijs Transparant € 1.010 per maand 80 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T17:15:29+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1682,7 +1706,7 @@
    "extra": "Appartement Franselaan 278 C Bewaar als favoriet 3028 AT Rotterdam (Oud Mathenesse) € 974 per maand 82 m² 4 kamers Kaal Rental Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T10:08:49+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1702,7 +1726,7 @@
    "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AD Rotterdam (Tussendijken) € 1.127 per maand 62 m² 3 kamers Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T10:08:49+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1722,7 +1746,7 @@
    "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AD Rotterdam (Tussendijken) € 1.127 per maand 62 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T10:08:49+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1742,7 +1766,7 @@
    "extra": "Studio Prinsenlaan Bewaar als favoriet 3067 TZ Rotterdam (Het Lage Land) € 920 per maand 44 m² 1 kamer 1983",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T10:08:49+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1762,7 +1786,7 @@
    "extra": "Appartement Winterdijk Bewaar als favoriet 2801 SJ Gouda (Nieuwe Park Oost) € 1.462 per maand 93 m² 3 kamers 2013",
    "area": "Gouda",
    "first_seen": "2026-12-04T10:08:49+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1784,7 +1808,7 @@
    "first_seen": "2026-12-04T10:08:49+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "huurwoningen-be225a197fd0",
@@ -1804,7 +1828,7 @@
    "first_seen": "2026-12-04T10:08:49+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "woonstad-39026e28834f",
@@ -1930,7 +1954,7 @@
    "extra": "Kamer Houtlaan Bewaar als favoriet 3016 DA Rotterdam (Nieuwe Werk) € 795 per maand 38 m² 1 kamer Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-12-03T17:11:48+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1950,7 +1974,7 @@
    "extra": "Kamer Houtlaan Bewaar als favoriet 3016 DA Rotterdam (Nieuwe Werk) € 795 per maand 38 m² 1 kamer Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-03T17:11:48+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1970,7 +1994,7 @@
    "extra": "Appartement Osseweistraat Bewaar als favoriet 3023 DD Rotterdam (Nieuwe Westen) Kale huurprijs € 860 per maand Totale huurprijs Transparant € 1.200 per maand 42 m² 2 kamers Gemeubileerd Alleen bij ons",
    "area": "Rotterdam",
    "first_seen": "2026-12-03T17:11:48+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -1992,7 +2016,7 @@
    "first_seen": "2026-12-03T17:11:48+00:00",
    "last_seen": "2026-12-04T17:15:29+00:00",
    "active": false,
-   "missed": 8
+   "missed": 9
   },
   {
    "id": "vesteda-dc617c0153b2",
@@ -2336,7 +2360,7 @@
    "extra": "Appartement Mauritsstraat Bewaar als favoriet 3012 CH Rotterdam (Cool) € 1.315 per maand 22 m² 2 kamers Gestoffeerd of gemeubileerd Hospitality Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2356,7 +2380,7 @@
    "extra": "Appartement Groen van Prinstererstraat Bewaar als favoriet 3038 RC Rotterdam (Bergpolder) € 1.400 per maand 69 m² 3 kamers Gestoffeerd Rent an Apartment",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2376,7 +2400,7 @@
    "extra": "Appartement Vijverhofstraat Bewaar als favoriet 3032 SM Rotterdam (Agniesebuurt) € 1.200 per maand 26 m² 2 kamers Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2396,7 +2420,7 @@
    "extra": "Appartement Grote Beer Bewaar als favoriet 3067 TR Rotterdam (Oosterflank) € 1.249 per maand 74 m² 3 kamers",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2416,7 +2440,7 @@
    "extra": "Appartement Admiraal de Ruyterweg Bewaar als favoriet 3031 AA Rotterdam (Rubroek) € 1.153 per maand 63 m² 3 kamers 1986",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2436,7 +2460,7 @@
    "extra": "Appartement Vijverhofstraat Bewaar als favoriet 3032 SM Rotterdam (Agniesebuurt) € 1.200 per maand 26 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2456,7 +2480,7 @@
    "extra": "Appartement Groen van Prinstererstraat Bewaar als favoriet 3038 RC Rotterdam (Bergpolder) € 1.400 per maand 69 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T17:11:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2478,7 +2502,7 @@
    "first_seen": "2026-12-02T17:11:09+00:00",
    "last_seen": "2026-12-03T17:11:48+00:00",
    "active": false,
-   "missed": 10
+   "missed": 11
   },
   {
    "id": "pararius-1da6f3596dac",
@@ -2496,7 +2520,7 @@
    "extra": "Appartement G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.443 per maand 52 m² 2 kamers Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T07:06:17+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2516,7 +2540,7 @@
    "extra": "Appartement Huidenclubplein Bewaar als favoriet 3029 PB Rotterdam (Bospolder) € 1.326 per maand 65 m² 2 kamers 2023",
    "area": "Rotterdam",
    "first_seen": "2026-12-02T07:06:17+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2538,7 +2562,7 @@
    "first_seen": "2026-12-02T07:06:17+00:00",
    "last_seen": "2026-12-02T17:11:09+00:00",
    "active": false,
-   "missed": 11
+   "missed": 12
   },
   {
    "id": "stadswonen-28951bd5e54b",
@@ -2745,7 +2769,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.177 per maand 37 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-12-01T17:22:20+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2765,7 +2789,7 @@
    "extra": "Appartement G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.443 per maand 52 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-12-01T17:22:20+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -2785,7 +2809,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.177 per maand 37 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-12-01T17:22:20+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3225,7 +3249,7 @@
    "extra": "Appartement Bredestraat Bewaar als favoriet 3011 RC Rotterdam (Stadsdriehoek) € 953 per maand 84 m² 6 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3245,7 +3269,7 @@
    "extra": "Appartement Bredestraat Bewaar als favoriet 3011 RC Rotterdam (Stadsdriehoek) € 967 per maand 52 m² 3 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3265,7 +3289,7 @@
    "extra": "Studio Eendrachtsweg Bewaar als favoriet 3012 LC Rotterdam (Cool) Kale huurprijs € 921 per maand Totale huurprijs Transparant € 1.021 per maand 33 m² 1 kamer Gestoffeerd Jeeko BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3285,7 +3309,7 @@
    "extra": "Appartement Joost Banckertsplaats Bewaar als favoriet 3012 HD Rotterdam (Cool) € 1.333 per maand 62 m² 3 kamers Kaal GoHome",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3305,7 +3329,7 @@
    "extra": "Studio Jan Porcellisstraat Bewaar als favoriet 3021 TP Rotterdam (Middelland) € 1.400 per maand 51 m² 2 kamers Kaal Huurwoning in Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3325,7 +3349,7 @@
    "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AG Rotterdam (Tussendijken) € 1.300 per maand 30 m² 2 kamers Gemeubileerd Expat Quality Housing",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3345,7 +3369,7 @@
    "extra": "Appartement 2e Middellandstraat 12 1 Bewaar als favoriet 3021 BN Rotterdam (Middelland) € 843 per maand 51 m² 2 kamers 1906 LIV Residential",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3365,7 +3389,7 @@
    "extra": "Appartement Middellandplein Bewaar als favoriet 3021 BV Rotterdam (Middelland) € 1.240 per maand 35 m² 1 kamer Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3385,7 +3409,7 @@
    "extra": "Appartement Mathenesserdijk Bewaar als favoriet 3026 GA Rotterdam (Tussendijken) € 1.100 per maand 93 m² 5 kamers Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3405,7 +3429,7 @@
    "extra": "Kamer Houtlaan Bewaar als favoriet 3016 DA Rotterdam (Nieuwe Werk) € 995 per maand 20 m² 1 kamer Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3425,7 +3449,7 @@
    "extra": "Kamer Beukelsdijk Bewaar als favoriet 3022 DG Rotterdam (Nieuwe Westen) € 980 per maand 19 m² 1 kamer Gemeubileerd Expat Housing Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3445,7 +3469,7 @@
    "extra": "Appartement Schaepmanstraat 15 1 Bewaar als favoriet 3027 CC Rotterdam (Spangen) € 768 per maand 46 m² 2 kamers 1925 LIV Residential",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3465,7 +3489,7 @@
    "extra": "Appartement Diergaardesingel 96 B Bewaar als favoriet 3014 AH Rotterdam (Oude Westen) Kale huurprijs € 922 per maand Totale huurprijs Transparant € 952 per maand 35 m² 2 kamers Gestoffeerd Woonzeker Rentals",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3485,7 +3509,7 @@
    "extra": "Appartement Vierambachtsstraat Bewaar als favoriet 3023 AT Rotterdam (Nieuwe Westen) € 1.090 per maand 35 m² 2 kamers Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3505,7 +3529,7 @@
    "extra": "Appartement Grotekerkplein Bewaar als favoriet 3011 GD Rotterdam (Stadsdriehoek) € 1.340 per maand 33 m² 2 kamers Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3525,7 +3549,7 @@
    "extra": "Studio Adrien Mildersstraat Bewaar als favoriet 3022 NJ Rotterdam (Nieuwe Westen) Kale huurprijs € 1.493 per maand Totale huurprijs Transparant € 1.500 per maand 20 m² 2 kamers Gemeubileerd BenHousing",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3545,7 +3569,7 @@
    "extra": "Studio Noordschans Bewaar als favoriet 3026 VZ Rotterdam (Tussendijken) Kale huurprijs € 1.363 per maand Totale huurprijs Transparant € 1.600 per maand 14 m² 2 kamers Gemeubileerd Rotsvast Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3565,7 +3589,7 @@
    "extra": "Appartement Middellandplein Bewaar als favoriet 3021 BV Rotterdam (Middelland) € 1.395 per maand 35 m² 1 kamer Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3585,7 +3609,7 @@
    "extra": "Kamer Willemskade Bewaar als favoriet 3016 DK Rotterdam (Nieuwe Werk) € 824 per maand 16 m² 1 kamer Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3605,7 +3629,7 @@
    "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AE Rotterdam (Tussendijken) € 985 per maand 70 m² 4 kamers Kaal At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3625,7 +3649,7 @@
    "extra": "Appartement Kortekade Bewaar als favoriet 3062 GP Rotterdam (Kralingen Oost) € 1.257 per maand 58 m² 2 kamers Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3645,7 +3669,7 @@
    "extra": "Kamer Volmarijnstraat Bewaar als favoriet 3021 XK Rotterdam (Middelland) € 775 per maand 16 m² 1 kamer Kaal At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3665,7 +3689,7 @@
    "extra": "Appartement Adrien Mildersstraat Bewaar als favoriet 3022 NG Rotterdam (Nieuwe Westen) € 1.495 per maand 65 m² 2 kamers Gemeubileerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3685,7 +3709,7 @@
    "extra": "Kamer Waterloostraat Bewaar als favoriet 3062 TS Rotterdam (Kralingen Oost) € 995 per maand 13 m² 1 kamer Gemeubileerd Rotterdam Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3705,7 +3729,7 @@
    "extra": "Studio Witte de Withstraat Bewaar als favoriet 3012 BT Rotterdam (Cool) € 1.200 per maand 45 m² 1 kamer Gemeubileerd Rotterdam Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3725,7 +3749,7 @@
    "extra": "Studio Witte de Withstraat Bewaar als favoriet 3012 BT Rotterdam (Cool) € 1.200 per maand 50 m² 1 kamer Gemeubileerd Rotterdam Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3745,7 +3769,7 @@
    "extra": "Studio Oudedijk Bewaar als favoriet 3061 AB Rotterdam (Kralingen West) € 1.450 per maand 25 m² 1 kamer Gemeubileerd Rotterdam Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3765,7 +3789,7 @@
    "extra": "Studio Oudedijk Bewaar als favoriet 3061 AB Rotterdam (Kralingen West) € 1.495 per maand 20 m² 1 kamer Gemeubileerd Rotterdam Apartments",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3785,7 +3809,7 @@
    "extra": "Appartement Vierambachtsstraat 28 Bewaar als favoriet 3023 AN Rotterdam (Nieuwe Westen) € 1.425 per maand 65 m² 2 kamers 1000 LIV Residential",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3805,7 +3829,7 @@
    "extra": "Appartement K.P. van der Mandelelaan Bewaar als favoriet 3062 MB Rotterdam (Kralingen Oost) € 1.450 per maand 41 m² 2 kamers Gemeubileerd Wooove B.V.",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3825,7 +3849,7 @@
    "extra": "Appartement Blaak Bewaar als favoriet 3011 GB Rotterdam (Stadsdriehoek) € 1.050 per maand 45 m² 2 kamers 2026 Wooove B.V.",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3845,7 +3869,7 @@
    "extra": "Appartement Blaak Bewaar als favoriet 3011 GB Rotterdam (Stadsdriehoek) € 1.299 per maand 60 m² 2 kamers 2026 Wooove B.V.",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3865,7 +3889,7 @@
    "extra": "Appartement Joost Banckertsplaats Bewaar als favoriet 3012 HD Rotterdam (Cool) € 1.333 per maand 62 m² 3 kamers Kaal",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3885,7 +3909,7 @@
    "extra": "Appartement Bredestraat Bewaar als favoriet 3011 RC Rotterdam (Stadsdriehoek) € 967 per maand 52 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3905,7 +3929,7 @@
    "extra": "Appartement Bredestraat Bewaar als favoriet 3011 RC Rotterdam (Stadsdriehoek) € 953 per maand 84 m² 6 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3925,7 +3949,7 @@
    "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AG Rotterdam (Tussendijken) € 1.300 per maand 30 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3945,7 +3969,7 @@
    "extra": "Studio Eendrachtsweg Bewaar als favoriet 3012 LC Rotterdam (Cool) Kale huurprijs € 921 per maand Totale huurprijs Transparant € 1.021 per maand 33 m² 1 kamer Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3965,7 +3989,7 @@
    "extra": "Studio Jan Porcellisstraat Bewaar als favoriet 3021 TP Rotterdam (Middelland) € 1.400 per maand 51 m² 2 kamers Kaal",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -3985,7 +4009,7 @@
    "extra": "Kamer Snoekstraat Bewaar als favoriet 3025 PM Rotterdam (Bospolder) Kale huurprijs € 850 per maand Totale huurprijs Transparant € 1.000 per maand 16 m² 1 kamer Gestoffeerd Alleen bij ons",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4005,7 +4029,7 @@
    "extra": "Studio Noordschans Bewaar als favoriet 3026 VZ Rotterdam (Tussendijken) Kale huurprijs € 1.363 per maand Totale huurprijs Transparant € 1.600 per maand 14 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4025,7 +4049,7 @@
    "extra": "Kamer Haringvliet Bewaar als favoriet 3011 TD Rotterdam (Stadsdriehoek) € 362 per maand 20 m² 1 kamer",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4045,7 +4069,7 @@
    "extra": "Kamer Haringvliet Bewaar als favoriet 3011 TD Rotterdam (Stadsdriehoek) € 362 per maand 20 m² 1 kamer",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4065,7 +4089,7 @@
    "extra": "Appartement Blaak Bewaar als favoriet 3011 GB Rotterdam (Stadsdriehoek) € 1.050 per maand 45 m² 2 kamers 2026",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4085,7 +4109,7 @@
    "extra": "Appartement Blaak Bewaar als favoriet 3011 GB Rotterdam (Stadsdriehoek) € 1.299 per maand 60 m² 2 kamers 2026",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4105,7 +4129,7 @@
    "extra": "Appartement Middellandplein Bewaar als favoriet 3021 BV Rotterdam (Middelland) € 1.240 per maand 35 m² 1 kamer Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4125,7 +4149,7 @@
    "extra": "Appartement Abraham Kuyperlaan Bewaar als favoriet 3038 PK Rotterdam (Bergpolder) € 800 per maand 71 m² 2 kamers 1933",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4145,7 +4169,7 @@
    "extra": "Appartement K.P. van der Mandelelaan Bewaar als favoriet 3062 MB Rotterdam (Kralingen Oost) € 1.450 per maand 41 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4165,7 +4189,7 @@
    "extra": "Appartement Schaepmanstraat Bewaar als favoriet 3027 CC Rotterdam (Spangen) € 768 per maand 46 m² 2 kamers",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4185,27 +4209,7 @@
    "extra": "Appartement Vierambachtsstraat Bewaar als favoriet 3023 AT Rotterdam (Nieuwe Westen) € 1.090 per maand 35 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-49468ab7caa3",
-   "source": "huurwoningen",
-   "title": "Appartement Mathenesserdijk",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/98ebcb70/mathenesserdijk/",
-   "price": 1100,
-   "price_text": "€ 1.100 per maand",
-   "address": "3026 GA Rotterdam (Tussendijken)",
-   "postcode": "3026 GA",
-   "wijk": "Tussendijken",
-   "rooms": 5,
-   "surface": 93,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/98ebcb70-9c92-57a9-84a4-bf66df6ef8bf/b71e2472-91f7-5242-b617-f879eab83f33?original_uri=https%3A%2F%2Fathomevastgoed.nl%2Fimage%3Fid%3D218643%26wm%3D1%26size%3Dlarge&sig=0d3addecd4900b0d1e029823f6167de7381fcf3abc790a318fff0e76d66199cf&width=1200&auto=webp",
-   "extra": "Appartement Mathenesserdijk Bewaar als favoriet 3026 GA Rotterdam (Tussendijken) € 1.100 per maand 93 m² 5 kamers Gestoffeerd",
-   "area": "Rotterdam",
-   "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4225,27 +4229,27 @@
    "extra": "Appartement Vierambachtsstraat Bewaar als favoriet 3023 AN Rotterdam (Nieuwe Westen) € 1.425 per maand 65 m² 2 kamers",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
   {
-   "id": "huurwoningen-16a40e95ea1b",
+   "id": "huurwoningen-49468ab7caa3",
    "source": "huurwoningen",
-   "title": "Appartement Groen van Prinstererstraat",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/6cd809ef/groen-van-prinstererstraat/",
-   "price": 1000,
-   "price_text": "€ 1.000 per maand",
-   "address": "3038 RG Rotterdam (Bergpolder)",
-   "postcode": "3038 RG",
-   "wijk": "Bergpolder",
-   "rooms": 3,
-   "surface": 73,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/6cd809ef-3b42-5bcc-8a97-9144bfaf7e71/e49c9bea-48b5-5f40-b7e5-6d53ccb3f4a4?original_uri=https%3A%2F%2Fathomevastgoed.nl%2Fimage%3Fid%3D218574%26wm%3D1%26size%3Dlarge&sig=16d193863878dff1d125b0c89996b63e94282a70d87a1dac8dcc7ef42d26e561&width=1200&auto=webp",
-   "extra": "Appartement Groen van Prinstererstraat Bewaar als favoriet 3038 RG Rotterdam (Bergpolder) € 1.000 per maand 73 m² 3 kamers Gestoffeerd",
+   "title": "Appartement Mathenesserdijk",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/98ebcb70/mathenesserdijk/",
+   "price": 1100,
+   "price_text": "€ 1.100 per maand",
+   "address": "3026 GA Rotterdam (Tussendijken)",
+   "postcode": "3026 GA",
+   "wijk": "Tussendijken",
+   "rooms": 5,
+   "surface": 93,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/98ebcb70-9c92-57a9-84a4-bf66df6ef8bf/b71e2472-91f7-5242-b617-f879eab83f33?original_uri=https%3A%2F%2Fathomevastgoed.nl%2Fimage%3Fid%3D218643%26wm%3D1%26size%3Dlarge&sig=0d3addecd4900b0d1e029823f6167de7381fcf3abc790a318fff0e76d66199cf&width=1200&auto=webp",
+   "extra": "Appartement Mathenesserdijk Bewaar als favoriet 3026 GA Rotterdam (Tussendijken) € 1.100 per maand 93 m² 5 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4265,7 +4269,27 @@
    "extra": "Appartement Schiedamseweg Bewaar als favoriet 3026 AE Rotterdam (Tussendijken) € 985 per maand 70 m² 4 kamers Kaal",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-16a40e95ea1b",
+   "source": "huurwoningen",
+   "title": "Appartement Groen van Prinstererstraat",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/6cd809ef/groen-van-prinstererstraat/",
+   "price": 1000,
+   "price_text": "€ 1.000 per maand",
+   "address": "3038 RG Rotterdam (Bergpolder)",
+   "postcode": "3038 RG",
+   "wijk": "Bergpolder",
+   "rooms": 3,
+   "surface": 73,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/6cd809ef-3b42-5bcc-8a97-9144bfaf7e71/e49c9bea-48b5-5f40-b7e5-6d53ccb3f4a4?original_uri=https%3A%2F%2Fathomevastgoed.nl%2Fimage%3Fid%3D218574%26wm%3D1%26size%3Dlarge&sig=16d193863878dff1d125b0c89996b63e94282a70d87a1dac8dcc7ef42d26e561&width=1200&auto=webp",
+   "extra": "Appartement Groen van Prinstererstraat Bewaar als favoriet 3038 RG Rotterdam (Bergpolder) € 1.000 per maand 73 m² 3 kamers Gestoffeerd",
+   "area": "Rotterdam",
+   "first_seen": "2026-11-30T21:15:04+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4285,7 +4309,7 @@
    "extra": "Studio Witte de Withstraat Bewaar als favoriet 3012 BT Rotterdam (Cool) € 1.150 per maand 50 m² 1 kamer Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -4307,7 +4331,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-09T17:05:08+00:00",
    "active": true,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "huurwoningen-651371cc08dc",
@@ -4327,7 +4351,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-09T17:05:08+00:00",
    "active": true,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "huurwoningen-438bed144984",
@@ -4347,7 +4371,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-09T17:05:08+00:00",
    "active": true,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "huurwoningen-cbfe8ecb22b4",
@@ -4366,8 +4390,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "pararius-36afbf8f79bc",
@@ -4387,7 +4411,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "huurwoningen-e2de8545ca91",
@@ -4407,7 +4431,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "huurwoningen-2a6dd834d9e8",
@@ -4427,7 +4451,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "huurwoningen-a94962aad002",
@@ -4447,7 +4471,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-c514ae4f882b",
@@ -4467,7 +4491,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-f847df25bfef",
@@ -4487,7 +4511,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-3f7570941fa0",
@@ -4507,7 +4531,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-7c9092c9f638",
@@ -4527,7 +4551,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-078beaccdc83",
@@ -4547,7 +4571,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-06T07:05:23+00:00",
    "active": false,
-   "missed": 5
+   "missed": 6
   },
   {
    "id": "huurwoningen-18ace5e68b68",
@@ -4567,7 +4591,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-05T07:07:40+00:00",
    "active": false,
-   "missed": 7
+   "missed": 8
   },
   {
    "id": "huurwoningen-4902ebb42d66",
@@ -4587,7 +4611,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-05T07:07:40+00:00",
    "active": false,
-   "missed": 7
+   "missed": 8
   },
   {
    "id": "huurwoningen-8dce14350383",
@@ -4607,7 +4631,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-05T07:07:40+00:00",
    "active": false,
-   "missed": 7
+   "missed": 8
   },
   {
    "id": "pararius-ca5c39e63660",
@@ -4627,7 +4651,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-04T10:08:49+00:00",
    "active": false,
-   "missed": 9
+   "missed": 10
   },
   {
    "id": "pararius-44473dcda591",
@@ -4647,7 +4671,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-03T17:11:48+00:00",
    "active": false,
-   "missed": 10
+   "missed": 11
   },
   {
    "id": "huurwoningen-598e1c8ffe35",
@@ -4667,7 +4691,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-03T17:11:48+00:00",
    "active": false,
-   "missed": 10
+   "missed": 11
   },
   {
    "id": "huurwoningen-9aaa97202b01",
@@ -4687,7 +4711,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-03T17:11:48+00:00",
    "active": false,
-   "missed": 10
+   "missed": 11
   },
   {
    "id": "pararius-cb6bd086f607",
@@ -4707,7 +4731,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T17:11:09+00:00",
    "active": false,
-   "missed": 11
+   "missed": 12
   },
   {
    "id": "huurwoningen-a7d922ce7bc5",
@@ -4727,7 +4751,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T17:11:09+00:00",
    "active": false,
-   "missed": 11
+   "missed": 12
   },
   {
    "id": "pararius-462bc7b4a899",
@@ -4747,7 +4771,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "pararius-d1b47100de29",
@@ -4767,7 +4791,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "pararius-c755fba657a0",
@@ -4787,7 +4811,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-90f22be67c9e",
@@ -4807,7 +4831,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-ea34b7d35b8b",
@@ -4827,7 +4851,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-f23c41456dd8",
@@ -4847,7 +4871,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-fa91f6c03b49",
@@ -4867,7 +4891,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-01T17:22:20+00:00",
    "active": false,
-   "missed": 13
+   "missed": 14
   },
   {
    "id": "huurwoningen-3270565f577d",
@@ -4887,7 +4911,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-01T17:22:20+00:00",
    "active": false,
-   "missed": 13
+   "missed": 14
   },
   {
    "id": "huurwoningen-1345c3a3519c",
@@ -4907,7 +4931,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-12-01T17:22:20+00:00",
    "active": false,
-   "missed": 13
+   "missed": 14
   },
   {
    "id": "pararius-89c2c90ca1ce",
@@ -4927,7 +4951,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 13,
+   "missed": 14,
    "detail_checked": true,
    "detail_text": "Appartement te huur Karel Doormanstraat, Rotterdam te huur voor € 1.450, 50 m². Appartement huren aan de Karel Doormanstraat in Rotterdam? Kijk op Pararius. Huur Rotterdam Centrum Rotterdam Centrum Cool Karel Doormanstraat Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Transparante huurprijs Ik begrijp het De makelaar, die deze woning aanbiedt, heeft een gedetailleerde opbouw van de huurprijs gegeven. Hierdoor is inzichtelijk wat de totale huurprijs is (inclusief bijkomende kosten zoals elektriciteit, internet of servicekosten), zodat jij weet waar je aan toe bent. Als een makelaar de totale huurprijs invult, noemen wij dit een transparante huurprijs. Wij doen er alles aan om jou duidelijkheid te geven over de te betalen huurprijs. Heb je toch twijfels of zie je een andere huurprijs op de website van de makelaar? Laat het ons weten . Meer informatie Ik begrijp het Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Te huur: Appartement Karel Doormanstraat in Rotterdam Bekijk kaart 3012 GR (Cool) Kale huurpijs: € 1.450 per maand 50 m² 2 kamers Gemeubileerd Meer info Beschrijving Stijlvol wonen in hartje Rotterdam – De Karel Doorman! Op zoek naar een prachtig stadsappartement op een toplocatie? Dit volledig gemeubileerde appartement van circa 50 m² op de 13e verdieping van het iconische wooncomplex De Karel Doorman biedt alles voor comfo"
   },
@@ -4949,7 +4973,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "huurwoningen-e80cff38ca50",
@@ -4969,7 +4993,7 @@
    "first_seen": "2026-11-30T21:15:04+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "woonstad-13989dbc4274",
@@ -5190,7 +5214,7 @@
    "extra": "Appartement Gordelweg Bewaar als favoriet 3037 AD Rotterdam (Liskwartier) € 1.400 per maand 25 m² 2 kamers Gemeubileerd BenHousing",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5210,7 +5234,7 @@
    "extra": "Appartement Zwart Janstraat Bewaar als favoriet 3035 AS Rotterdam (Oude Noorden) € 1.290 per maand 30 m² 2 kamers Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5230,7 +5254,7 @@
    "extra": "Appartement Gravin Adélastraat 84 Bewaar als favoriet 3032 HA Rotterdam (Oude Noorden) € 1.350 per maand 62 m² 2 kamers Gemeubileerd Rental Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5250,7 +5274,7 @@
    "extra": "Appartement Frits Ruysstraat Bewaar als favoriet 3061 MC Rotterdam (Kralingen West) € 995 per maand 50 m² 2 kamers Gemeubileerd Rent an Apartment",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5270,7 +5294,7 @@
    "extra": "Appartement Oostzeedijk Bewaar als favoriet 3063 CB Rotterdam (Struisenburg) € 1.084 per maand 59 m² 2 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5290,7 +5314,7 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.166 per maand 65 m² 3 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5310,7 +5334,7 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.098 per maand 59 m² 2 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5330,7 +5354,7 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.159 per maand 64 m² 2 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5350,7 +5374,7 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.194 per maand 67 m² 3 kamers Gestoffeerd realestate.nl",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5370,7 +5394,7 @@
    "extra": "Appartement Walenburgerweg Bewaar als favoriet 3033 AK Rotterdam (Provenierswijk) Kale huurprijs € 1.300 per maand Totale huurprijs Transparant € 1.795 per maand 76 m² 3 kamers Gemeubileerd Smoes Vastgoed",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5390,7 +5414,7 @@
    "extra": "Appartement Schiekade 81 D Bewaar als favoriet 3033 BE Rotterdam (Agniesebuurt) € 1.326 per maand 58 m² 2 kamers Gemeubileerd VERRA Makelaars Rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5410,7 +5434,7 @@
    "extra": "Appartement Zwart Janstraat Bewaar als favoriet 3035 AS Rotterdam (Oude Noorden) € 650 per maand 25 m² 1 kamer 1892 HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5430,7 +5454,7 @@
    "extra": "Appartement Proveniersstraat Bewaar als favoriet 3033 CN Rotterdam (Provenierswijk) € 1.295 per maand 30 m² 1 kamer Gemeubileerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5450,7 +5474,7 @@
    "extra": "Appartement Spoorsingel 70 1 Bewaar als favoriet 3033 GP Rotterdam (Provenierswijk) € 1.228 per maand 83 m² 3 kamers 1899 LIV Residential",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5470,7 +5494,7 @@
    "extra": "Appartement Abraham Kuyperlaan Bewaar als favoriet 3038 PK Rotterdam (Bergpolder) € 800 per maand 71 m² 2 kamers 1933 Rent an Apartment",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5490,7 +5514,7 @@
    "extra": "Appartement G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.400 per maand 50 m² 2 kamers Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5510,7 +5534,7 @@
    "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.390 per maand 43 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5530,7 +5554,7 @@
    "extra": "Appartement G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.415 per maand 43 m² 2 kamers Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5550,7 +5574,7 @@
    "extra": "Appartement Groen van Prinstererstraat Bewaar als favoriet 3038 RG Rotterdam (Bergpolder) € 1.000 per maand 73 m² 3 kamers Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5570,7 +5594,7 @@
    "extra": "Appartement Raam Bewaar als favoriet 2801 VJ Gouda (Raam e.o.) € 1.250 per maand Transparant Meer informatie 56 m² 2 kamers Gestoffeerd Pactum Vastgoed",
    "area": "Gouda",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5590,7 +5614,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) Kale huurprijs € 1.214 per maand Totale huurprijs Transparant € 1.333 per maand 37 m² 1 kamer Gestoffeerd Codomo",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5610,7 +5634,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.230 per maand 41 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5630,7 +5654,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.169 per maand 37 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5650,7 +5674,7 @@
    "extra": "Appartement Hoge Filterweg Bewaar als favoriet 3063 KM Rotterdam (De Esch) € 1.250 per maand 84 m² 3 kamers 1992",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5670,7 +5694,7 @@
    "extra": "Appartement Gravin Adélastraat Bewaar als favoriet 3032 HA Rotterdam (Oude Noorden) € 1.350 per maand 62 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5690,7 +5714,7 @@
    "extra": "Appartement Zwart Janstraat Bewaar als favoriet 3035 AS Rotterdam (Oude Noorden) € 1.290 per maand 30 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5710,7 +5734,7 @@
    "extra": "Appartement Oostzeedijk Bewaar als favoriet 3063 CB Rotterdam (Struisenburg) € 1.084 per maand 59 m² 2 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5730,27 +5754,7 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.166 per maand 65 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huurwoningen-71341f796a17",
-   "source": "huurwoningen",
-   "title": "Appartement Zwart Janstraat",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/a644c0a2/zwart-janstraat/",
-   "price": 650,
-   "price_text": "€ 650 per maand",
-   "address": "3035 AS Rotterdam (Oude Noorden)",
-   "postcode": "3035 AS",
-   "wijk": "Oude Noorden",
-   "rooms": 1,
-   "surface": 25,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/a644c0a2-3943-5392-ba9f-eb880670d369/8abc90bd-6fc0-5dde-bcc3-533f5fc48e96?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_be84b509-336f-48dc-8d85-003795ff4c26%2Flistings%2Flisting_f849860f-2b51-4621-ac8b-e3952879177c%2Fmedia%2F655776380c05e.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb19iZTg0YjUwOS0zMzZmLTQ4ZGMtOGQ4NS0wMDM3OTVmZjRjMjYvbGlzdGluZ3MvbGlzdGluZ19mODQ5ODYwZi0yYjUxLTQ2MjEtYWM4Yi1lMzk1Mjg3OTE3N2MvbWVkaWEvNjU1Nzc2MzgwYzA1ZS5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DkkUYJ3qKgpYV03oRdw39k004yh%252BFaiOauHeosJt6a94lydHKeDH5ug%252B56gA6gTqkQGlHpmtpyaMLsfv1YGYXPlbM6auug8on0%252Fl0YBIJCfja9duB6blGx%252B%252Bq3ukFw46mvJDmYO3uGPc2nhezEXIxxoJTs%252BWBp9rH9dD2SZNMXPIDizhE9A869G2BWYmk3SHKgA6dJ1ZgGRNdE0k8509vTvqcRue5IeSZKtZBjggGezMY4mXYTVswaRJMYzo9oeocayr1ViLwEPaur%252FUG%252Fo%252B%252B1y2HMxxbbgg0yFB%252FLS%252F1T7ZVtVApznGQVJzF9akb6Bh6SZiz8tIXN8uXo0mx3qGRhg%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=450602721525fe99e88ddc011eeaffafbd4b8d738a84cd0821c92b1df5a44459&width=1200&auto=webp",
-   "extra": "Appartement Zwart Janstraat Bewaar als favoriet 3035 AS Rotterdam (Oude Noorden) € 650 per maand 25 m² 1 kamer 1892",
-   "area": "Rotterdam",
-   "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5770,7 +5774,7 @@
    "extra": "Appartement Frits Ruysstraat Bewaar als favoriet 3061 MC Rotterdam (Kralingen West) € 995 per maand 50 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5790,27 +5794,27 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.098 per maand 59 m² 2 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
   {
-   "id": "huurwoningen-c4302752a992",
+   "id": "huurwoningen-71341f796a17",
    "source": "huurwoningen",
-   "title": "Kamer Oudedijk",
-   "url": "https://www.huurwoningen.nl/huren/rotterdam/7143e148/oudedijk/",
-   "price": 875,
-   "price_text": "€ 875 per maand",
-   "address": "3061 AA Rotterdam (Kralingen West)",
-   "postcode": "3061 AA",
-   "wijk": "Kralingen West",
+   "title": "Appartement Zwart Janstraat",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/a644c0a2/zwart-janstraat/",
+   "price": 650,
+   "price_text": "€ 650 per maand",
+   "address": "3035 AS Rotterdam (Oude Noorden)",
+   "postcode": "3035 AS",
+   "wijk": "Oude Noorden",
    "rooms": 1,
-   "surface": 26,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/7143e148-c5fd-59e5-9f83-88ad0a088038/7ba23598-4acc-5935-a4ca-e9c4147a8ebc?original_uri=https%3A%2F%2Fwww.niya.nl%2Fwp-content%2Fuploads%2F2019%2F08%2FK2.1.png&sig=e4a4cdecd02f323083e6d2bb46cad6103a455925ff2ef7fe2558507f835d7958&width=1200&auto=webp&quality=60",
-   "extra": "Kamer Oudedijk Bewaar als favoriet 3061 AA Rotterdam (Kralingen West) € 875 per maand 26 m² 1 kamer",
+   "surface": 25,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/a644c0a2-3943-5392-ba9f-eb880670d369/8abc90bd-6fc0-5dde-bcc3-533f5fc48e96?original_uri=https%3A%2F%2Fd1rf1jwua027xh.cloudfront.net%2Fportfolio_be84b509-336f-48dc-8d85-003795ff4c26%2Flistings%2Flisting_f849860f-2b51-4621-ac8b-e3952879177c%2Fmedia%2F655776380c05e.jpg%3FPolicy%3DeyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6ICJodHRwczovL2QxcmYxand1YTAyN3hoLmNsb3VkZnJvbnQubmV0L3BvcnRmb2xpb19iZTg0YjUwOS0zMzZmLTQ4ZGMtOGQ4NS0wMDM3OTVmZjRjMjYvbGlzdGluZ3MvbGlzdGluZ19mODQ5ODYwZi0yYjUxLTQ2MjEtYWM4Yi1lMzk1Mjg3OTE3N2MvbWVkaWEvNjU1Nzc2MzgwYzA1ZS5qcGciLCAiQ29uZGl0aW9uIjogeyJEYXRlTGVzc1RoYW4iOiB7IkFXUzpFcG9jaFRpbWUiOiAyMTQ3NDgzNjQ3fX19XX0%253D%26Signature%3DkkUYJ3qKgpYV03oRdw39k004yh%252BFaiOauHeosJt6a94lydHKeDH5ug%252B56gA6gTqkQGlHpmtpyaMLsfv1YGYXPlbM6auug8on0%252Fl0YBIJCfja9duB6blGx%252B%252Bq3ukFw46mvJDmYO3uGPc2nhezEXIxxoJTs%252BWBp9rH9dD2SZNMXPIDizhE9A869G2BWYmk3SHKgA6dJ1ZgGRNdE0k8509vTvqcRue5IeSZKtZBjggGezMY4mXYTVswaRJMYzo9oeocayr1ViLwEPaur%252FUG%252Fo%252B%252B1y2HMxxbbgg0yFB%252FLS%252F1T7ZVtVApznGQVJzF9akb6Bh6SZiz8tIXN8uXo0mx3qGRhg%253D%253D%26Key-Pair-Id%3DK194587S03REZY&sig=450602721525fe99e88ddc011eeaffafbd4b8d738a84cd0821c92b1df5a44459&width=1200&auto=webp",
+   "extra": "Appartement Zwart Janstraat Bewaar als favoriet 3035 AS Rotterdam (Oude Noorden) € 650 per maand 25 m² 1 kamer 1892",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5830,7 +5834,27 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.194 per maand 67 m² 3 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
+   "id": "huurwoningen-c4302752a992",
+   "source": "huurwoningen",
+   "title": "Kamer Oudedijk",
+   "url": "https://www.huurwoningen.nl/huren/rotterdam/7143e148/oudedijk/",
+   "price": 875,
+   "price_text": "€ 875 per maand",
+   "address": "3061 AA Rotterdam (Kralingen West)",
+   "postcode": "3061 AA",
+   "wijk": "Kralingen West",
+   "rooms": 1,
+   "surface": 26,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/7143e148-c5fd-59e5-9f83-88ad0a088038/7ba23598-4acc-5935-a4ca-e9c4147a8ebc?original_uri=https%3A%2F%2Fwww.niya.nl%2Fwp-content%2Fuploads%2F2019%2F08%2FK2.1.png&sig=e4a4cdecd02f323083e6d2bb46cad6103a455925ff2ef7fe2558507f835d7958&width=1200&auto=webp&quality=60",
+   "extra": "Kamer Oudedijk Bewaar als favoriet 3061 AA Rotterdam (Kralingen West) € 875 per maand 26 m² 1 kamer",
+   "area": "Rotterdam",
+   "first_seen": "2026-11-30T20:41:09+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5850,7 +5874,7 @@
    "extra": "Appartement Admiraliteitsstraat Bewaar als favoriet 3063 EK Rotterdam (Struisenburg) € 1.159 per maand 64 m² 2 kamers Gestoffeerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5870,7 +5894,7 @@
    "extra": "Appartement Gordelweg Bewaar als favoriet 3037 AD Rotterdam (Liskwartier) € 1.400 per maand 25 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5890,7 +5914,7 @@
    "extra": "Appartement Walenburgerweg Bewaar als favoriet 3033 AK Rotterdam (Provenierswijk) Kale huurprijs € 1.300 per maand Totale huurprijs Transparant € 1.795 per maand 76 m² 3 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5910,7 +5934,7 @@
    "extra": "Appartement Proveniersstraat Bewaar als favoriet 3033 CN Rotterdam (Provenierswijk) € 1.295 per maand 30 m² 1 kamer Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5930,7 +5954,7 @@
    "extra": "Appartement G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.400 per maand 50 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5950,7 +5974,7 @@
    "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.390 per maand 43 m² 1 kamer Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5970,7 +5994,7 @@
    "extra": "Appartement G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.415 per maand 43 m² 2 kamers Gemeubileerd",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -5990,7 +6014,7 @@
    "extra": "Appartement Raam Bewaar als favoriet 2801 VJ Gouda (Raam e.o.) Kale huurprijs € 1.250 per maand Totale huurprijs Transparant € 1.590 per maand 56 m² 2 kamers Gestoffeerd",
    "area": "Gouda",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -6010,7 +6034,7 @@
    "extra": "Kamer Sint Anthoniestraat Bewaar als favoriet 2801 GT Gouda (Nieuwe Markt e.o.) € 492 per maand 32 m² 1 kamer Gestoffeerd",
    "area": "Gouda",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -6030,7 +6054,7 @@
    "extra": "Appartement Bredewater Bewaar als favoriet 2715 CA Zoetermeer (West 2) € 1.002 per maand 48 m² 2 kamers 1978",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -6050,7 +6074,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) Kale huurprijs € 1.214 per maand Totale huurprijs Transparant € 1.333 per maand 37 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -6070,7 +6094,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.169 per maand 37 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -6090,7 +6114,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.230 per maand 41 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T20:41:09+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -6111,8 +6135,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "pararius-a7748f1cccc0",
@@ -6131,8 +6155,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "pararius-8fbff3a3c4d7",
@@ -6151,8 +6175,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "pararius-e591eb53d43e",
@@ -6171,8 +6195,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-2cca1d6f8ab3",
@@ -6191,8 +6215,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-b8cae5554fff",
@@ -6211,8 +6235,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-667917c8fa4c",
@@ -6231,8 +6255,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-333bd9585703",
@@ -6251,8 +6275,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-04b11e5bec1c",
@@ -6271,8 +6295,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-f855ec729006",
@@ -6291,8 +6315,8 @@
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-09T07:16:59+00:00",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "missed": 2
   },
   {
    "id": "huurwoningen-3ce600bd0f6c",
@@ -6312,7 +6336,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-08T17:05:07+00:00",
    "active": false,
-   "missed": 2
+   "missed": 3
   },
   {
    "id": "pararius-6d574f58e2ff",
@@ -6332,7 +6356,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "huurwoningen-f973d8144295",
@@ -6352,7 +6376,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-07T17:41:45+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "pararius-6dfa6f9461b1",
@@ -6372,7 +6396,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-07T07:10:41+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "huurwoningen-7c05241c5011",
@@ -6392,7 +6416,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-04T10:08:49+00:00",
    "active": false,
-   "missed": 9
+   "missed": 10
   },
   {
    "id": "pararius-2ce934babefd",
@@ -6412,7 +6436,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-494b94edb96d",
@@ -6432,7 +6456,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-80c5eb406607",
@@ -6452,7 +6476,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huurwoningen-83d83a339f8a",
@@ -6472,7 +6496,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "pararius-2c88ed4582fe",
@@ -6492,7 +6516,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 13
+   "missed": 14
   },
   {
    "id": "pararius-9047a1f10537",
@@ -6512,7 +6536,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 13
+   "missed": 14
   },
   {
    "id": "huurwoningen-cf73b06cc0e6",
@@ -6532,7 +6556,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "huurwoningen-16874996c744",
@@ -6552,7 +6576,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "huurwoningen-b26db6d27489",
@@ -6572,7 +6596,7 @@
    "first_seen": "2026-11-30T20:41:09+00:00",
    "last_seen": "2026-11-30T21:15:04+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "woonstad-b774762dd378",
@@ -7015,6 +7039,26 @@
    "detail_text": "Op zoek naar een nieuwbouwwoning? Bekijk het actuele nieuwbouwaanbod via makelaars aangesloten bij Vastgoed Nederland en mis geen enkele kans. "
   },
   {
+   "id": "pararius-625e2126cab7",
+   "source": "pararius",
+   "title": "Kamer Sint Anthoniestraat",
+   "url": "https://www.pararius.nl/kamer-te-huur/gouda/9f3098f5/sint-anthoniestraat",
+   "price": 492,
+   "price_text": "€ 492 per maand",
+   "address": "2801 GT Gouda (Nieuwe Markt e.o.)",
+   "postcode": "2801 GT",
+   "wijk": "Nieuwe Markt e.o.",
+   "rooms": 1,
+   "surface": 32,
+   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/9f3098f5-db9b-5bb0-a0a4-9cdeb4490272/e1e7475e-4ea0-550c-8616-a2216a102033?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10251%2Ffiles%2Fphotos%2Foriginals%2F0ad473db.jpg&sig=dcd2416ce3c8c4308cef266699050e0af5defaef34e39789a08c45460e8c8cb6&width=1200&auto=webp",
+   "extra": "Kamer Sint Anthoniestraat Bewaar als favoriet 2801 GT Gouda (Nieuwe Markt e.o.) € 492 per maand 32 m² 1 kamer Gestoffeerd Rotsvast Gouda",
+   "area": "Gouda",
+   "first_seen": "2026-11-05T15:32:29+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
+   "active": true,
+   "missed": 0
+  },
+  {
    "id": "vesteda-619aa3ea9b56",
    "source": "vesteda",
    "title": "Appartement Admiraal De Ruyterweg 135",
@@ -7036,26 +7080,6 @@
    "missed": 0,
    "detail_checked": true,
    "detail_text": "Bent u direct op zoek naar een fijn huurappartement? Deze woning met twee slaapkamers wordt misschien wel uw nieuwe thuis. \r\n\r\nDe woning beschikt over twee slaapkamers en een lichte woonkamer en een open keuken. Vanuit de woonkamer stapt u zo het balkon op: een fijne plek om de dag te beginnen of even te ontspannen aan het einde van de middag.\r\n\r\nDe ligging is rustig, maar toch ben je zo in het centrum. De supermarkt, het openbaar vervoer en leuke cafés in Crooswijk en Kralingen zijn allemaal op loopafstand. Ook het Kralingse Bos, Station Rotterdam Blaak en de Binnenrotte zijn makkelijk te bereiken. Voor wie de stad uit moet, zijn er goede verbindingen richting de snelweg.\r\n\r\nSchrijf u gratis in voor deze huurwoning  en wie weet is dit binnenkort uw nieuwe thuis! Home Huurwoningen Rotterdam Linker Rottekade Admiraal De Ruyterweg 135 Rotterdam Admiraal De Ruyterweg 135 Rotterdam Linker Rottekade € 1153,- huurprijs p.m. 2 slaapkamer(s) 63 m² oppervlakte Delen Admiraal De Ruyterweg 135, Rotterdam Sluiten Deel deze pagina via Facebook Deel deze pagina via Twitter Deel deze pagina via LinkedIn Deel deze pagina via e-mail Link kopiëren Deel deze pagina via X Bewaren en later inschrijven Inschrijven & Bezichtigen Inschrijven Sluiten Bedankt voor uw interesse in deze woning! De volgende stap is om u in te schrijven voor de woning, een bezichtiging aan te vragen en uw documenten aan leveren. Direct inschrijven Hierna volgt een stap om in te loggen of een account aan te maken. Kan ik d"
-  },
-  {
-   "id": "pararius-625e2126cab7",
-   "source": "pararius",
-   "title": "Kamer Sint Anthoniestraat",
-   "url": "https://www.pararius.nl/kamer-te-huur/gouda/9f3098f5/sint-anthoniestraat",
-   "price": 492,
-   "price_text": "€ 492 per maand",
-   "address": "2801 GT Gouda (Nieuwe Markt e.o.)",
-   "postcode": "2801 GT",
-   "wijk": "Nieuwe Markt e.o.",
-   "rooms": 1,
-   "surface": 32,
-   "image": "https://casco-media-prod.global.ssl.fastly.net/listings/api/media/9f3098f5-db9b-5bb0-a0a4-9cdeb4490272/e1e7475e-4ea0-550c-8616-a2216a102033?original_uri=https%3A%2F%2Fpararius-office-prod.global.ssl.fastly.net%2F10251%2Ffiles%2Fphotos%2Foriginals%2F0ad473db.jpg&sig=dcd2416ce3c8c4308cef266699050e0af5defaef34e39789a08c45460e8c8cb6&width=1200&auto=webp",
-   "extra": "Kamer Sint Anthoniestraat Bewaar als favoriet 2801 GT Gouda (Nieuwe Markt e.o.) € 492 per maand 32 m² 1 kamer Gestoffeerd Rotsvast Gouda",
-   "area": "Gouda",
-   "first_seen": "2026-11-05T15:32:29+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
-   "active": true,
-   "missed": 0
   },
   {
    "id": "vastgoednl-a87906a86fee",
@@ -7262,7 +7286,7 @@
    "extra": "Appartement Luzacstraat 9 A 01 Bewaar als favoriet 3038 VT Rotterdam (Bergpolder) € 1.212 per maand 73 m² 3 kamers Gestoffeerd Woonzeker Rentals",
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:07:17+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7282,7 +7306,7 @@
    "extra": "Kamer Raam 224 Bewaar als favoriet 2801 VR Gouda (Raam e.o.) € 550 per maand Transparant Meer informatie 9 m² 1 kamer Gestoffeerd Aperta Estate Management",
    "area": "Gouda",
    "first_seen": "2026-11-04T21:07:17+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7302,7 +7326,7 @@
    "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.491 per maand 39 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -7324,7 +7348,7 @@
    "extra": "Appartement Tamboerstraat Bewaar als favoriet 3034 PV Rotterdam (Oud Crooswijk) € 1.200 per maand 35 m² 2 kamers Gemeubileerd HouseHunting Randstad",
    "area": "Rotterdam",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -7346,7 +7370,7 @@
    "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.500 per maand 43 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -7368,7 +7392,7 @@
    "extra": "Studio G.H. Betzweg Bewaar als favoriet 3068 AZ Rotterdam (Oosterflank) € 1.491 per maand 39 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Rotterdam",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -7390,7 +7414,7 @@
    "extra": "Appartement Abraham Kuyperlaan Bewaar als favoriet 3038 PN Rotterdam (Bergpolder) € 1.112 per maand 56 m² 2 kamers Gestoffeerd At Home Vastgoed Beheer BV",
    "area": "Rotterdam",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -7412,9 +7436,11 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.185 per maand 39 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Studio te huur Engelandlaan, Zoetermeer te huur voor € 1.185, 39 m². Studio huren aan de Engelandlaan in Zoetermeer? Kijk op Pararius. Huur Zoetermeer Stadscentrum Engelse buurt Engelandlaan Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Te huur: Studio Engelandlaan in Zoetermeer Bekijk kaart 2711 DZ (Engelse buurt) € 1.185 per maand 39 m² 1 kamer Gestoffeerd Meer info Beschrijving Studio te huur in de 'Sea Tower' in Zoetermeer! Living in Holland presenteert: moderne studio en appartementen in één van de moderne eyecatchers van Zoetermeer aan de Engelandlaan. De woontoren combineert zo’n 150 energiezuinige woningen met strak design, slimme voorzieningen en gedeelde ruimtes die het stadsleven comfortabel en ontspannen maken. Met 20 verschillende woningtypes is er altijd een woning die aansluit op jouw manier van wonen. Perfect als je op zoek bent naar een modern thuis met alles binnen handbereik. Type: Studio Locatie: Sea Tower Zoetermeer Oppervlakte: 39,2 m2 Prijs: € 1.185 (excl.) Beschikbaar vanaf: 03-11-2026 Huurperiode: onbepaalde tijd Borg: 1 maand huur Let op: de foto’s dienen uitsluitend ter illustratie. De indeling van deze woning is te zien op de plattegronden. Beschrijving van de woning: Deze studio met balkon is slim ontworpen en haalt het maximale uit iedere vierkante meter"
   },
   {
    "id": "pararius-e418d0ede0b6",
@@ -7432,9 +7458,11 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.098 per maand 39 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Studio te huur Engelandlaan, Zoetermeer te huur voor € 1.098, 39 m². Studio huren aan de Engelandlaan in Zoetermeer? Kijk op Pararius. Huur Zoetermeer Stadscentrum Engelse buurt Engelandlaan Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Te huur: Studio Engelandlaan in Zoetermeer Bekijk kaart 2711 DZ (Engelse buurt) € 1.098 per maand 39 m² 1 kamer Gestoffeerd Meer info Beschrijving Studio te huur in de 'Sea Tower' in Zoetermeer! Living in Holland presenteert: moderne studio en appartementen in één van de moderne eyecatchers van Zoetermeer aan de Engelandlaan. De woontoren combineert zo’n 150 energiezuinige woningen met strak design, slimme voorzieningen en gedeelde ruimtes die het stadsleven comfortabel en ontspannen maken. Met 20 verschillende woningtypes is er altijd een woning die aansluit op jouw manier van wonen. Perfect als je op zoek bent naar een modern thuis met alles binnen handbereik. Type: Studio Locatie: Sea Tower Zoetermeer Oppervlakte: 39,1 m2 Prijs: € 1.098 (excl.) Beschikbaar vanaf: 16-11-2026 Huurperiode: onbepaalde tijd Borg: 1 maand huur Let op: de foto’s dienen uitsluitend ter illustratie. De indeling van deze woning is te zien op de plattegronden. Beschrijving van de woning: Deze studio met balkon is slim ontworpen en haalt het maximale uit iedere vierkante meter"
   },
   {
    "id": "pararius-c0de3d663437",
@@ -7452,9 +7480,11 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.200 per maand 42 m² 1 kamer Gestoffeerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Studio te huur Engelandlaan, Zoetermeer te huur voor € 1.200, 42 m². Studio huren aan de Engelandlaan in Zoetermeer? Kijk op Pararius. Huur Zoetermeer Stadscentrum Engelse buurt Engelandlaan Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Te huur: Studio Engelandlaan in Zoetermeer Bekijk kaart 2711 DZ (Engelse buurt) € 1.200 per maand 42 m² 1 kamer Gestoffeerd Meer info Beschrijving Studio te huur in de 'Sea Tower' in Zoetermeer! Living in Holland presenteert: moderne studio en appartementen in één van de moderne eyecatchers van Zoetermeer aan de Engelandlaan. De woontoren combineert zo’n 150 energiezuinige woningen met strak design, slimme voorzieningen en gedeelde ruimtes die het stadsleven comfortabel en ontspannen maken. Met 20 verschillende woningtypes is er altijd een woning die aansluit op jouw manier van wonen. Perfect als je op zoek bent naar een modern thuis met alles binnen handbereik. Type: Studio met balkon Locatie: Sea Tower Zoetermeer Oppervlakte: 41,6 m2 Prijs: € 1.200 (excl.) Beschikbaar vanaf: 09-11-2026 Huurperiode: onbepaalde tijd Borg: 1 maand huur Let op: de foto’s dienen uitsluitend ter illustratie. De indeling van deze woning is te zien op de plattegronden. Beschrijving van de woning: Deze studio met balkon is slim ontworpen en haalt het maximale uit iedere vier"
   },
   {
    "id": "pararius-d24ca20bda9d",
@@ -7472,9 +7502,11 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.200 per maand 42 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Studio te huur Engelandlaan, Zoetermeer te huur voor € 1.200, 42 m². Studio huren aan de Engelandlaan in Zoetermeer? Kijk op Pararius. Huur Zoetermeer Stadscentrum Engelse buurt Engelandlaan Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Te huur: Studio Engelandlaan in Zoetermeer Bekijk kaart 2711 DZ (Engelse buurt) € 1.200 per maand 42 m² 1 kamer Gemeubileerd Meer info Beschrijving Semi-gemeubileerde Studio te huur in de 'Sea Tower' in Zoetermeer! Living in Holland presenteert: moderne studio en appartementen in één van de moderne eyecatchers van Zoetermeer aan de Engelandlaan. De woontoren combineert zo’n 150 energiezuinige woningen met strak design, slimme voorzieningen en gedeelde ruimtes die het stadsleven comfortabel en ontspannen maken. Met 20 verschillende woningtypes is er altijd een woning die aansluit op jouw manier van wonen. Perfect als je op zoek bent naar een modern thuis met alles binnen handbereik. Type: Studio Locatie: Sea Tower Zoetermeer Oppervlakte: 41,6 m2 Prijs: € 1.200 (excl.) Beschikbaar vanaf: 16-11-2026 Huurperiode: onbepaalde tijd Borg: 1 maand huur Let op: de foto’s dienen uitsluitend ter illustratie. De indeling van deze woning is te zien op de plattegronden. Beschrijving van de woning: Deze studio met balkon is slim ontworpen en haalt het maximale uit ie"
   },
   {
    "id": "pararius-515537c5a46d",
@@ -7492,9 +7524,11 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.171 per maand 42 m² 1 kamer Gemeubileerd Living in Holland",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Studio te huur Engelandlaan, Zoetermeer te huur voor € 1.171, 42 m². Studio huren aan de Engelandlaan in Zoetermeer? Kijk op Pararius. Huur Zoetermeer Stadscentrum Engelse buurt Engelandlaan Contact met de aanbieder Deze woning is gevonden buiten ons eigen netwerk. Via de knop hieronder ga je direct naar de website van de aanbieder. Contact met de aanbieder Sluiten Vorige afbeelding Volgende afbeelding Bewaar als favoriet Foto's Te huur: Studio Engelandlaan in Zoetermeer Bekijk kaart 2711 DZ (Engelse buurt) € 1.171 per maand 42 m² 1 kamer Gemeubileerd Meer info Beschrijving Semi-gemeubileerde Studio te huur in de 'Sea Tower' in Zoetermeer! Living in Holland presenteert: moderne studio en appartementen in één van de moderne eyecatchers van Zoetermeer aan de Engelandlaan. De woontoren combineert zo’n 150 energiezuinige woningen met strak design, slimme voorzieningen en gedeelde ruimtes die het stadsleven comfortabel en ontspannen maken. Met 20 verschillende woningtypes is er altijd een woning die aansluit op jouw manier van wonen. Perfect als je op zoek bent naar een modern thuis met alles binnen handbereik. Type: Studio Locatie: Sea Tower Zoetermeer Oppervlakte: 41,6 m2 Prijs: € 1.171 (excl.) Beschikbaar vanaf: 09-11-2026 Huurperiode: onbepaalde tijd Borg: 1 maand huur Let op: de foto’s dienen uitsluitend ter illustratie. De indeling van deze woning is te zien op de plattegronden. Beschrijving van de woning: Deze studio met balkon is slim ontworpen en haalt het maximale uit ie"
   },
   {
    "id": "huurwoningen-2b9f71448840",
@@ -7512,9 +7546,11 @@
    "extra": "Appartement Jozefhof Bewaar als favoriet 2805 PX Gouda (Ouwe Gouwe) € 1.340 per maand 89 m² 3 kamers 2022",
    "area": "Gouda",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Appartement te huur Jozefhof Gouda: huur p/m € 1.340, - 3 kamers - 89 m² - Galerijflat. Appartement huren aan de Jozefhof in Gouda Zoek Home Gouda Noord Ouwe Gouwe Jozefhof Vorige afbeelding Volgende afbeelding 4 foto's Bewaar als favoriet Appartement Jozefhof in Gouda Bekijk kaart 2805 PX (Ouwe Gouwe) € 1.340 per maand 89 m² 3 kamers 2022 Over deze woning Dit fijne appartement in Gouda ligt op een rustige plek en biedt een ruime woonkamer met open keuken, perfect voor het creëren van een gezellige eet- en zithoek. Met twee slaapkamers en een nette badkamer is er voldoende ruimte voor comfort. Geniet op het balkon van de buitenlucht. In de buurt ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.340 per maand Prijs per m² € 15 Aangeboden sinds 22-04-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 89 m² Bouw Type woning Appartement Bekijk alle appartementen in Gouda Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2022 Indeling Aantal kamers 3 Aantal slaapkamers 2 Aantal badkamers 1 Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de woning? Vertel het ons! Bewaar als favoriet Reageer Maak een account aan Vul je e-mail"
   },
   {
    "id": "huurwoningen-338a80bad2e8",
@@ -7532,9 +7568,11 @@
    "extra": "Appartement Vest Bewaar als favoriet 2801 VC Gouda (Raam e.o.) € 1.422 per maand 84 m² 3 kamers 2018",
    "area": "Gouda",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Appartement te huur Vest Gouda: huur p/m € 1.422, - 3 kamers - 84 m² - Galerijflat. Appartement huren aan de Vest in Gouda Zoek Home Gouda Binnenstad Raam e.o. Vest Vorige afbeelding Volgende afbeelding 13 foto's Bewaar als favoriet Appartement Vest in Gouda Bekijk kaart 2801 VC (Raam e.o.) € 1.422 per maand 84 m² 3 kamers 2018 Over deze woning Dit ruime driekamerappartement beschikt over een royale woonkamer van meer dan 80 m² met een open keuken voorzien van inbouwapparatuur, waaronder een vaatwasser, combi-oven, kookgelegenheid, afzuigkap, koelkast en vriezer. De woning heeft twee slaapkamers van circa 15 m² en 12 m². De badkamer is ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.422 per maand Prijs per m² € 17 Aangeboden sinds 15-10-2026 Status Te huur Beschikbaar Per direct Oppervlakte en inhoud Woonoppervlakte 84 m² Bouw Type woning Appartement Bekijk alle appartementen in Gouda Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2018 Indeling Aantal kamers 3 Aantal slaapkamers 2 Aantal badkamers 1 Energie Energielabel A Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander probleem met de woning? Vertel het ons! Bewaar als favoriet Reageer Maak een account aan "
   },
   {
    "id": "huurwoningen-39080539959c",
@@ -7552,9 +7590,11 @@
    "extra": "Huis Groenhovenweg Bewaar als favoriet 2803 DD Gouda (De Goudse Poort) € 1.500 per maand 92 m² 2 kamers Gestoffeerd",
    "area": "Gouda",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Huis te huur Groenhovenweg Gouda: huur p/m € 1.500, - 2 kamers - 92 m² - Tussenwoning (rijtjeshuis). Huis huren aan de Groenhovenweg in Gouda Zoek Home Gouda Bloemendaal De Goudse Poort Groenhovenweg Vorige afbeelding Volgende afbeelding 19 foto's Bewaar als favoriet Huis Groenhovenweg in Gouda Bekijk kaart 2803 DD (De Goudse Poort) € 1.500 per maand 92 m² 2 kamers Gestoffeerd Meer info Over deze woning Dit woonhuis van circa 92 m2 is per direct beschikbaar. De woning beschikt over twee kamers, waaronder twee slaapkamers. Het huis is gedeeltelijk gestoffeerd en is toegankelijk voor ouderen en minder validen. De woning is voorzien van muur- en vloerisolatie, grotendeels dubbel glas en wordt ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 1.500 per maand Prijs per m² € 16 Aangeboden sinds 02-09-2026 Status Te huur Beschikbaar Per direct Interieur Gestoffeerd Meer info Oppervlakte en inhoud Woonoppervlakte 92 m² Bouw Type woning Huis Bekijk alle huizen in Gouda Soort woning Tussenwoning (rijtjeshuis), Eengezinswoning Soort bouw Bestaande bouw Bouwjaar 1981 Indeling Aantal kamers 2 Aantal slaapkamers 2 Energie Energielabel B Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rechtstreeks in contact met de verhuurder of de makelaar van de verhuurder. Reageer op deze woning Bewaar als favoriet Delen: Facebook WhatsApp Twitter E-mail Is deze woning al verhuurd? Of is er een ander pro"
   },
   {
    "id": "huurwoningen-e3c2739a1b88",
@@ -7572,7 +7612,7 @@
    "extra": "Kamer Gildenburg Bewaar als favoriet 2804 VJ Gouda (Hoef- en Veldbuurt) Prijs op aanvraag 25 m² 1 kamer Kaal",
    "area": "Gouda",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7592,7 +7632,7 @@
    "extra": "Kamer Raam Bewaar als favoriet 2801 VR Gouda (Raam e.o.) Kale huurprijs € 550 per maand Totale huurprijs Transparant € 650 per maand 9 m² 1 kamer Gestoffeerd",
    "area": "Gouda",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7612,7 +7652,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.098 per maand 39 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7632,7 +7672,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.200 per maand 42 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7652,7 +7692,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.171 per maand 42 m² 1 kamer Gemeubileerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7672,7 +7712,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.200 per maand 42 m² 1 kamer Gemeubileerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7692,7 +7732,7 @@
    "extra": "Studio Engelandlaan Bewaar als favoriet 2711 DZ Zoetermeer (Engelse buurt) € 1.185 per maand 39 m² 1 kamer Gestoffeerd",
    "area": "Zoetermeer",
    "first_seen": "2026-11-03T20:46:32+00:00",
-   "last_seen": "2026-12-09T17:05:08+00:00",
+   "last_seen": "2026-12-10T07:10:38+00:00",
    "active": true,
    "missed": 0
   },
@@ -7714,7 +7754,7 @@
    "first_seen": "2026-11-03T20:46:32+00:00",
    "last_seen": "2026-12-02T07:06:17+00:00",
    "active": false,
-   "missed": 11,
+   "missed": 12,
    "detail_checked": true,
    "detail_text": "Appartement te huur Kleinpolderlaan Nieuwerkerk aan den IJssel: huur p/m € 823, - 1 kamer - 26 m² - Galerijflat. Appartement huren aan de Kleinpolderlaan in Nieuwerkerk aan den IJssel Zoek Home Nieuwerkerk aan den IJssel Nieuwerkerk aan den IJssel wijk 04 Kleinpolder Kleinpolderlaan Vorige afbeelding Volgende afbeelding 8 foto's plattegronden Bewaar als favoriet Appartement Kleinpolderlaan in Nieuwerkerk aan den IJssel Bekijk kaart 2911 PA (Kleinpolder) € 823 per maand 26 m² 1 kamer 2019 Over deze woning Plattegrond en foto’s: Deze kunt u vinden in deze advertentie. Houdt er rekening mee dat de plattegrond indicatief is en hier geen rechten aan worden ontleend. Daarbij zijn de foto’s van de keuken en badkamer een impressie kan het zijn dat de gefotografeerde keuken of badkamer zich bevindt in ... Meer informatie? Of direct contact met de verhuurder? Overdracht Huurprijs € 823 per maand Prijs per m² € 32 Aangeboden sinds 16-09-2026 Status Te huur Beschikbaar Per direct Servicekosten € 133 Oppervlakte en inhoud Woonoppervlakte 26 m² Inhoud 75 m³ Bouw Type woning Appartement Bekijk alle appartementen in Nieuwerkerk aan den IJssel Soort woning Galerijflat Soort bouw Bestaande bouw Bouwjaar 2019 Indeling Aantal kamers 1 Aantal slaapkamers 1 Aantal woonlagen 1 Verdieping 1 Woonlagen complex 1 Energie Energielabel A Garage Aanwezig Ja Omschrijving Parkeerplaats Door aanbieder geplaatst met beschikbaarheidscontrole . Contact met de verhuurder Door te reageren op de woning kom je rech"
   }
