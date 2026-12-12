@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "url": "https://www.123wonen.nl/huurwoningen/in/rotterdam",
+  "final": "https://www.123wonen.nl/huurwoningen/in/rotterdam",
+  "status": 200,
+  "bytes": 113754
+ },
+ {
+  "i": 1,
+  "url": "https://www.123wonen.nl/huurwoningen/in/rotterdam/page/2",
+  "final": "https://www.123wonen.nl/huurwoningen/in/rotterdam/page/2",
+  "status": 200,
+  "bytes": 114126
+ },
+ {
+  "i": 2,
+  "url": "https://www.123wonen.nl/huurwoningen/in/zoetermeer",
+  "final": "https://www.123wonen.nl/huurwoningen/in/zoetermeer",
+  "status": 200,
+  "bytes": 60034
+ },
+ {
+  "i": 3,
+  "url": "https://www.rotsvast.nl/woningaanbod/",
+  "final": "https://www.rotsvast.nl/wonen/",
+  "status": 200,
+  "bytes": 553813,
+  "xhr": 10
+ },
+ {
+  "i": 4,
+  "url": "https://www.rotsvast.nl/woningaanbod/?type=2&city=Gouda&page=1",
+  "final": "https://www.rotsvast.nl/woningaanbod/?type=2&city=Gouda&page=1",
+  "status": 404,
+  "bytes": 481382
+ }
+]
