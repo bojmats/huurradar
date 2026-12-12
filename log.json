@@ -1,0 +1,46 @@
+[
+ {
+  "i": 0,
+  "url": "https://middenholland.mijndak.nl/DAKWP/moduleservices/moduleversioninfo",
+  "final": "https://middenholland.mijndak.nl/DAKWP/moduleservices/moduleversioninfo",
+  "status": 200,
+  "bytes": 41
+ },
+ {
+  "i": 1,
+  "url": "https://middenholland.mijndak.nl/DAKWP/scripts/DAKWP.Overzicht.Woningaanbod.mvc.js",
+  "final": "https://middenholland.mijndak.nl/DAKWP/scripts/DAKWP.Overzicht.Woningaanbod.mvc.js",
+  "status": 200,
+  "bytes": 171685
+ },
+ {
+  "i": 2,
+  "url": "https://middenholland.mijndak.nl/DAKWP/Woningaanbod",
+  "final": "https://middenholland.mijndak.nl/DAKWP/Onderhoud",
+  "status": 200,
+  "bytes": 104814,
+  "xhr": 43
+ },
+ {
+  "i": 3,
+  "url": "https://rotsvast.nl/huis-huren-gouda/",
+  "final": "https://www.rotsvast.nl/diensten/huren/",
+  "status": 200,
+  "bytes": 590626
+ },
+ {
+  "i": 4,
+  "url": "https://www.123wonen.nl/huurwoningen/in/gouda",
+  "final": "https://www.123wonen.nl/huurwoningen/in/gouda",
+  "status": 200,
+  "bytes": 108654
+ },
+ {
+  "i": 5,
+  "url": "https://rotsvast.nl/woningaanbod/?type=2&city=Gouda",
+  "final": "https://www.rotsvast.nl/woningaanbod/?type=2&city=Gouda",
+  "status": 404,
+  "bytes": 490629,
+  "xhr": 11
+ }
+]
