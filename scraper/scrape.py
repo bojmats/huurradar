@@ -413,6 +413,42 @@ def load_existing() -> dict:
     return {"listings": []}
 
 
+# ----------------------------------------------------------------- kaart: coördinaten
+
+PDOK_URL = "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free"
+TYPE_PREFIX = re.compile(r"^(?:(?:appartement|huis|woning|studio|kamer|flat|bovenwoning|benedenwoning|maisonnette|"
+                         r"penthouse|eengezinswoning|tussenwoning|hoekwoning|portiekflat|galerijflat|apartment|house)\s+)+", re.I)
+
+
+def _pdok(q: str, fq: str | None = None):
+    params = {"q": q, "rows": 1, "fl": "type,centroide_ll"}
+    if fq:
+        params["fq"] = fq
+    try:
+        r = http.get(PDOK_URL, params=params, timeout=15, **IMPERSONATE)
+        docs = r.json().get("response", {}).get("docs", []) if r.status_code == 200 else []
+    except Exception:
+        return None
+    m = re.search(r"POINT\(([\d.]+) ([\d.]+)\)", (docs[0].get("centroide_ll") or "")) if docs else None
+    return (round(float(m.group(2)), 6), round(float(m.group(1)), 6)) if m else None
+
+
+def locate(l: dict) -> bool:
+    """Zet lat/lng op een woning (straat + postcode, anders alleen postcode). True als het lukte."""
+    street = TYPE_PREFIX.sub("", l.get("title") or "").strip()
+    pc = (l.get("postcode") or "").replace(" ", "").upper()
+    city = l.get("area") or ""
+    hit = None
+    if street:
+        hit = _pdok(f"{street} {city}", f"postcode:{pc}" if pc else (f"woonplaatsnaam:\"{city}\"" if city else None))
+    if not hit and pc:
+        hit = _pdok(pc, "type:postcode")
+    if hit:
+        l["lat"], l["lng"] = hit
+        return True
+    return False
+
+
 def main(modus: str = "alles") -> int:
     """modus: 'cloud' = alles behalve lokaal_bronnen (GitHub), 'lokaal' = alleen lokaal_bronnen (je Mac), 'alles'."""
     sys.modules.setdefault("scrape", sys.modules[__name__])  # sources.py gebruikt dezelfde module
@@ -501,6 +537,20 @@ def main(modus: str = "alles") -> int:
         if not enrich(l) and LAST_STATUS["code"] in (403, 429):
             blocked[l["source"]] = blocked.get(l["source"], 0) + 1
         done += 1
+    # coördinaten voor de kaart (vorige keer gevonden -> overnemen, anders opzoeken)
+    geo_todo = 0
+    for lid, l in merged.items():
+        if l.get("lat") and l.get("lng"):
+            continue
+        old = existing.get(lid) or {}
+        if old.get("lat") and old.get("lng"):
+            l["lat"], l["lng"] = old["lat"], old["lng"]
+        elif l.get("active") and geo_todo < cfg.get("max_geocode", 300):
+            geo_todo += 1
+            locate(l)
+    if geo_todo:
+        log(f"   kaart: {geo_todo} adressen opgezocht")
+
     for lid in [lid for lid, l in merged.items() if is_excluded(l, cfg)]:
         log(f"   - uitgesloten: {merged[lid]['title']}")
         del merged[lid]
@@ -512,7 +562,8 @@ def main(modus: str = "alles") -> int:
         scans = [{"time": t, "new": sum(1 for l in listings if l["first_seen"] == t)}
                  for t in sorted({l["first_seen"] for l in listings if l["first_seen"] != stamp})]
     scans.append({"time": stamp, "new": new_count, "modus": modus})
-    status = {**load_existing().get("status", {}), **status}  # status van bronnen die nu niet draaiden behouden
+    status = {**load_existing().get("status", {}), **status}
+    status = {k: v for k, v in status.items() if cfg.get("bronnen", {}).get(k)}  # uitgezette bronnen niet tonen  # status van bronnen die nu niet draaiden behouden
     scans = scans[-cfg.get("bewaar_scans", 30):]
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(
