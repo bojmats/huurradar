@@ -37,6 +37,7 @@ bronnen:
   stadswonen: true     # Stadswonen Rotterdam: studenten en jongeren t/m 27 jaar
   adhoc: true          # Ad Hoc: tijdelijke huur en antikraak
   schep: true          # Schep Vastgoedmanagers (verhuurt o.a. voor beleggers)
+  123wonen: true       # 123Wonen verhuurmakelaar (o.a. Gouda-Woerden, Rotterdam, Zoetermeer)
 
 # Deze sites blokkeren de servers van GitHub. Ze worden alleen opgehaald door de scan op je eigen Mac
 # (zie lokaal/README.md). GitHub slaat ze over.

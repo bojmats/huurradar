@@ -266,8 +266,11 @@ def _mijndak_all() -> list[dict]:
     if not version:
         return []
     js = core.fetch(f"{MIJNDAK}/DAKWP/scripts/DAKWP.Overzicht.Woningaanbod.mvc.js")
-    m = re.search(r'DataActionHaalUitgelogdAanbod", "screenservices/[^"]+", "([^"]+)"', js or "")
+    # de volgorde van de velden in dit script wisselt per release van het platform
+    m = (re.search(r'DataActionHaalUitgelogdAanbod", "screenservices/[^"]+", "([^"]+)"', js or "")
+         or re.search(r'DataActionHaalUitgelogdAanbod", "([^"/]+)", "screenservices/', js or ""))
     if not m:
+        log("   ! mijndak: API-versie niet gevonden (site in onderhoud of gewijzigd)")
         return []
     data = _http_json("POST", f"{MIJNDAK}/DAKWP/screenservices/DAKWP/Overzicht/Woningaanbod/DataActionHaalUitgelogdAanbod",
                       {"versionInfo": {"moduleVersion": version, "apiVersion": m.group(1)},
@@ -727,3 +730,58 @@ def scrape_schep(gebied: dict, cfg: dict) -> list[dict]:
 
 
 EXTRA_SCRAPERS["schep"] = scrape_schep
+
+
+# ------------------------------------------------------------------ 123Wonen (verhuurmakelaar, o.a. Gouda-Woerden, Rotterdam)
+
+WONEN123_PLAATS = {"nieuwerkerk-aan-den-ijssel": "nieuwerkerk-aan-den-ijssel"}
+
+
+def scrape_123wonen(gebied: dict, cfg: dict) -> list[dict]:
+    plaats = WONEN123_PLAATS.get(gebied["slug"]) or gebied["naam"].lower().replace(" ", "-")
+    out, seen = [], set()
+    for page in range(1, cfg.get("max_paginas", 5) + 1):
+        url = f"https://www.123wonen.nl/huurwoningen/in/{plaats}" + (f"/page/{page}" if page > 1 else "")
+        html = core.fetch(url)
+        if not html:
+            break
+        SOURCE_OK.add("123wonen")
+        soup = BeautifulSoup(html, "html.parser")
+        cards = soup.select(".pandlist-container")
+        new = 0
+        for c in cards:
+            a = c.select_one("a[href*='/huur/']")
+            if not a or a["href"] in seen:
+                continue
+            seen.add(a["href"])
+            new += 1
+            title = c.select_one(".pand-title")
+            city, _, street = (title.get_text(" ", strip=True) if title else "").partition(",")
+            city, street = city.strip(), street.strip()
+            if city.lower() != gebied["naam"].lower():  # 123Wonen toont ook plaatsen in de buurt
+                continue
+            specs = {}
+            for li in c.select(".pand-specs li"):
+                sp = li.find_all("span")
+                if len(sp) >= 2:
+                    specs[sp[0].get_text(strip=True).lower()] = sp[1].get_text(" ", strip=True)
+            typ = specs.get("type", "Woning")
+            if typ.lower() == "kamer" and not cfg.get("kamers", False):
+                continue
+            price = core.parse_int((c.select_one(".pand-price") or soup.new_tag("x")).get_text())
+            img = c.select_one("[data-src]")
+            bedrooms = core.parse_int(specs.get("slaapkamers", ""))
+            periode = specs.get("max. huurperiode", "")
+            l = _listing("123wonen", a["href"], f"{typ} {street}", price, f"{street}, {city}",
+                         rooms=(bedrooms + 1) if bedrooms else None,
+                         surface=core.parse_int(specs.get("woonoppervlakte", "")),
+                         image=img.get("data-src") if img else None,
+                         extra=f"{specs.get('interieur', '')}. Huurperiode: {periode}. Beschikbaar: {specs.get('beschikbaarheid', '')}",
+                         segment="tijdelijk" if re.search(r"^\s*\d+\s+maanden|t/m|tijdelijk", periode, re.I) else None)
+            out.append(with_location(l, street, city, gebied))
+        if not new or not soup.select_one(f"a[href*='/page/{page + 1}']"):
+            break
+    return out
+
+
+EXTRA_SCRAPERS["123wonen"] = scrape_123wonen
