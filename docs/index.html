@@ -496,6 +496,7 @@ function badges(l){
     + (l.members||[l]).map(m => `<span class="badge">${esc(SOURCES[m.source]||m.source)}</span>`).join("")
     + (l.segment && l.segment !== "vrije sector" ? `<span class="badge seg">${esc(SEGMENTS[l.segment] || l.segment)}</span>` : "");
 }
+const cleanAddr = l => String(l.address || "").split(/\s€|\s\d+\s?m²/)[0].replace(new RegExp("^" + (l.title||"").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*"), "").trim() || l.address;
 function card(l){
   const off = l.active === false;
   const pm2 = l.price && l.surface ? Math.round(l.price / l.surface) : null;
@@ -509,7 +510,7 @@ function card(l){
     <div class="body">
       <div class="prow"><div class="p">${euro(l.price)}<small> /mnd</small></div>${pm2 ? `<span class="pm2">€${pm2}/m²</span>` : ""}</div>
       <div class="t">${esc(l.title)}</div>
-      <div class="a">${esc(l.address)}</div>
+      <div class="a">${esc(cleanAddr(l))}</div>
       <div class="facts">
         ${l.surface ? `<span class="fact">${I_M2}${l.surface} m²</span>` : ""}
         ${l.rooms ? `<span class="fact">${I_BED}${plural(l.rooms, "kamer", "kamers")}</span>` : ""}
@@ -541,10 +542,15 @@ function sizeMap(){
 function initMap(){
   if (!window.L) { $("maplegend").textContent = "De kaart kon niet laden. Controleer je internet en ververs de pagina."; return; }
   map = L.map("map", {zoomControl:true, attributionControl:true}).setView([51.98, 4.5], 11);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-    maxZoom: 19, subdomains: "abcd",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  // achtergrondkaart van PDOK (Kadaster, gratis, geen sleutel); valt terug op OpenStreetMap
+  const osm = () => L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
+  const pdok = L.tileLayer("https://service.pdok.nl/brt/achtergrondkaart/wmts/v2_0/standaard/EPSG:3857/{z}/{x}/{y}.png", {
+    minZoom: 6, maxZoom: 19, maxNativeZoom: 19,
+    attribution: 'Kaart: <a href="https://www.pdok.nl">PDOK / Kadaster</a>'
   }).addTo(map);
+  let tileErr = 0;
+  pdok.on("tileerror", () => { if (++tileErr === 6) { map.removeLayer(pdok); osm().addTo(map); } });
   cluster = L.markerClusterGroup({
     showCoverageOnHover:false, maxClusterRadius:45, spiderfyOnMaxZoom:true,
     iconCreateFunction: c => { const n = c.getChildCount(), s = n < 10 ? 34 : n < 50 ? 40 : 46;
