@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:57:28+00:00",
+ "updated": "2026-12-12T13:11:10+00:00",
  "criteria": {
   "max_prijs": 1500,
   "min_kamers": 0,
@@ -8,6 +8,8 @@
    "Nieuwerkerk aan den IJssel",
    "Zevenhuizen",
    "Gouda",
+   "Waddinxveen",
+   "Reeuwijk",
    "Zoetermeer"
   ]
  },
@@ -34,7 +36,7 @@
   },
   "huispedia": {
    "ok": true,
-   "count": 9
+   "count": 13
   },
   "mijndak": {
    "ok": true,
@@ -78,11 +80,6 @@
   }
  },
  "scans": [
-  {
-   "time": "2026-12-03T09:07:22+00:00",
-   "new": 14,
-   "modus": "cloud"
-  },
   {
    "time": "2026-12-03T17:11:48+00:00",
    "new": 4,
@@ -227,9 +224,114 @@
    "time": "2026-12-12T12:57:28+00:00",
    "new": 6,
    "modus": "cloud"
+  },
+  {
+   "time": "2026-12-12T13:11:10+00:00",
+   "new": 4,
+   "modus": "cloud"
   }
  ],
  "listings": [
+  {
+   "id": "huispedia-a30070898cbb",
+   "source": "huispedia",
+   "title": "Duinland 49",
+   "url": "https://huispedia.nl/waddinxveen/2742pe/duinland/49",
+   "price": 1228,
+   "price_text": "",
+   "address": "Duinland 49 2742 PE Waddinxveen € 1.228 /mnd 68 m² 3 kamers",
+   "postcode": "2742 PE",
+   "wijk": null,
+   "rooms": 3,
+   "surface": 68,
+   "image": "https://d36jewe1e30sna.cloudfront.net/properties/2742/pe/49/id_30163865_271795774721_thumb.jpg?t=1795774634",
+   "extra": "Duinland 49 2742 PE Waddinxveen € 1.228 /mnd 68 m² 3 kamers",
+   "segment": null,
+   "area": "Waddinxveen",
+   "first_seen": "2026-12-12T13:11:10+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Duinland 49, Waddinxveen: 68 m², 2 slaapkamers, huurprijs € 1.228 per maand. Huispedia Woningwaarde € 463.000 tot € 507.000. Inzicht in élke woning in Nederland",
+   "lat": 52.030367,
+   "lng": 4.636653
+  },
+  {
+   "id": "huispedia-efa90ac0ba84",
+   "source": "huispedia",
+   "title": "Limaweg 37-G",
+   "url": "https://huispedia.nl/waddinxveen/2743cb/limaweg/37-g",
+   "price": 880,
+   "price_text": "",
+   "address": "Limaweg 37-G 2743 CB Waddinxveen € 880 /mnd 52 m²",
+   "postcode": "2743 CB",
+   "wijk": null,
+   "rooms": null,
+   "surface": 52,
+   "image": "https://img.huispedia.nl/public/2743/cb/37-g/id_29417240_411723474768_thumb.jpg?t=1723474683",
+   "extra": "Limaweg 37-G 2743 CB Waddinxveen € 880 /mnd 52 m²",
+   "segment": null,
+   "area": "Waddinxveen",
+   "first_seen": "2026-12-12T13:11:10+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Limaweg 37-G, Waddinxveen: 52 m², 1 slaapkamer, huurprijs € 880 per maand. Huispedia Woningwaarde € 309.000 tot € 337.000. Inzicht in élke woning in Nederland",
+   "lat": 52.039466,
+   "lng": 4.64676
+  },
+  {
+   "id": "huispedia-c78436a6afca",
+   "source": "huispedia",
+   "title": "Limaweg 51-A",
+   "url": "https://huispedia.nl/waddinxveen/2743cc/limaweg/51-a",
+   "price": 1500,
+   "price_text": "",
+   "address": "Limaweg 51-A 2743 CC Waddinxveen € 1.500 /mnd 50 m²",
+   "postcode": "2743 CC",
+   "wijk": null,
+   "rooms": null,
+   "surface": 50,
+   "image": "https://img.huispedia.nl/sview/Mjc0M0NDLTUxLUE=/NTIuMDM5MzY5MTUtNC42NDcwMDcxNw==",
+   "extra": "Limaweg 51-A 2743 CC Waddinxveen € 1.500 /mnd 50 m²",
+   "segment": null,
+   "area": "Waddinxveen",
+   "first_seen": "2026-12-12T13:11:10+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Limaweg 51-A, Waddinxveen: 50 m², 1 slaapkamer, huurprijs € 1.500 per maand. Huispedia Woningwaarde € 288.000 tot € 320.000. Inzicht in élke woning in Nederland",
+   "lat": 52.039369,
+   "lng": 4.647007
+  },
+  {
+   "id": "huispedia-0a50df9d5d46",
+   "source": "huispedia",
+   "title": "Dorpsweg 26-K",
+   "url": "https://huispedia.nl/reeuwijk/2811kh/dorpsweg/26-k",
+   "price": 1465,
+   "price_text": "",
+   "address": "Net op de markt Dorpsweg 26-K 2811 KH Reeuwijk € 1.465 /mnd 64 m² 2 kamers",
+   "postcode": "2811 KH",
+   "wijk": null,
+   "rooms": 2,
+   "surface": 64,
+   "image": "https://d36jewe1e30sna.cloudfront.net/properties/2811/kh/26-k/id_29950675_881764947579_thumb.jpg?t=1796911282",
+   "extra": "Net op de markt Dorpsweg 26-K 2811 KH Reeuwijk € 1.465 /mnd 64 m² 2 kamers",
+   "segment": null,
+   "area": "Reeuwijk",
+   "first_seen": "2026-12-12T13:11:10+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Dorpsweg 26-K, Reeuwijk: 64 m², 1 slaapkamer, huurprijs € 1.465 per maand. Huispedia Woningwaarde € 354.000 tot € 436.000. Inzicht in élke woning in Nederland",
+   "lat": 52.055304,
+   "lng": 4.692035
+  },
   {
    "id": "123wonen-345fb40c54ce",
    "source": "123wonen",
@@ -249,11 +351,9 @@
    "lng": 4.50847377,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur benedenwoning in Rotterdam met 2 kamers. €1325,- per maand.Per 01-09-2023 beschikbaar. Totale woonoppervlakte 55m2.  "
+   "missed": 0
   },
   {
    "id": "123wonen-96985cbd61ed",
@@ -274,11 +374,9 @@
    "lng": 4.44079963,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur appartement in Rotterdam met 2 kamers. €1350,- per maand.Per 01-05-2026 beschikbaar. Totale woonoppervlakte 50m2.  "
+   "missed": 0
   },
   {
    "id": "123wonen-496b6ad488db",
@@ -299,11 +397,9 @@
    "lng": 4.53799954,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur appartement in Rotterdam met 3 kamers. €1500,- per maand. Per direct beschikbaar. Totale woonoppervlakte 74m2.  "
+   "missed": 0
   },
   {
    "id": "123wonen-99862816c5eb",
@@ -324,11 +420,9 @@
    "lng": 4.53915765,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur appartement in Rotterdam met 3 kamers. €1400,- per maand.Per 06-02-2025 beschikbaar. Totale woonoppervlakte 78m2.  "
+   "missed": 0
   },
   {
    "id": "123wonen-5cbc7a09d2d7",
@@ -349,11 +443,9 @@
    "lng": 4.49708868,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur appartement in Rotterdam met 3 kamers. €1475,- per maand.Per 17-05-2024 beschikbaar. Totale woonoppervlakte 85m2.  "
+   "missed": 0
   },
   {
    "id": "123wonen-69382fcf653b",
@@ -374,11 +466,9 @@
    "lng": 4.47750299,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur appartement in Rotterdam met 2 kamers. €1400,- per maand. Per direct beschikbaar. Totale woonoppervlakte 80m2.  "
+   "missed": 0
   },
   {
    "id": "huurwoningen-e08ee86d4aa8",
@@ -446,7 +536,7 @@
    "city": "rotterdam",
    "area": "Rotterdam",
    "first_seen": "2026-12-12T00:33:59+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.905745,
@@ -473,7 +563,7 @@
    "first_seen": "2026-12-12T00:33:59+00:00",
    "last_seen": "2026-12-12T00:33:59+00:00",
    "active": false,
-   "missed": 2,
+   "missed": 3,
    "detail_checked": true,
    "detail_text": "Appartement te huur €1250 euro Willem Buytewechstraat, Rotterdam. Vind Appartement te huur in Willem Buytewechstraat, Rotterdam voor €1250/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Willem Buytewechstraat > Appartement 2424938 Willem Buytewechstraat Gestoffeerd Appartement te huur • Willem Buytewechstraat, Rotterdam • 13 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte Leuk appartement met keuken met vaatwasmachine, oven en kookplaat. 1 slaapkamer en badkamer en apart toilet. Voor een stel of voor een single. Wat je krijgt Huisdieren toegestaan Wat je betaalt Huur (exclusief vaste lasten) € 1.250 Borg € 1.251 Extra kosten --- Waar je woont Willem Buytewechstraat, Rotterdam Verhuurders ideale huurder Aantal huurders 2 personen Leeftijd 30 - 99 jaar Geslacht Niet belangrijk Bezigheid Werkend Gesproken talen Iedereen welkom Verblijfsduur 1 jaar Over de verhuurder Ingrid Roeling Je moet ingelogd zijn om meer details te zien Account maken Inloggen € 1.250 /maand Excl. vaste lasten 42 m² Gestoffeerd appartement Beschikbaar vanaf 11 dec 2026 tot 10 dec 2027 Bezichtiging mogelijk Vraag de verhuurder om een bezichtiging Ingrid Roeling Makelaar • Laatst gezien op 11 dec 2026 Contacteer verhuurder Weet wanneer er soortgelijke woningen online komen Vind je dit wat? Schrijf je in en wij laten je weten wanneer er een nieuwe ad zoals deze geplaatst is. Schrijf je in Vergelijkbare woningen in Rotterdam Bekijk all"
   },
@@ -648,7 +738,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.949135,
@@ -671,7 +761,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.949135,
@@ -695,7 +785,7 @@
    "city": "Gouda",
    "area": "Gouda",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.009171,
@@ -720,7 +810,7 @@
    "lng": 4.495956276,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -743,7 +833,7 @@
    "lng": 4.4782,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -766,7 +856,7 @@
    "lng": 4.4579938,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -791,7 +881,7 @@
    "first_seen": "2026-12-11T00:16:21+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 3,
+   "missed": 4,
    "detail_checked": true,
    "detail_text": "Appartement te huur €1350 euro Luzacstraat, Rotterdam. Vind Appartement te huur in Luzacstraat, Rotterdam voor €1350/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Luzacstraat > Appartement 2424858 Luzacstraat Kaal Appartement te huur • Luzacstraat, Rotterdam • 10 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte 55 m² Kaal appartement Beschikbaar vanaf 10 dec 2026 Onbepaalde tijd Bezichtiging mogelijk Vraag de verhuurder om een bezichtiging Appartment for students 1 year avalaible 1 sleepingroom not furnihed registration is possible exclsueif gas water electra wifi Wat je krijgt Privé woonkamer Privé keuken Privé badkamer Privé toilet Geen internet Energielabel B 0 huisgenoten Geen huisdieren toegestaan Wat je betaalt Huur (exclusief vaste lasten) € 1.350 Borg € 2.000 Extra kosten --- Waar je woont Luzacstraat, Rotterdam Verhuurders ideale huurder Aantal huurders 2 personen Leeftijd 16 - 99 jaar Geslacht Niet belangrijk Bezigheid Student , Werkende student Gesproken talen Engels Verblijfsduur 1 jaar Over de verhuurder Bas Je moet ingelogd zijn om meer details te zien Account maken Inloggen € 1.350 /maand Excl. vaste lasten · Deposit € 2.000 (1.5 maanden) Bas Particuliere verhuurder • Laatst gezien op 10 dec 2026 Contacteer verhuurder Weet wanneer er soortgelijke woningen online komen Vind je dit wat? Schrijf je in en wij laten je weten wanneer er een nieuwe ad zoals deze geplaatst is. Schrijf je in Ve"
   },
@@ -1078,7 +1168,7 @@
    "lng": 4.476496411,
    "area": "Rotterdam",
    "first_seen": "2026-12-09T22:30:33+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -1101,7 +1191,7 @@
    "lng": 4.4951927,
    "area": "Rotterdam",
    "first_seen": "2026-12-09T22:30:33+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -1386,7 +1476,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.919797,
@@ -1411,7 +1501,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -1434,7 +1524,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -1457,7 +1547,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -1480,7 +1570,7 @@
    "lng": 4.7079492,
    "area": "Gouda",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -1653,7 +1743,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.938729,
@@ -1676,7 +1766,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.946899,
@@ -1699,7 +1789,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.943745,
@@ -1722,7 +1812,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.934797,
@@ -1745,7 +1835,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.007805,
@@ -1770,7 +1860,7 @@
    "lng": 4.45787,
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2079,7 +2169,7 @@
    "first_seen": "2026-12-06T16:25:46+00:00",
    "last_seen": "2026-12-06T23:24:49+00:00",
    "active": false,
-   "missed": 7
+   "missed": 8
   },
   {
    "id": "pararius-936bbd49b458",
@@ -2162,7 +2252,7 @@
    "lng": 4.46005,
    "area": "Rotterdam",
    "first_seen": "2026-12-04T23:56:48+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2333,7 +2423,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.9219,
@@ -2356,7 +2446,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.920387,
@@ -2380,7 +2470,7 @@
    "city": "Gouda",
    "area": "Gouda",
    "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.01637,
@@ -2403,7 +2493,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.007977,
@@ -2494,7 +2584,7 @@
    "lng": 4.47534807,
    "area": "Rotterdam",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2517,7 +2607,7 @@
    "lng": 4.5464495,
    "area": "Rotterdam",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2540,7 +2630,7 @@
    "lng": 4.4921168,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2563,7 +2653,7 @@
    "lng": 4.4921353,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2586,7 +2676,7 @@
    "lng": 4.492139,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -2609,7 +2699,7 @@
    "first_seen": "2026-12-03T09:07:22+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "stadswonen-c1bcdaafa599",
@@ -2632,7 +2722,7 @@
    "first_seen": "2026-12-03T09:07:22+00:00",
    "last_seen": "2026-12-08T19:34:44+00:00",
    "active": false,
-   "missed": 5
+   "missed": 6
   },
   {
    "id": "stadswonen-d9405eb1c4a0",
@@ -2655,7 +2745,7 @@
    "first_seen": "2026-12-03T09:07:22+00:00",
    "last_seen": "2026-12-08T19:34:44+00:00",
    "active": false,
-   "missed": 5
+   "missed": 6
   },
   {
    "id": "pararius-23dd327d8f3f",
@@ -2892,7 +2982,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "stadswonen-999386db3dd1",
@@ -2915,7 +3005,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "ikwilhuren-4a3b9c069d49",
@@ -2937,7 +3027,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-04T09:11:28+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "kamernet-ff9bc28f17ef",
@@ -2960,7 +3050,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 14,
+   "missed": 15,
    "detail_checked": true,
    "detail_text": "Appartement te huur €852 euro Groen van Prinstererstraat, Rotterdam. Vind Appartement te huur in Groen van Prinstererstraat, Rotterdam voor €852/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Groen van Prinstererstraat > Appartement 2422420 Groen van Prinstererstraat Gestoffeerd Appartement te huur • Groen van Prinstererstraat, Rotterdam • 17 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte Dit zelfstandige appartement met één aparte slaapkamer is per direct beschikbaar voor een periode van 12 maanden. Met een eigen keuken en badkamer heb je alles voor jezelf. Ideaal voor een student die een fijne plek zoekt tijdens de studie. Kenmerken: - Zelfstandig appartement met één aparte slaapkamer - Eigen keuken en badkamer - Geschikt voor één persoon of een stel - Huurperiode: 12 maanden - Per direct beschikbaar - Voor studenten die voldoen aan de voorwaarden voor tijdelijke verhuur Ligging: Het appartement ligt aan de Groen van Prinstererstraat in Rotterdam. Een fijne uitvalsbasis voor je studententijd, waar je na een dag studeren lekker thuis kunt komen. Ideaal voor: - Internationale studenten - Studenten die buiten Rotterdam wonen en voor hun studie naar de stad verhuizen - Stellen die tijdens hun studie samen willen wonen Belangrijk: Dit appartement wordt uitsluitend verhuurd aan studenten die in aanmerking komen voor een tijdelijk huurcontract. Of je aan de voorwaarden voldoet, wordt vooraf gecontroleerd"
   },
@@ -3005,7 +3095,7 @@
    "lng": 4.4963484,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -3028,7 +3118,7 @@
    "lng": 4.7296514,
    "area": "Gouda",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -3051,7 +3141,7 @@
    "lng": 4.4920809,
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -3076,7 +3166,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "schep-6662bce3f4e6",
@@ -3099,7 +3189,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-09T22:30:33+00:00",
    "active": false,
-   "missed": 4
+   "missed": 5
   },
   {
    "id": "schep-94a5e59e1ce1",
@@ -3122,7 +3212,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "stadswonen-da0d55155600",
@@ -3145,7 +3235,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-06T16:25:46+00:00",
    "active": false,
-   "missed": 8
+   "missed": 9
   },
   {
    "id": "schep-e617e1102c9b",
@@ -3168,7 +3258,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-03T09:07:22+00:00",
    "active": false,
-   "missed": 13
+   "missed": 14
   },
   {
    "id": "schep-401347ebc0c9",
@@ -3191,7 +3281,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "stadswonen-5c98283272cf",
@@ -3214,7 +3304,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-11-30T21:19:09+00:00",
    "active": false,
-   "missed": 15,
+   "missed": 16,
    "detail_checked": true,
    "detail_text": "Unieke kans voor doorstromers van Stadswonen naar Woonstad Rotterdam Aanbod Watertorenweg 440 Kralingen-Crooswijk € 713,02 Excl. servicekosten Appartement Reageer t/m 01-12 Appartement 64m² 1 Kamer Omschrijving Unieke kans voor doorstromers van Stadswonen naar Woonstad Rotterdam Woonstad Rotterdam biedt een 2 -kamerwoning aan in het gebouw, waar een halve eeuw lang het Rotterdams drinkwater werd gefilterd. Eind jaren tachtig is het verbouwd tot appartementencomplex. Je ziet overal nog de oud-industriële geschiedenis terug, maar de grote binnentuin in de hal van het gebouw met z’n prachtige enorme tropische planten is de grootste troef van dit gebouw. Het Filtergebouw ligt in de wijk De Esch. Een rustige, groene wijk in Kralingen met veel vijvers (van de voormalige Rotterdamse Drinkwaterleiding) in de buurt van de Erasmus Universiteit en dicht bij het centrum van Rotterdam. In de wijk is een winkelcentrum voor de dagelijkse boodschappen, een goede tramverbinding (lijn 1 of 11), de Ring (A16) naar Noord en Zuid is binnen 5 minuten te bereiken. De woning heeft stadsverwarming en koken doe je elektrisch. Huurprijs en energielabel onder voorbehoud. Huurtoeslag is mogelijk vanaf 21 jaar. Kijk op Belastingdienst.nl wat van toepassing is op jouw situatie! Voor een eenpersoonshuishouden geldt een maximuminkomen van € 29.400,- en voor een twee-persoonshuishouden is dit inkomen € 39.925,-. Deze woning heeft 1 slaapkamer en is alleen geschikt voor maximaal 2 personen (stelletjes, zonder "
   },
@@ -4617,7 +4707,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -4640,7 +4730,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -4663,7 +4753,7 @@
    "lng": 4.45068856,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -4686,7 +4776,7 @@
    "lng": 4.48465016,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -4709,7 +4799,7 @@
    "first_seen": "2026-11-30T21:07:40+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 3
+   "missed": 4
   },
   {
    "id": "verra-950890d332c1",
@@ -4730,7 +4820,7 @@
    "first_seen": "2026-11-30T21:07:40+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "vastgoednl-a577875e5ab6",
@@ -4753,7 +4843,7 @@
    "first_seen": "2026-11-30T21:07:40+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "pararius-7ab62404bd89",
@@ -5924,7 +6014,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:18:15+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.935649,
@@ -5949,7 +6039,7 @@
    "lng": 4.47772446,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:18:15+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -5972,7 +6062,7 @@
    "first_seen": "2026-11-27T17:29:55+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "vesteda-7ec31a087503",
@@ -5993,7 +6083,7 @@
    "first_seen": "2026-11-27T17:29:55+00:00",
    "last_seen": "2026-11-30T21:19:09+00:00",
    "active": false,
-   "missed": 15
+   "missed": 16
   },
   {
    "id": "huispedia-24bcbd3f73ca",
@@ -6014,7 +6104,7 @@
    "first_seen": "2026-11-26T17:45:16+00:00",
    "last_seen": "2026-11-30T21:19:09+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "verra-a1bb94feb5da",
@@ -6033,7 +6123,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-11-24T18:56:13+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.928606,
@@ -6058,7 +6148,7 @@
    "lng": 4.47278032,
    "area": "Rotterdam",
    "first_seen": "2026-11-24T18:56:13+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0
   },
@@ -6081,7 +6171,7 @@
    "first_seen": "2026-11-24T18:56:13+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "woonstad-158aea825e64",
@@ -6102,7 +6192,7 @@
    "first_seen": "2026-11-24T18:56:13+00:00",
    "last_seen": "2026-12-06T23:24:49+00:00",
    "active": false,
-   "missed": 7,
+   "missed": 8,
    "detail_checked": true,
    "detail_text": "Zoek je een ruime 5-kamer eengezinswoning met tuin in Ommoord? Dit is je kans! Alle soorten aanbod Vleugelvaren 27 3069 HV ROTTERDAM (Ommoord) € 1.499,- Per maand Eengezinswoning Reacties gesloten Eengezinswoning 128m² 5 Kamers Omschrijving Zoek je een ruime 5-kamer eengezinswoning met tuin in Ommoord? Dit is je kans! Ommoord staat bekend als een groene, ruim opgezette en kindvriendelijke wijk in Rotterdam Prins Alexander. De wijk biedt volop speelvoorzieningen, scholen, sportverenigingen en recreatiemogelijkheden. Daarnaast bevinden het Lage Bergse Bos, de Rotte en diverse wandel- en fietsroutes zich in de directe omgeving, waardoor natuur en stad hier perfect samenkomen. Voor de dagelijkse boodschappen en overige voorzieningen kun je terecht bij Winkelcentrum Binnenhof. Hier vind je een gevarieerd aanbod aan supermarkten, speciaalzaken en horecagelegenheden. Uitgebreid winkelen doe je in Alexandrium met haar woonmall, megastores en winkelcentrum. Hier reis je makkelijk en snel met de metro naartoe. Naast de metro zorgen diverse busverbindingen voor een goede bereikbaarheid binnen Rotterdam en de regio. Indeling : - Woonkamer: ca. 32 m² - Nieuwe keuken : ca. 9 m² - 4 slaapkamers: ca. 12 m², 12 m², 9 m² en 7 m² - Badkamer met douche, wastafel en 2e toilet - Zolderruimte: ca. 18 m² Bijzonderheden : - De huurprijs is zonder servicekosten. De servicekosten bedragen ongeveer € 8,80 per maand, zijn indicatief en kunnen afwijken. Huurvoorwaarden : - De inkomenseis voor een huishoud"
   },
@@ -6148,7 +6238,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-23T19:17:09+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.060279,
@@ -6173,7 +6263,7 @@
    "first_seen": "2026-11-23T19:17:09+00:00",
    "last_seen": "2026-12-03T09:07:22+00:00",
    "active": false,
-   "missed": 12
+   "missed": 13
   },
   {
    "id": "huispedia-1176016883b8",
@@ -6192,9 +6282,11 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-20T16:12:28+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Vest 7-D, Gouda: 84 m², 2 slaapkamers, huurprijs € 1.422 per maand. Huispedia Woningwaarde € 432.000 tot € 487.000. Inzicht in élke woning in Nederland",
    "lat": 52.009663,
    "lng": 4.703829
   },
@@ -6240,7 +6332,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6265,7 +6357,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6290,9 +6382,11 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Van Leeuwenhoeklaan 199, Zoetermeer: 85 m², 1 slaapkamer, huurprijs € 1.210 per maand. Huispedia Woningwaarde € 417.000 tot € 463.000. Inzicht in élke woning in Nederland",
    "lat": 52.057904,
    "lng": 4.48318
   },
@@ -6340,7 +6434,7 @@
    "lng": 4.49083775,
    "area": "Zoetermeer",
    "first_seen": "2026-11-10T15:37:54+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6387,7 +6481,7 @@
    "first_seen": "2026-11-05T15:32:29+00:00",
    "last_seen": "2026-12-09T22:30:33+00:00",
    "active": false,
-   "missed": 4,
+   "missed": 5,
    "detail_checked": true,
    "detail_text": "Bent u direct op zoek naar een fijn huurappartement? Deze woning met twee slaapkamers wordt misschien wel uw nieuwe thuis. \r\n\r\nDe woning beschikt over twee slaapkamers en een lichte woonkamer en een open keuken. Vanuit de woonkamer stapt u zo het balkon op: een fijne plek om de dag te beginnen of even te ontspannen aan het einde van de middag.\r\n\r\nDe ligging is rustig, maar toch ben je zo in het centrum. De supermarkt, het openbaar vervoer en leuke cafés in Crooswijk en Kralingen zijn allemaal op loopafstand. Ook het Kralingse Bos, Station Rotterdam Blaak en de Binnenrotte zijn makkelijk te bereiken. Voor wie de stad uit moet, zijn er goede verbindingen richting de snelweg.\r\n\r\nSchrijf u gratis in voor deze huurwoning  en wie weet is dit binnenkort uw nieuwe thuis! Home Huurwoningen Rotterdam Linker Rottekade Admiraal De Ruyterweg 135 Rotterdam Admiraal De Ruyterweg 135 Rotterdam Linker Rottekade € 1153,- huurprijs p.m. 2 slaapkamer(s) 63 m² oppervlakte Delen Admiraal De Ruyterweg 135, Rotterdam Sluiten Deel deze pagina via Facebook Deel deze pagina via Twitter Deel deze pagina via LinkedIn Deel deze pagina via e-mail Link kopiëren Deel deze pagina via X Bewaren en later inschrijven Inschrijven & Bezichtigen Inschrijven Sluiten Bedankt voor uw interesse in deze woning! De volgende stap is om u in te schrijven voor de woning, een bezichtiging aan te vragen en uw documenten aan leveren. Direct inschrijven Hierna volgt een stap om in te loggen of een account aan te maken. Kan ik d"
   },
@@ -6410,7 +6504,7 @@
    "lng": 4.4873082,
    "area": "Zoetermeer",
    "first_seen": "2026-11-04T22:38:53+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6435,7 +6529,7 @@
    "lng": 4.49652441,
    "area": "Rotterdam",
    "first_seen": "2026-11-04T22:38:53+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6458,7 +6552,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6483,7 +6577,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6508,7 +6602,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-12T12:57:28+00:00",
+   "last_seen": "2026-12-12T13:11:10+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6536,7 +6630,7 @@
    "first_seen": "2026-11-04T21:41:50+00:00",
    "last_seen": "2026-12-08T19:34:44+00:00",
    "active": false,
-   "missed": 5,
+   "missed": 6,
    "detail_checked": true,
    "detail_text": "vb&t Verhuurmakelaars: Appartement Vest 7 Gouda te huur ✓ Bouwjaar 2018 ✓ NVM Makelaar ✓ Beschikbaar 6+ Vest 7-D 2801 VC Gouda Ruim driekamerappartement in Gouda! Indeling: Entree Je kan met de trap of met de lift naar de woning toe gaan! In de woning aangekomen, kom je als eerst in de hal. Vanuit de hal heb je toegang tot alle vertrekken in de woning! Denk aan een berging toilet, badkamer, de twee slaapkamers en de woonkamer. Berging De berging zit bij binnenkomst direct aan je rechter hand. In de berging zitten de aansluitingen voor de wasmachine en de droger. Ook heb je hier de CV-ketel en de installatie van de mechanische ventilatie. Uiteraard is er voldoende plek over om je spulletjes op te bergen! Toilet Naast de berging zit het afzonderlijk toilet. Deze is in zijn geheel betegeld en heeft een fonteintje, om de handen te wassen. Badkamer In de badkamer heb je een dubbele wastafel met spiegel en een inloopdouche. Door de mengkranen is de temperatuur erg gemakkelijk in te stellen! Net zoals het toilet is de badkamer in zijn geheel betegeld. Slaapkamers De woning telt twee slaapkamers. Deze zijn ongeveer 15 m² en 12 m². Woonkamer Last but not least, de woonkamer van het appartement! Het is een hele grote woonkamer, meer dan 80 m²! Wat gelijk opvalt is de hoekvormige keuken die je hier hebt. De keuken heeft alle potentie om een heerlijke maaltijd te bereiden. Denk aan inbouwapparatuur zoals: - Vaatwasser - Combi oven - Kookgelegenheid - Afzuigkap - Koelkast en vriezer Balko"
   },
