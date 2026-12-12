@@ -1,0 +1,14 @@
+[
+ {
+  "i": 0,
+  "url": "https://huure.nl/huurwoning/gouda",
+  "final": "https://huure.nl/huurwoning/gouda",
+  "status": 403,
+  "bytes": 5757
+ },
+ {
+  "i": 1,
+  "url": "https://huure.nl/huurwoning/gouda",
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://huure.nl/huurwoning/gouda\", waiting until \"networkidle\"\n"
+ }
+]
