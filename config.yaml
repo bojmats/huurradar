@@ -9,6 +9,8 @@ min_prijs: 0
 min_kamers: 0          # 0 = geen minimum
 min_oppervlakte: 0     # in m², 0 = geen minimum
 
+studios: false         # false = studio's worden overgeslagen
+
 # Advertenties met een van deze woorden (in titel, tekst, link of foto) worden overgeslagen
 uitsluiten_woorden:
   - woningruil

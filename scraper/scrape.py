@@ -299,7 +299,22 @@ def postcode_in_ranges(pc: str, ranges: list[str]) -> bool:
     return False
 
 
+STUDIO_RE = re.compile(r"\bstudio'?s?\b", re.I)
+
+
+def is_studio(listing: dict) -> bool:
+    """Studio als de titel/het type het zegt, of de omschrijving het zegt bij hooguit 1 kamer."""
+    head = " ".join(str(listing.get(k) or "") for k in ("title", "type", "extra"))
+    if STUDIO_RE.search(head):
+        return True
+    if listing.get("rooms") in (None, 0, 1) and STUDIO_RE.search(str(listing.get("detail_text") or "")):
+        return True
+    return False
+
+
 def is_excluded(listing: dict, cfg: dict) -> bool:
+    if not cfg.get("studios", True) and is_studio(listing):
+        return True
     words = [w.lower() for w in cfg.get("uitsluiten_woorden", [])]
     if not words:
         return False
