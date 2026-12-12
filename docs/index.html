@@ -527,6 +527,8 @@ let map = null, cluster = null;
 function setView(v, first){
   view = v; store.set("hr_view", v);
   [...$("viewseg").children].forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  document.body.classList.toggle("mapmode", v === "map" && tab !== "nieuwbouw");
+  if (v === "map") sizeMap();
   if (v === "map" && !map) initMap();
   if (!first) render();
   if (v === "map") { sizeMap(); setTimeout(() => map && map.invalidateSize(), 50); }
@@ -574,7 +576,8 @@ function renderMap(list){
     + (missing.length ? ` · ${missing.length} nog zonder locatie` : "")
     + ` · <span style="color:var(--new)">●</span> nieuw <span style="color:var(--like)">●</span> geliked`;
   const key = tab + "|" + F.area + "|" + pts.length;
-  if (pts.length && key !== fitted) { fitted = key; map.fitBounds(L.latLngBounds(pts).pad(0.08), {maxZoom: 15}); }
+  map.invalidateSize();
+  if (pts.length && key !== fitted && map.getSize().x > 0) { fitted = key; map.fitBounds(L.latLngBounds(pts).pad(0.08), {maxZoom: 15}); }
   if (selected && !list.some(l => l.id === selected)) closeMapCard();
   if (missing.some(l => l.postcode && !geo[l.postcode.replace(/\s/g,"").toUpperCase()])) geocodeMissing(missing);
 }
