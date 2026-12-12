@@ -27,6 +27,8 @@ COORDS = {
     "nieuwerkerk-aan-den-ijssel": (51.9667, 4.6125, 4),
     "zevenhuizen": (52.0128, 4.5806, 4),
     "gouda": (52.0115, 4.7104, 5),
+    "waddinxveen": (52.0445, 4.6515, 4),
+    "reeuwijk": (52.0470, 4.7220, 4),
     "zoetermeer": (52.0575, 4.4931, 6),
 }
 

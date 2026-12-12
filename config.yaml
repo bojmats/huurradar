@@ -104,6 +104,12 @@ gebieden:
   - naam: Gouda
     slug: gouda
     postcodes: ["2800-2809"]
+  - naam: Waddinxveen
+    slug: waddinxveen
+    postcodes: ["2741-2745"]
+  - naam: Reeuwijk
+    slug: reeuwijk
+    postcodes: ["2811-2813"]
   - naam: Zoetermeer
     slug: zoetermeer
     postcodes: ["2711-2729"]
