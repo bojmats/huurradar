@@ -312,8 +312,33 @@ def is_studio(listing: dict) -> bool:
     return False
 
 
+STUDENT_RE = re.compile(
+    r"\b(?:alleen|uitsluitend|enkel|exclusief|specifiek)\s+(?:(?:voor|geschikt\s+voor|bestemd\s+voor|bedoeld\s+voor)\s+)?"
+    r"(?:\w+\s+)?studenten\b|\bstudentenwoning(?:en)?\b|\bstudentenhuisvesting\b|\bstudentencomplex\b|"
+    r"\bstudents?\s+only\b|\bonly\s+(?:for|available\s+(?:to|for))\s+students\b|\bstudent\s+housing\b", re.I)
+NEGATION_RE = re.compile(r"\b(?:geen|niet|no|not)\b[^.]{0,25}$", re.I)
+
+
+def is_student_only(listing: dict) -> bool:
+    """Woning die alleen voor studenten is (Stadswonen-doelgroep 'student' of zo omschreven in de advertentie)."""
+    if listing.get("segment") == "student":
+        return True
+    text = " ".join(str(listing.get(k) or "") for k in ("title", "extra", "detail_text"))
+    for m in STUDENT_RE.finditer(text):
+        if not NEGATION_RE.search(text[max(0, m.start() - 40):m.start()]):  # "geen studentenwoning" telt niet
+            return True
+    return False
+
+
+def is_student_project(p: dict) -> bool:
+    return bool(re.match(r"\s*student", str(p.get("segment") or p.get("type") or ""), re.I)
+                or re.match(r"\s*studentenwoning", str(p.get("name") or p.get("naam") or ""), re.I))
+
+
 def is_excluded(listing: dict, cfg: dict) -> bool:
     if not cfg.get("studios", True) and is_studio(listing):
+        return True
+    if not cfg.get("studentenwoningen", True) and is_student_only(listing):
         return True
     words = [w.lower() for w in cfg.get("uitsluiten_woorden", [])]
     if not words:
@@ -376,6 +401,8 @@ def write_nieuwbouw(cfg: dict, sources, stamp: str) -> None:
                              "wijk": p.get("wijk"), "area": p.get("plaats"), "url": p.get("link"), "status": p.get("status"),
                              "segment": p.get("type"), "price": p.get("prijs", ""), "text": p.get("notitie", ""),
                              "image": p.get("foto"), "categorie": p.get("categorie") or "Nieuwbouw"}
+    if not cfg.get("studentenwoningen", True):
+        projects = {k: v for k, v in projects.items() if not is_student_project(v)}
     old = {}
     if NIEUWBOUW_PATH.exists():
         try:
@@ -397,7 +424,8 @@ def write_nieuwbouw(cfg: dict, sources, stamp: str) -> None:
     # projecten die even niet terugkwamen (bron tijdelijk onbereikbaar) 30 dagen bewaren
     cutoff = datetime.now(timezone.utc) - timedelta(days=30)
     for pid, o in old.items():
-        if pid not in projects and o.get("source") != "handmatig" and datetime.fromisoformat(o["last_seen"]) >= cutoff:
+        if (pid not in projects and o.get("source") != "handmatig" and datetime.fromisoformat(o["last_seen"]) >= cutoff
+                and (cfg.get("studentenwoningen", True) or not is_student_project(o))):
             projects[pid] = o
     out = sorted(projects.values(), key=lambda p: (p.get("area") or "", p.get("name") or ""))
     NIEUWBOUW_PATH.write_text(json.dumps({"updated": stamp, "projecten": out}, ensure_ascii=False, indent=1))

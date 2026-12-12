@@ -606,7 +606,8 @@ def scrape_stadswonen(gebied: dict, cfg: dict) -> list[dict]:
         if typ.lower() == "kamer" and not cfg.get("kamers", False):
             continue
         url = f"https://www.stadswonenrotterdam.nl/aanbod/{x.get('url') or x.get('id')}"
-        doel = "/".join(x.get("target") or []) or "jongeren"
+        targets = [t.lower() for t in (x.get("target") or [])]
+        doel = "/".join({"student": "studenten", "work": "werkende jongeren"}.get(t, t) for t in targets) or "jongeren"
         voorw = f"{doel}, {x.get('ageMin', 17)}-{x.get('ageMax', 27)} jaar" + (
             f", max inkomen € {int(x['incomeMax']):,}".replace(",", ".") if x.get("incomeMax") else "")
         price = (x.get("price") or 0) + (x.get("serviceCosts") or 0)
@@ -614,7 +615,7 @@ def scrape_stadswonen(gebied: dict, cfg: dict) -> list[dict]:
                      f"Rotterdam ({x.get('district') or x.get('region') or ''})", wijk=x.get("district"),
                      rooms=x.get("rooms") or None, surface=x.get("surface"), image=(x.get("image") or {}).get("url"),
                      extra=f"{voorw}. Reageren t/m {x.get('until', '')}. Beschikbaar {x.get('available', '')}. Complex {x.get('complexName', '')}",
-                     segment="student/jongeren")
+                     segment="student" if targets == ["student"] else "jongeren" if "student" not in targets else "student/jongeren")
         l["lat"], l["lng"] = x.get("latitude"), x.get("longitude")
         out.append(l)
     return out

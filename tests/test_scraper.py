@@ -76,3 +76,19 @@ def test_coordinate_fallback():
     base = {"price": 1100, "postcode": None, "title": "Bergweg", "address": "Bergweg, Rotterdam"}
     assert scrape.matches({**base, "lat": 51.935, "lng": 4.475}, rdam, cfg)      # Noord
     assert not scrape.matches({**base, "lat": 51.885, "lng": 4.49}, rdam, cfg)   # Zuid
+
+
+def test_student_only_filter():
+    import scrape
+    cfg = {"studentenwoningen": False}
+    yes = [{"title": "Appartement X", "extra": "Deze woning is alleen voor studenten."},
+           {"title": "Studentenwoning Hoofdweg"},
+           {"title": "Kamer", "detail_text": "Students only, proof of enrolment required"},
+           {"title": "Appartement Y", "segment": "student"}]
+    no = [{"title": "Appartement Z", "detail_text": "De woning is niet bedoeld voor studenten."},
+          {"title": "Appartement Q", "detail_text": "Dit is geen studentenwoning. Ook beschikbaar voor studenten met garantsteller"},
+          {"title": "Appartement W", "segment": "jongeren"}]
+    assert all(scrape.is_excluded(l, cfg) for l in yes)
+    assert not any(scrape.is_excluded(l, cfg) for l in no)
+    assert scrape.is_student_project({"segment": "Studentenwoningen"})
+    assert not scrape.is_student_project({"segment": "Appartementen + studentenwoningen"})

@@ -221,7 +221,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script>
 const SOURCES = {pararius:"Pararius", huurwoningen:"Huurwoningen.nl", funda:"Funda", vesteda:"Vesteda", woonstad:"Woonstad", vbt:"vb&t", huispedia:"Huispedia", mijndak:"WoningNet MH", verra:"Verra", vastgoednl:"Vastgoed NL", househunting:"HouseHunting", kamernet:"Kamernet", ikwilhuren:"ikwilhuren", stadswonen:"Stadswonen", adhoc:"Ad Hoc", schep:"Schep", handmatig:"Eigen lijst"};
-const SEGMENTS = {sociaal:"Sociale huur", "student/jongeren":"Student/jongeren ≤27", tijdelijk:"Tijdelijk"};
+const SEGMENTS = {sociaal:"Sociale huur", "student/jongeren":"Student/jongeren ≤27", jongeren:"Jongeren ≤27", student:"Alleen studenten", tijdelijk:"Tijdelijk"};
 const $ = id => document.getElementById(id);
 const store = {
   get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } },

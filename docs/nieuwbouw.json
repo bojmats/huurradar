@@ -334,23 +334,6 @@
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/e3/e397c51846b87cebd1b929b927a941a0/o/parktoren-prinsenland-exterieur-1.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=9e7095a4b7be64d113754879c89e6d066e3894001beb4618c0d666a304a5f299"
   },
   {
-   "id": "handmatig-cc53d9f487c4",
-   "source": "handmatig",
-   "name": "Prins Alexanderplein 25",
-   "city": "Rotterdam",
-   "wijk": "Prins Alexander",
-   "area": "Rotterdam",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-2644.pdf",
-   "status": "In planning",
-   "segment": "Studentenwoningen",
-   "price": "",
-   "text": "Aanvraag (januari 2026) om een bestaand kantoorpand om te bouwen tot studentenwoningen.",
-   "image": null,
-   "categorie": "Transformatie & sloop/nieuwbouw",
-   "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-12T12:17:08+00:00"
-  },
-  {
    "id": "handmatig-46c6c9386622",
    "source": "handmatig",
    "name": "Prinsendock",
@@ -398,23 +381,6 @@
    "text": "Rotterdam wil 2.000 betaalbare flexwoningen bouwen voor starters en herstarters; StartR Nesselande is een van de eerste locaties. Verhuur via Woonnet Rijnmond, contracten voor studenten 5 jaar, anderen max 2 jaar.",
    "image": null,
    "categorie": "Tijdelijk & flex",
-   "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-12T12:17:08+00:00"
-  },
-  {
-   "id": "handmatig-427c988edf15",
-   "source": "handmatig",
-   "name": "Studentenwoningen Hoofdweg (DUWO)",
-   "city": "Rotterdam",
-   "wijk": "Prins Alexander",
-   "area": "Rotterdam",
-   "url": "https://www.erasmusmagazine.nl/en/?p=168591",
-   "status": "In planning",
-   "segment": "Studentenhuisvesting (286 woningen)",
-   "price": "",
-   "text": "De gemeente bouwt 286 studentenwoningen bij station Alexander, met gedeelde woonkamer, wasserette en binnentuin. DUWO is de beoogde verhuurder. Interessant zolang je student bent.",
-   "image": null,
-   "categorie": "Student & jongeren",
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-12T12:17:08+00:00"
   },
