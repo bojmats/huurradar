@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:19:23+00:00",
+ "updated": "2026-12-15T03:43:32+00:00",
  "criteria": {
   "max_prijs": 1500,
   "min_kamers": 0,
@@ -24,19 +24,19 @@
   },
   "vesteda": {
    "ok": true,
-   "count": 3
+   "count": 1
   },
   "woonstad": {
    "ok": true,
-   "count": 8
+   "count": 6
   },
   "vbt": {
    "ok": true,
    "count": 2
   },
   "huispedia": {
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 13
   },
   "mijndak": {
    "ok": true,
@@ -56,7 +56,7 @@
   },
   "kamernet": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "ikwilhuren": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "schep": {
    "ok": true,
-   "count": 12
+   "count": 10
   },
   "123wonen": {
    "ok": true,
@@ -80,11 +80,6 @@
   }
  },
  "scans": [
-  {
-   "time": "2026-12-05T16:25:05+00:00",
-   "new": 0,
-   "modus": "cloud"
-  },
   {
    "time": "2026-12-05T17:08:29+00:00",
    "new": 2,
@@ -229,9 +224,40 @@
    "time": "2026-12-14T17:19:23+00:00",
    "new": 9,
    "modus": "lokaal"
+  },
+  {
+   "time": "2026-12-15T03:43:32+00:00",
+   "new": 1,
+   "modus": "cloud"
   }
  ],
  "listings": [
+  {
+   "id": "ikwilhuren-710f8889f41e",
+   "source": "ikwilhuren",
+   "title": "Appartement Sicilieboulevard 670 ",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3059xt-670-sicilieboulevard-f65ce4b69ba7cd422650a8fd82e52d0b/",
+   "price": 1425,
+   "price_text": "",
+   "address": "Te huur Appartement Sicilieboulevard 670 3059XT Rotterdam Beschikbaar vanaf 16-02-2027 Direct inschrijven via deze site Nieuw € 1.425,- /mnd 91 m 2 2 slaapkamer",
+   "postcode": "3059 XT",
+   "wijk": null,
+   "rooms": null,
+   "surface": 91,
+   "image": "https://a.static.nbo.nl/media/52/5269d968d04af7e72876820ed2bd2546/768x510/thumb.jpg",
+   "extra": "Te huur Appartement Sicilieboulevard 670 3059XT Rotterdam Beschikbaar vanaf 16-02-2027 Direct inschrijven via deze site Nieuw € 1.425,- /mnd 91 m 2 2 slaapkamers",
+   "segment": null,
+   "city": "rotterdam",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-15T03:43:32+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
+   "active": true,
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Welkom in Newport Nesselande  In Newport Nesselande komen alle goede dingen van het leven samen, het is er vrij genieten. Een bruisende boulevard met een b... Huurwoningen Rotterdam Sicilieboulevard e.o. te Rotterdam Sicilieboulevard 670 vergroot bekijken + 18 vergroot bekijken vergroot bekijken + 17 Te huur: Sicilieboulevard 670 3059XT Rotterdam (Appartement) € 1.425,- /mnd Opties Loting onder bezichtigingsaanvragen sluit op 09:00 15-12 Ik heb belangstelling Te huur: Sicilieboulevard 670 3059XT Rotterdam (Appartement) € 1.425,- /mnd Omschrijving Welkom in Newport Nesselande In Newport Nesselande komen alle goede dingen van het leven samen, het is er vrij genieten. Een bruisende boulevard met een breed strand, 10.000 m² aan winkels en een parkeergarage met privéparkeerplaatsen. Wie kiest voor huren in Newport, kiest voor genieten in alle vrijheid. Eigentijds comfort Het project Newport omvat twee woongebouwen met vrije sector huurwoningen; Miami Plaza en de Barcelona Tower. In de hoge Barcelona Tower zijn driekamer- en vierkamerappartementen te huur in vier verschillende uitvoeringen. De oppervlakte varieert van 75 m² tot maar liefst 140 m². De appartementen hebben een weids uitzicht over de Zevenhuizerplas en zijn omgeving tot aan Den Haag toe. De luxe keuken is voorzien van inbouwapparatuur en een natuursteencomposiet blad. De badkamers zijn in de meeste gevallen voorzien van een ligbad en een aparte douche. Verder beschikt elk appartement over een separaat toilet; sommige ",
+   "lat": 51.981109,
+   "lng": 4.582059
+  },
   {
    "id": "pararius-1c16b093a1e8",
    "source": "pararius",
@@ -467,7 +493,7 @@
    "first_seen": "2026-12-13T22:54:44+00:00",
    "last_seen": "2026-12-13T22:54:44+00:00",
    "active": true,
-   "missed": 0,
+   "missed": 1,
    "detail_checked": true,
    "detail_text": "Appartement te huur €1200 euro Bulgersteyn, Rotterdam. Vind Appartement te huur in Bulgersteyn, Rotterdam voor €1200/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Bulgersteyn > Appartement 2425464 Bulgersteyn Gestoffeerd Appartement te huur • Bulgersteyn, Rotterdam • 8 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte 110 m² Gestoffeerd appartement Beschikbaar vanaf 1 jan 2027 Onbepaalde tijd Bezichtiging mogelijk Vraag de verhuurder om een bezichtiging Werkende huisgenoot gezocht. Woning is 110 m^2, midden in het centrum, dichtbij Centraal Station. Het wordt alleen met mij (en mijn kat Hiro) gedeeld. Wat je krijgt Gedeelde woonkamer Gedeelde keuken Gedeelde badkamer Gedeeld toilet Internet beschikbaar Energielabel A 1 huisgenoten Mannelijke huisgenoten Geen huisdieren toegestaan Wat je betaalt Huur (inclusief vaste lasten) € 1.200 Borg --- Extra kosten --- Waar je woont Bulgersteyn, Rotterdam Verhuurders ideale huurder Aantal huurders 1 personen Leeftijd 22 - 35 jaar Geslacht Niet belangrijk Bezigheid Werkende student , Werkend Gesproken talen Iedereen welkom Verblijfsduur 1 jaar Over de verhuurder Kabir Je moet ingelogd zijn om meer details te zien Account maken Inloggen € 1.200 /maand Incl. vaste lasten · Geen borg Kabir Huisgenoot • Laatst gezien op 13 dec 2026 Contacteer verhuurder Weet wanneer er soortgelijke woningen online komen Vind je dit wat? Schrijf je in en wij laten je weten wanneer er e"
   },
@@ -620,7 +646,7 @@
    "segment": null,
    "area": "Waddinxveen",
    "first_seen": "2026-12-12T13:11:10+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.030367,
@@ -643,7 +669,7 @@
    "segment": null,
    "area": "Waddinxveen",
    "first_seen": "2026-12-12T13:11:10+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.039466,
@@ -666,7 +692,7 @@
    "segment": null,
    "area": "Waddinxveen",
    "first_seen": "2026-12-12T13:11:10+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.039369,
@@ -689,7 +715,7 @@
    "segment": null,
    "area": "Reeuwijk",
    "first_seen": "2026-12-12T13:11:10+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.055304,
@@ -714,7 +740,7 @@
    "lng": 4.50847377,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -737,7 +763,7 @@
    "lng": 4.44079963,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -760,7 +786,7 @@
    "lng": 4.53799954,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -783,7 +809,7 @@
    "lng": 4.53915765,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -806,7 +832,7 @@
    "lng": 4.49708868,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -829,7 +855,7 @@
    "lng": 4.47750299,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -897,7 +923,7 @@
    "first_seen": "2026-12-12T00:33:59+00:00",
    "last_seen": "2026-12-13T22:54:44+00:00",
    "active": true,
-   "missed": 0,
+   "missed": 1,
    "lat": 51.905745,
    "lng": 4.442056
   },
@@ -922,7 +948,7 @@
    "first_seen": "2026-12-12T00:33:59+00:00",
    "last_seen": "2026-12-12T00:33:59+00:00",
    "active": false,
-   "missed": 5,
+   "missed": 6,
    "detail_checked": true,
    "detail_text": "Appartement te huur €1250 euro Willem Buytewechstraat, Rotterdam. Vind Appartement te huur in Willem Buytewechstraat, Rotterdam voor €1250/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Willem Buytewechstraat > Appartement 2424938 Willem Buytewechstraat Gestoffeerd Appartement te huur • Willem Buytewechstraat, Rotterdam • 13 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte Leuk appartement met keuken met vaatwasmachine, oven en kookplaat. 1 slaapkamer en badkamer en apart toilet. Voor een stel of voor een single. Wat je krijgt Huisdieren toegestaan Wat je betaalt Huur (exclusief vaste lasten) € 1.250 Borg € 1.251 Extra kosten --- Waar je woont Willem Buytewechstraat, Rotterdam Verhuurders ideale huurder Aantal huurders 2 personen Leeftijd 30 - 99 jaar Geslacht Niet belangrijk Bezigheid Werkend Gesproken talen Iedereen welkom Verblijfsduur 1 jaar Over de verhuurder Ingrid Roeling Je moet ingelogd zijn om meer details te zien Account maken Inloggen € 1.250 /maand Excl. vaste lasten 42 m² Gestoffeerd appartement Beschikbaar vanaf 11 dec 2026 tot 10 dec 2027 Bezichtiging mogelijk Vraag de verhuurder om een bezichtiging Ingrid Roeling Makelaar • Laatst gezien op 11 dec 2026 Contacteer verhuurder Weet wanneer er soortgelijke woningen online komen Vind je dit wat? Schrijf je in en wij laten je weten wanneer er een nieuwe ad zoals deze geplaatst is. Schrijf je in Vergelijkbare woningen in Rotterdam Bekijk all"
   },
@@ -1081,29 +1107,6 @@
    "lng": 4.556034
   },
   {
-   "id": "vesteda-062a3e81fb3f",
-   "source": "vesteda",
-   "title": "Appartement Grote Beer 3 H-03",
-   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/grote-beer/grote-beer-3h-03-rotterdam-154592",
-   "price": 1168,
-   "price_text": "",
-   "address": "3067 TR Rotterdam (Grote Beer)",
-   "postcode": "3067 TR",
-   "wijk": "Prins Alexander",
-   "rooms": 2,
-   "surface": 65,
-   "image": null,
-   "extra": "Vesteda complex Grote Beer",
-   "segment": null,
-   "area": "Rotterdam",
-   "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
-   "active": true,
-   "missed": 0,
-   "lat": 51.949135,
-   "lng": 4.555593
-  },
-  {
    "id": "vesteda-cc0b6286e6f8",
    "source": "vesteda",
    "title": "Appartement Grote Beer 3 M-02",
@@ -1120,7 +1123,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.949135,
@@ -1139,12 +1142,12 @@
    "rooms": 3,
    "surface": 88,
    "image": "https://vbtverhuurmakelaars.nl/images/a6981d-w300-s-fwj/plateelstraat-76",
-   "extra": "Soort object: Appartement Woonoppervlakte: 88 m² Kamers: 3 Kamers Servicekosten: € 80,- per maand Huurtermijn (min.): 12 Maanden Beschikbaar: 1 januari 2027 Aantal reacties: 56 Bij deze woning is het huren van een parkeerplaats inbegrepen: Bij deze woning is het huren van een parkeerplaats inbegrepen status: Beschikbaar",
+   "extra": "Soort object: Appartement Woonoppervlakte: 88 m² Kamers: 3 Kamers Servicekosten: € 80,- per maand Huurtermijn (min.): 12 Maanden Beschikbaar: 1 januari 2027 Aantal reacties: 60 Bij deze woning is het huren van een parkeerplaats inbegrepen: Bij deze woning is het huren van een parkeerplaats inbegrepen status: Beschikbaar",
    "segment": null,
    "city": "Gouda",
    "area": "Gouda",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.009171,
@@ -1169,7 +1172,7 @@
    "lng": 4.495956276,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -1192,9 +1195,32 @@
    "lng": 4.4782,
    "area": "Rotterdam",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
+  },
+  {
+   "id": "vesteda-062a3e81fb3f",
+   "source": "vesteda",
+   "title": "Appartement Grote Beer 3 H-03",
+   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/grote-beer/grote-beer-3h-03-rotterdam-154592",
+   "price": 1168,
+   "price_text": "",
+   "address": "3067 TR Rotterdam (Grote Beer)",
+   "postcode": "3067 TR",
+   "wijk": "Prins Alexander",
+   "rooms": 2,
+   "surface": 65,
+   "image": null,
+   "extra": "Vesteda complex Grote Beer",
+   "segment": null,
+   "area": "Rotterdam",
+   "first_seen": "2026-12-11T00:16:21+00:00",
+   "last_seen": "2026-12-13T22:54:44+00:00",
+   "active": true,
+   "missed": 1,
+   "lat": 51.949135,
+   "lng": 4.555593
   },
   {
    "id": "schep-f57747a6368a",
@@ -1217,7 +1243,7 @@
    "first_seen": "2026-12-11T00:16:21+00:00",
    "last_seen": "2026-12-13T22:54:44+00:00",
    "active": true,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "kamernet-0da02a4b493c",
@@ -1240,7 +1266,7 @@
    "first_seen": "2026-12-11T00:16:21+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 6,
+   "missed": 7,
    "detail_checked": true,
    "detail_text": "Appartement te huur €1350 euro Luzacstraat, Rotterdam. Vind Appartement te huur in Luzacstraat, Rotterdam voor €1350/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Luzacstraat > Appartement 2424858 Luzacstraat Kaal Appartement te huur • Luzacstraat, Rotterdam • 10 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte 55 m² Kaal appartement Beschikbaar vanaf 10 dec 2026 Onbepaalde tijd Bezichtiging mogelijk Vraag de verhuurder om een bezichtiging Appartment for students 1 year avalaible 1 sleepingroom not furnihed registration is possible exclsueif gas water electra wifi Wat je krijgt Privé woonkamer Privé keuken Privé badkamer Privé toilet Geen internet Energielabel B 0 huisgenoten Geen huisdieren toegestaan Wat je betaalt Huur (exclusief vaste lasten) € 1.350 Borg € 2.000 Extra kosten --- Waar je woont Luzacstraat, Rotterdam Verhuurders ideale huurder Aantal huurders 2 personen Leeftijd 16 - 99 jaar Geslacht Niet belangrijk Bezigheid Student , Werkende student Gesproken talen Engels Verblijfsduur 1 jaar Over de verhuurder Bas Je moet ingelogd zijn om meer details te zien Account maken Inloggen € 1.350 /maand Excl. vaste lasten · Deposit € 2.000 (1.5 maanden) Bas Particuliere verhuurder • Laatst gezien op 10 dec 2026 Contacteer verhuurder Weet wanneer er soortgelijke woningen online komen Vind je dit wat? Schrijf je in en wij laten je weten wanneer er een nieuwe ad zoals deze geplaatst is. Schrijf je in Ve"
   },
@@ -1527,7 +1553,7 @@
    "lng": 4.476496411,
    "area": "Rotterdam",
    "first_seen": "2026-12-09T22:30:33+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -1550,7 +1576,7 @@
    "lng": 4.4951927,
    "area": "Rotterdam",
    "first_seen": "2026-12-09T22:30:33+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -1835,7 +1861,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.919797,
@@ -1860,7 +1886,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -1883,7 +1909,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -1906,7 +1932,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -1929,7 +1955,7 @@
    "lng": 4.7079492,
    "area": "Gouda",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -2102,7 +2128,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.938729,
@@ -2125,7 +2151,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.946899,
@@ -2148,7 +2174,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.943745,
@@ -2171,11 +2197,34 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.934797,
    "lng": 4.490343
+  },
+  {
+   "id": "huispedia-fb45a818ad33",
+   "source": "huispedia",
+   "title": "Burgemeester van Dijkesingel 216-C",
+   "url": "https://huispedia.nl/gouda/2809rd/burgemeester-van-dijkesingel/216-c",
+   "price": 1450,
+   "price_text": "",
+   "address": "Burgemeester van Dijkesingel 216-C 2809 RD Gouda € 1.450 /mnd 73 m² 3 kamers",
+   "postcode": "2809 RD",
+   "wijk": null,
+   "rooms": 3,
+   "surface": 73,
+   "image": "https://img.huispedia.nl/public/2809/rd/216-c/id_29798092_901719000987_thumb.jpg?t=1796661555",
+   "extra": "Burgemeester van Dijkesingel 216-C 2809 RD Gouda € 1.450 /mnd 73 m² 3 kamers",
+   "segment": null,
+   "area": "Gouda",
+   "first_seen": "2026-12-07T20:49:12+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
+   "active": true,
+   "missed": 0,
+   "lat": 52.007805,
+   "lng": 4.671492
   },
   {
    "id": "schep-46c275a0da65",
@@ -2198,30 +2247,7 @@
    "first_seen": "2026-12-07T20:49:12+00:00",
    "last_seen": "2026-12-13T22:54:44+00:00",
    "active": true,
-   "missed": 0
-  },
-  {
-   "id": "huispedia-fb45a818ad33",
-   "source": "huispedia",
-   "title": "Burgemeester van Dijkesingel 216-C",
-   "url": "https://huispedia.nl/gouda/2809rd/burgemeester-van-dijkesingel/216-c",
-   "price": 1450,
-   "price_text": "",
-   "address": "Burgemeester van Dijkesingel 216-C 2809 RD Gouda € 1.450 /mnd 73 m² 3 kamers",
-   "postcode": "2809 RD",
-   "wijk": null,
-   "rooms": 3,
-   "surface": 73,
-   "image": "https://img.huispedia.nl/public/2809/rd/216-c/id_29798092_901719000987_thumb.jpg?t=1796661555",
-   "extra": "Burgemeester van Dijkesingel 216-C 2809 RD Gouda € 1.450 /mnd 73 m² 3 kamers",
-   "segment": null,
-   "area": "Gouda",
-   "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
-   "active": true,
-   "missed": 0,
-   "lat": 52.007805,
-   "lng": 4.671492
+   "missed": 1
   },
   {
    "id": "pararius-d6e2dd9d3775",
@@ -2528,7 +2554,7 @@
    "first_seen": "2026-12-06T16:25:46+00:00",
    "last_seen": "2026-12-06T23:24:49+00:00",
    "active": false,
-   "missed": 10
+   "missed": 11
   },
   {
    "id": "pararius-936bbd49b458",
@@ -2611,7 +2637,7 @@
    "lng": 4.46005,
    "area": "Rotterdam",
    "first_seen": "2026-12-04T23:56:48+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -2766,52 +2792,6 @@
    "missed": 13
   },
   {
-   "id": "woonstad-39026e28834f",
-   "source": "woonstad",
-   "title": "Appartement Diergaardesingel 51C",
-   "url": "https://www.woonstadrotterdam.nl/aanbod/vrije-sector-huurwoning/6a71e27e65615f9dd8a0616d-diergaardesingel-51c",
-   "price": 1415,
-   "price_text": "",
-   "address": "3014 AC Rotterdam (Oude Westen)",
-   "postcode": "3014 AC",
-   "wijk": "Oude Westen",
-   "rooms": 5,
-   "surface": 115,
-   "image": "https://wrfprodstorage.blob.core.windows.net/wrm-media/media/6a71e27e65615f9dd8a0616d/IMG_6377.jpg",
-   "extra": "Ruime 5-kamerwoning te huur aan de Diergaardesingel in Rotterdam.",
-   "segment": "vrije sector",
-   "area": "Rotterdam",
-   "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
-   "active": true,
-   "missed": 0,
-   "lat": 51.9219,
-   "lng": 4.467416
-  },
-  {
-   "id": "woonstad-b5227b8db4a0",
-   "source": "woonstad",
-   "title": "Appartement Coolsestraat 141",
-   "url": "https://www.woonstadrotterdam.nl/aanbod/vrije-sector-huurwoning/6b0e905b372f19636f7361d1-coolsestraat-141",
-   "price": 1084,
-   "price_text": "",
-   "address": "3014 LH Rotterdam (Oude Westen)",
-   "postcode": "3014 LH",
-   "wijk": "Oude Westen",
-   "rooms": 4,
-   "surface": 92,
-   "image": "https://wrfprodstorage.blob.core.windows.net/wrm-media/media/6b0e905b372f19636f7361d1/82027abb-0776-4017-8fd2-aaf1dae6a759.jpg",
-   "extra": "Leuk 4-kamer appartement in het bruisende Oude Westen. Reageer snel!",
-   "segment": "vrije sector",
-   "area": "Rotterdam",
-   "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
-   "active": true,
-   "missed": 0,
-   "lat": 51.920387,
-   "lng": 4.465949
-  },
-  {
    "id": "vbt-b381c50b50c2",
    "source": "vbt",
    "title": "Appartement Winterdijk 10 -202",
@@ -2824,12 +2804,12 @@
    "rooms": 3,
    "surface": 93,
    "image": "https://vbtverhuurmakelaars.nl/images/d035aa-w300-s-fwj/winterdijk-10-202",
-   "extra": "Soort object: Appartement Woonoppervlakte: 93 m² Kamers: 3 Kamers Servicekosten: € 40,- per maand Huurtermijn (min.): 12 Maanden Beschikbaar: 1 januari 2027 Aantal reacties: 61 Bij deze woning is een parkeerplaats inclusief: Bij deze woning is een parkeerplaats inclusief status: Beschikbaar",
+   "extra": "Soort object: Appartement Woonoppervlakte: 93 m² Kamers: 3 Kamers Servicekosten: € 40,- per maand Huurtermijn (min.): 12 Maanden Beschikbaar: 1 januari 2027 Aantal reacties: 62 Bij deze woning is een parkeerplaats inclusief: Bij deze woning is een parkeerplaats inclusief status: Beschikbaar",
    "segment": null,
    "city": "Gouda",
    "area": "Gouda",
    "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.01637,
@@ -2852,11 +2832,57 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-12-04T09:11:28+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.007977,
    "lng": 4.670979
+  },
+  {
+   "id": "woonstad-39026e28834f",
+   "source": "woonstad",
+   "title": "Appartement Diergaardesingel 51C",
+   "url": "https://www.woonstadrotterdam.nl/aanbod/vrije-sector-huurwoning/6a71e27e65615f9dd8a0616d-diergaardesingel-51c",
+   "price": 1415,
+   "price_text": "",
+   "address": "3014 AC Rotterdam (Oude Westen)",
+   "postcode": "3014 AC",
+   "wijk": "Oude Westen",
+   "rooms": 5,
+   "surface": 115,
+   "image": "https://wrfprodstorage.blob.core.windows.net/wrm-media/media/6a71e27e65615f9dd8a0616d/IMG_6377.jpg",
+   "extra": "Ruime 5-kamerwoning te huur aan de Diergaardesingel in Rotterdam.",
+   "segment": "vrije sector",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-04T09:11:28+00:00",
+   "last_seen": "2026-12-13T22:54:44+00:00",
+   "active": true,
+   "missed": 1,
+   "lat": 51.9219,
+   "lng": 4.467416
+  },
+  {
+   "id": "woonstad-b5227b8db4a0",
+   "source": "woonstad",
+   "title": "Appartement Coolsestraat 141",
+   "url": "https://www.woonstadrotterdam.nl/aanbod/vrije-sector-huurwoning/6b0e905b372f19636f7361d1-coolsestraat-141",
+   "price": 1084,
+   "price_text": "",
+   "address": "3014 LH Rotterdam (Oude Westen)",
+   "postcode": "3014 LH",
+   "wijk": "Oude Westen",
+   "rooms": 4,
+   "surface": 92,
+   "image": "https://wrfprodstorage.blob.core.windows.net/wrm-media/media/6b0e905b372f19636f7361d1/82027abb-0776-4017-8fd2-aaf1dae6a759.jpg",
+   "extra": "Leuk 4-kamer appartement in het bruisende Oude Westen. Reageer snel!",
+   "segment": "vrije sector",
+   "area": "Rotterdam",
+   "first_seen": "2026-12-04T09:11:28+00:00",
+   "last_seen": "2026-12-13T22:54:44+00:00",
+   "active": true,
+   "missed": 1,
+   "lat": 51.920387,
+   "lng": 4.465949
   },
   {
    "id": "pararius-83fc1b7bd4ce",
@@ -2943,7 +2969,7 @@
    "lng": 4.47534807,
    "area": "Rotterdam",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -2966,7 +2992,7 @@
    "lng": 4.5464495,
    "area": "Rotterdam",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -2989,7 +3015,7 @@
    "lng": 4.4921168,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -3012,7 +3038,7 @@
    "lng": 4.4921353,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -3035,7 +3061,7 @@
    "lng": 4.492139,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -3058,7 +3084,7 @@
    "first_seen": "2026-12-03T09:07:22+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "stadswonen-c1bcdaafa599",
@@ -3081,7 +3107,7 @@
    "first_seen": "2026-12-03T09:07:22+00:00",
    "last_seen": "2026-12-08T19:34:44+00:00",
    "active": false,
-   "missed": 8
+   "missed": 9
   },
   {
    "id": "stadswonen-d9405eb1c4a0",
@@ -3104,7 +3130,7 @@
    "first_seen": "2026-12-03T09:07:22+00:00",
    "last_seen": "2026-12-08T19:34:44+00:00",
    "active": false,
-   "missed": 8
+   "missed": 9
   },
   {
    "id": "pararius-23dd327d8f3f",
@@ -3341,7 +3367,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 9
+   "missed": 10
   },
   {
    "id": "stadswonen-999386db3dd1",
@@ -3364,7 +3390,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 9
+   "missed": 10
   },
   {
    "id": "ikwilhuren-4a3b9c069d49",
@@ -3386,7 +3412,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-04T09:11:28+00:00",
    "active": false,
-   "missed": 15
+   "missed": 16
   },
   {
    "id": "kamernet-ff9bc28f17ef",
@@ -3409,7 +3435,7 @@
    "first_seen": "2026-12-02T04:34:16+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 17,
+   "missed": 18,
    "detail_checked": true,
    "detail_text": "Appartement te huur €852 euro Groen van Prinstererstraat, Rotterdam. Vind Appartement te huur in Groen van Prinstererstraat, Rotterdam voor €852/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Groen van Prinstererstraat > Appartement 2422420 Groen van Prinstererstraat Gestoffeerd Appartement te huur • Groen van Prinstererstraat, Rotterdam • 17 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte Dit zelfstandige appartement met één aparte slaapkamer is per direct beschikbaar voor een periode van 12 maanden. Met een eigen keuken en badkamer heb je alles voor jezelf. Ideaal voor een student die een fijne plek zoekt tijdens de studie. Kenmerken: - Zelfstandig appartement met één aparte slaapkamer - Eigen keuken en badkamer - Geschikt voor één persoon of een stel - Huurperiode: 12 maanden - Per direct beschikbaar - Voor studenten die voldoen aan de voorwaarden voor tijdelijke verhuur Ligging: Het appartement ligt aan de Groen van Prinstererstraat in Rotterdam. Een fijne uitvalsbasis voor je studententijd, waar je na een dag studeren lekker thuis kunt komen. Ideaal voor: - Internationale studenten - Studenten die buiten Rotterdam wonen en voor hun studie naar de stad verhuizen - Stellen die tijdens hun studie samen willen wonen Belangrijk: Dit appartement wordt uitsluitend verhuurd aan studenten die in aanmerking komen voor een tijdelijk huurcontract. Of je aan de voorwaarden voldoet, wordt vooraf gecontroleerd"
   },
@@ -3454,11 +3480,9 @@
    "lng": 4.4963484,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Burgemeester van Walsumweg 22 – Rotterdam – Driekamerappartement (72 m²)\n\nReageren en selectie:\nU kunt alleen online reageren op deze woning. Dit doet u via de ‘reageer’-knop onderaan de pagina. Wij maken een selectie van de kandidaten die worden uitgenodigd voor een bezichtiging. Bezichtigingsaanvragen per e-mail of telefoon nemen wij niet in behandeling.\n\nIndeling:\nDit ruime driekamerappartement van circa 72 m² bevindt zich op de 1e woonlaag. De woning beschikt over een lichte woonkamer, een keuken en twee slaapkamers. De badkamer is voorzien van een bad.\n\nKenmerken:\n- Ruim driekamerappartement van circa 72 m²\n- Zeer ruime en lichte woonkamer\n- Twee ruime slaapkamers\n- Badkamer met bad\n- Lift en huismeester aanwezig\n- Eigen berging\n- Parkeerplaats te huur in de ondergelegen parkeergarage\n\nVoor deze woning is een huisvestingsvergunning vereist. Raadpleeg de website van de Gemeente Den Haag voor de voorwaarden. Om in aanmerking te komen voor deze woning dient u, aanvullend op onze huurvoorwaarden, in ieder geval te voldoen aan de onderstaande eisen:\n• U bent 18 jaar of ouder.\n• U heeft de Nederlandse nationaliteit, een geldig paspoort van een lidstaat van de Europese Unie (EU), Liechtenstein, Noorwegen of IJsland, of een geldige verblijfsvergunning.\n• Het belastbaar jaarinkomen van uw huishouden bedraagt maximaal € 70.149 bij een eenpersoonshuishouden of maximaal € 93.531 bij een huishouden van twee of meer personen.\n\nLigging:\nHet complex Groenendaal is gunstig gelegen in het"
+   "missed": 0
   },
   {
    "id": "schep-a961b0c18412",
@@ -3479,7 +3503,7 @@
    "lng": 4.7296514,
    "area": "Gouda",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -3502,7 +3526,7 @@
    "lng": 4.4920809,
    "area": "Zoetermeer",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0
   },
@@ -3527,7 +3551,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "schep-6662bce3f4e6",
@@ -3550,7 +3574,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-09T22:30:33+00:00",
    "active": false,
-   "missed": 7
+   "missed": 8
   },
   {
    "id": "schep-94a5e59e1ce1",
@@ -3573,7 +3597,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 9
+   "missed": 10
   },
   {
    "id": "stadswonen-da0d55155600",
@@ -3596,7 +3620,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-06T16:25:46+00:00",
    "active": false,
-   "missed": 11
+   "missed": 12
   },
   {
    "id": "schep-e617e1102c9b",
@@ -3619,7 +3643,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-03T09:07:22+00:00",
    "active": false,
-   "missed": 16
+   "missed": 17
   },
   {
    "id": "schep-401347ebc0c9",
@@ -3642,32 +3666,7 @@
    "first_seen": "2026-11-30T21:19:09+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 17
-  },
-  {
-   "id": "stadswonen-5c98283272cf",
-   "source": "stadswonen",
-   "title": "Appartement Watertorenweg 440",
-   "url": "https://www.stadswonenrotterdam.nl/aanbod/6b070309fc6497e0e9be9fff-watertorenweg-440",
-   "price": 840,
-   "price_text": "",
-   "address": "Rotterdam (De Esch)",
-   "postcode": null,
-   "wijk": "De Esch",
-   "rooms": 1,
-   "surface": 64,
-   "image": "https://wrfprodstorage.blob.core.windows.net/wrm-media/media/6b070309fc6497e0e9be9fff/51c7e3ff-289a-4f97-9199-4dd31e7b6f53.jpg",
-   "extra": "werkende jongeren, 21-27 jaar. max inkomen € 29.400. Reageren t/m 01 december 2026 22:45. Beschikbaar 25 november 2026. Complex ",
-   "segment": "jongeren",
-   "lat": 51.910656704,
-   "lng": 4.520384721,
-   "area": "Rotterdam",
-   "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-11-30T21:19:09+00:00",
-   "active": false,
-   "missed": 18,
-   "detail_checked": true,
-   "detail_text": "Unieke kans voor doorstromers van Stadswonen naar Woonstad Rotterdam Aanbod Watertorenweg 440 Kralingen-Crooswijk € 713,02 Excl. servicekosten Appartement Reageer t/m 01-12 Appartement 64m² 1 Kamer Omschrijving Unieke kans voor doorstromers van Stadswonen naar Woonstad Rotterdam Woonstad Rotterdam biedt een 2 -kamerwoning aan in het gebouw, waar een halve eeuw lang het Rotterdams drinkwater werd gefilterd. Eind jaren tachtig is het verbouwd tot appartementencomplex. Je ziet overal nog de oud-industriële geschiedenis terug, maar de grote binnentuin in de hal van het gebouw met z’n prachtige enorme tropische planten is de grootste troef van dit gebouw. Het Filtergebouw ligt in de wijk De Esch. Een rustige, groene wijk in Kralingen met veel vijvers (van de voormalige Rotterdamse Drinkwaterleiding) in de buurt van de Erasmus Universiteit en dicht bij het centrum van Rotterdam. In de wijk is een winkelcentrum voor de dagelijkse boodschappen, een goede tramverbinding (lijn 1 of 11), de Ring (A16) naar Noord en Zuid is binnen 5 minuten te bereiken. De woning heeft stadsverwarming en koken doe je elektrisch. Huurprijs en energielabel onder voorbehoud. Huurtoeslag is mogelijk vanaf 21 jaar. Kijk op Belastingdienst.nl wat van toepassing is op jouw situatie! Voor een eenpersoonshuishouden geldt een maximuminkomen van € 29.400,- en voor een twee-persoonshuishouden is dit inkomen € 39.925,-. Deze woning heeft 1 slaapkamer en is alleen geschikt voor maximaal 2 personen (stelletjes, zonder "
+   "missed": 18
   },
   {
    "id": "pararius-bde00c0d8ede",
@@ -5070,11 +5069,9 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur: Gemeubileerde shortstay woning aan het Middellandplein Huurprijs: € 1.495,- per maand (all-in) Beschikbaar: 14-01-2027 Huurtermijn: maximaal 12 maanden (shortstay) Staat: volledig gemeubileerd Wonen aan het Middellandplein betekent wonen op een levendig en karakteristiek plein, omringd door gezellige horecagelegenheden, winkels en goede voorzieningen. De buurt voelt levendig maar tegelijkertijd… URL Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "missed": 0
   },
   {
    "id": "househunting-4cb5dbc819ad",
@@ -5095,11 +5092,9 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Te huur: Woning aan het Middellandplein Huurprijs: €1495,00 all-in  Staat: Gemeubileerd Beschikbaar per: 01-02-2027 Huurperiode: Maximaal 12 maanden (SHORTSTAY) Het Middellandplein is een levendig plein met een mix van karakteristieke woningen, gezellige cafés en diverse winkels. Dankzij de centrale ligging en de gemoedelijke sfeer is dit een fijne plek om… Facebook Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "missed": 0
   },
   {
    "id": "househunting-0f6c60eecf05",
@@ -5120,11 +5115,9 @@
    "lng": 4.45068856,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Volledig gerenoveerd 2 kamer appartement op toplocatie! Huurprijs: €1345,00 all-in huurprijs  Staat:Gemeubileerd (impressie van meubels bij foto's) Beschikbaar per: 19-01-2027 Huurperiode: 6 tot 12 maanden (ShortStay) Highlights: – Ideale locatie – Volledig gerenoveerd en gemeubileerd – Separate slaapkamer – Luxe badkamer en keuken. De woning: De woonkamer en open keuken… URL Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "missed": 0
   },
   {
    "id": "househunting-d2024313281c",
@@ -5145,11 +5138,9 @@
    "lng": 4.48465016,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Stijlvol appartement in Hartje Rotterdam. Appartement wordt volledig gemeubileerd, impressie in foto's Huurprijs: €1595,00 ALL IN Staat: Gemeubileerd  Beschikbaar per: 04-01-2027 Huurperiode: 6-12 maanden (shortstay) Highlights: – Ideale locatie – Energie label C – Volledig gemeubileerd De woning: Dit stijlvolle appartement heeft één slaapkamer en een ruime woon/leefkeuken, perfect voor… Facebook Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "missed": 0
   },
   {
    "id": "woonstad-13989dbc4274",
@@ -5170,7 +5161,7 @@
    "first_seen": "2026-11-30T21:07:40+00:00",
    "last_seen": "2026-12-11T00:16:21+00:00",
    "active": false,
-   "missed": 6
+   "missed": 7
   },
   {
    "id": "verra-950890d332c1",
@@ -5191,7 +5182,7 @@
    "first_seen": "2026-11-30T21:07:40+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 17
+   "missed": 18
   },
   {
    "id": "vastgoednl-a577875e5ab6",
@@ -5214,7 +5205,7 @@
    "first_seen": "2026-11-30T21:07:40+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 17
+   "missed": 18
   },
   {
    "id": "pararius-7ab62404bd89",
@@ -6319,7 +6310,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:18:15+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6346,11 +6337,9 @@
    "lng": 4.47772446,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T20:18:15+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Licht en Modern Appartement – Short Stay! Huurprijs: €1545,- per maand (all-in) beschikbaar per: 12-02-2026 Staat: Gemeubileerd Huurperiode: maximaal 12 maanden (Short Stay) capaciteit: maximaal 1 persoon Highlights: -Instapklaar appartement op toplocatie -Veel natuurlijk licht in de woonkamer -Slaapkamer met comfortabel tweepersoonsbed -Moderne keuken voorzien van combi-oven, koelkast en wasmachine… Email Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "missed": 0
   },
   {
    "id": "vesteda-39b9b1c4a6cc",
@@ -6371,49 +6360,7 @@
    "first_seen": "2026-11-27T17:29:55+00:00",
    "last_seen": "2026-12-02T04:34:16+00:00",
    "active": false,
-   "missed": 17
-  },
-  {
-   "id": "vesteda-7ec31a087503",
-   "source": "vesteda",
-   "title": "Appartement Admiraal De Ruyterweg 305",
-   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/linker-rottekade/admiraal-de-ruyterweg-305-rotterdam-2309",
-   "price": 988,
-   "price_text": "",
-   "address": "3031 AA Rotterdam (Linker Rottekade)",
-   "postcode": "3031 AA",
-   "wijk": "Kralingen-Crooswijk",
-   "rooms": 3,
-   "surface": 53,
-   "image": null,
-   "extra": "Vesteda complex Linker Rottekade",
-   "segment": null,
-   "area": "Rotterdam",
-   "first_seen": "2026-11-27T17:29:55+00:00",
-   "last_seen": "2026-11-30T21:19:09+00:00",
-   "active": false,
    "missed": 18
-  },
-  {
-   "id": "huispedia-24bcbd3f73ca",
-   "source": "huispedia",
-   "title": "Dorpsstraat 185-B",
-   "url": "https://huispedia.nl/zoetermeer/2712aj/dorpsstraat/185-b",
-   "price": 1150,
-   "price_text": "",
-   "address": "Dorpsstraat 185-B 2712 AJ Zoetermeer € 1.150 /mnd 29 m² 2 kamers",
-   "postcode": "2712 AJ",
-   "wijk": null,
-   "rooms": 2,
-   "surface": 29,
-   "image": "https://d36jewe1e30sna.cloudfront.net/properties/2712/aj/185-b/id_29571413_401795694595_thumb.jpg?t=1795694593",
-   "extra": "Dorpsstraat 185-B 2712 AJ Zoetermeer € 1.150 /mnd 29 m² 2 kamers",
-   "segment": null,
-   "area": "Zoetermeer",
-   "first_seen": "2026-11-26T17:45:16+00:00",
-   "last_seen": "2026-11-30T21:19:09+00:00",
-   "active": false,
-   "missed": 16
   },
   {
    "id": "verra-a1bb94feb5da",
@@ -6432,7 +6379,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-11-24T18:56:13+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6459,7 +6406,7 @@
    "lng": 4.47278032,
    "area": "Rotterdam",
    "first_seen": "2026-11-24T18:56:13+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6484,7 +6431,7 @@
    "first_seen": "2026-11-24T18:56:13+00:00",
    "last_seen": "2026-12-07T20:49:12+00:00",
    "active": false,
-   "missed": 9
+   "missed": 10
   },
   {
    "id": "woonstad-158aea825e64",
@@ -6505,7 +6452,7 @@
    "first_seen": "2026-11-24T18:56:13+00:00",
    "last_seen": "2026-12-06T23:24:49+00:00",
    "active": false,
-   "missed": 10,
+   "missed": 11,
    "detail_checked": true,
    "detail_text": "Zoek je een ruime 5-kamer eengezinswoning met tuin in Ommoord? Dit is je kans! Alle soorten aanbod Vleugelvaren 27 3069 HV ROTTERDAM (Ommoord) € 1.499,- Per maand Eengezinswoning Reacties gesloten Eengezinswoning 128m² 5 Kamers Omschrijving Zoek je een ruime 5-kamer eengezinswoning met tuin in Ommoord? Dit is je kans! Ommoord staat bekend als een groene, ruim opgezette en kindvriendelijke wijk in Rotterdam Prins Alexander. De wijk biedt volop speelvoorzieningen, scholen, sportverenigingen en recreatiemogelijkheden. Daarnaast bevinden het Lage Bergse Bos, de Rotte en diverse wandel- en fietsroutes zich in de directe omgeving, waardoor natuur en stad hier perfect samenkomen. Voor de dagelijkse boodschappen en overige voorzieningen kun je terecht bij Winkelcentrum Binnenhof. Hier vind je een gevarieerd aanbod aan supermarkten, speciaalzaken en horecagelegenheden. Uitgebreid winkelen doe je in Alexandrium met haar woonmall, megastores en winkelcentrum. Hier reis je makkelijk en snel met de metro naartoe. Naast de metro zorgen diverse busverbindingen voor een goede bereikbaarheid binnen Rotterdam en de regio. Indeling : - Woonkamer: ca. 32 m² - Nieuwe keuken : ca. 9 m² - 4 slaapkamers: ca. 12 m², 12 m², 9 m² en 7 m² - Badkamer met douche, wastafel en 2e toilet - Zolderruimte: ca. 18 m² Bijzonderheden : - De huurprijs is zonder servicekosten. De servicekosten bedragen ongeveer € 8,80 per maand, zijn indicatief en kunnen afwijken. Huurvoorwaarden : - De inkomenseis voor een huishoud"
   },
@@ -6551,7 +6498,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-23T19:17:09+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6578,7 +6525,7 @@
    "first_seen": "2026-11-23T19:17:09+00:00",
    "last_seen": "2026-12-03T09:07:22+00:00",
    "active": false,
-   "missed": 14
+   "missed": 15
   },
   {
    "id": "huispedia-1176016883b8",
@@ -6597,7 +6544,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-20T16:12:28+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6647,7 +6594,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6672,7 +6619,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6697,7 +6644,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6749,7 +6696,7 @@
    "lng": 4.49083775,
    "area": "Zoetermeer",
    "first_seen": "2026-11-10T15:37:54+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6774,7 +6721,7 @@
    "first_seen": "2026-11-05T15:32:29+00:00",
    "last_seen": "2026-12-09T22:30:33+00:00",
    "active": false,
-   "missed": 7,
+   "missed": 8,
    "detail_checked": true,
    "detail_text": "Bent u direct op zoek naar een fijn huurappartement? Deze woning met twee slaapkamers wordt misschien wel uw nieuwe thuis. \r\n\r\nDe woning beschikt over twee slaapkamers en een lichte woonkamer en een open keuken. Vanuit de woonkamer stapt u zo het balkon op: een fijne plek om de dag te beginnen of even te ontspannen aan het einde van de middag.\r\n\r\nDe ligging is rustig, maar toch ben je zo in het centrum. De supermarkt, het openbaar vervoer en leuke cafés in Crooswijk en Kralingen zijn allemaal op loopafstand. Ook het Kralingse Bos, Station Rotterdam Blaak en de Binnenrotte zijn makkelijk te bereiken. Voor wie de stad uit moet, zijn er goede verbindingen richting de snelweg.\r\n\r\nSchrijf u gratis in voor deze huurwoning  en wie weet is dit binnenkort uw nieuwe thuis! Home Huurwoningen Rotterdam Linker Rottekade Admiraal De Ruyterweg 135 Rotterdam Admiraal De Ruyterweg 135 Rotterdam Linker Rottekade € 1153,- huurprijs p.m. 2 slaapkamer(s) 63 m² oppervlakte Delen Admiraal De Ruyterweg 135, Rotterdam Sluiten Deel deze pagina via Facebook Deel deze pagina via Twitter Deel deze pagina via LinkedIn Deel deze pagina via e-mail Link kopiëren Deel deze pagina via X Bewaren en later inschrijven Inschrijven & Bezichtigen Inschrijven Sluiten Bedankt voor uw interesse in deze woning! De volgende stap is om u in te schrijven voor de woning, een bezichtiging aan te vragen en uw documenten aan leveren. Direct inschrijven Hierna volgt een stap om in te loggen of een account aan te maken. Kan ik d"
   },
@@ -6797,7 +6744,7 @@
    "lng": 4.4873082,
    "area": "Zoetermeer",
    "first_seen": "2026-11-04T22:38:53+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6822,36 +6769,11 @@
    "lng": 4.49652441,
    "area": "Rotterdam",
    "first_seen": "2026-11-04T22:38:53+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
-   "detail_text": "Te huur: Nieuw en licht appartement in groene wijk Crooswijk Huurprijs: €1200,00 per maand exclusief nutsvoorzieningen en internet Beschikbaar: 01-11-2026 Huurperiode: 3 maanden  Staat: Gemeubileerd  Een moderne woning met veel lichtinval, perfect geschikt voor tijdelijke bewoning in een rustige maar centrale omgeving. Highlights: – Volledig nieuw opgeleverd – Gemeubileerd –… Comments Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
-  },
-  {
-   "id": "vesteda-279fa1654a61",
-   "source": "vesteda",
-   "title": "Appartement Buitenbassinweg 320",
-   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/buitenbassinweg/buitenbassinweg-320-rotterdam-17092",
-   "price": 1450,
-   "price_text": "",
-   "address": "3063 TC Rotterdam (Buitenbassinweg)",
-   "postcode": "3063 TC",
-   "wijk": "Buitenbassinweg",
-   "rooms": 3,
-   "surface": 81,
-   "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/ec/ecf3c2a4c6d19e75d9d04197c0caf83a/o/buitenbassinweg-306-19.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=f59a0a1a0dbc3f8208718f5c6c043d8e003df7d917e4dae27cc86e2a421edf19",
-   "extra": "Vesteda complex Buitenbassinweg",
-   "segment": null,
-   "area": "Rotterdam",
-   "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-13T22:54:44+00:00",
-   "active": true,
-   "missed": 0,
-   "detail_checked": true,
-   "detail_text": "Bent u direct op zoek naar een vrije sector huurappartement met 2 slaapkamers? Dan gaat u zich vast thuis voelen in dit appartement. \r\n\r\nDe woning beschikt over een woonkamer met halfopen keuken, hierdoor blijft u tijdens het koken gezellig in contact me uw gasten. Er zijn twee slaapkamers aanwezig waardoor de woning geschikt is voor een alleenstaande, een stel of voor woningdelers! Vanuit de woonkamer heeft u toegang tot de loggia, een fijne plek om te genieten van het uitzicht en de omgeving.\r\n\r\nIn de buurt van Buitenbassinweg vind je diverse voorzieningen. Zo kun je heerlijk wandelen langs de Nieuwe Maas en genieten van het groen in Kralinger-Esch. Ook zijn er gezellige cafés en restaurants in de omgeving. Kortom, een ideale plek voor een bewoner die van rust, natuur en stadsleven houdt!\r\n\r\nSchrijf u gratis in voor deze huurwoning in Rotterdam en wie weet is dit binnenkort uw nieuwe thuis! Home Huurwoningen Rotterdam Buitenbassinweg Buitenbassinweg 320 Rotterdam Buitenbassinweg 320 Rotterdam Buitenbassinweg € 1450,- huurprijs p.m. 2 slaapkamer(s) 81 m² oppervlakte Delen Buitenbassinweg 320, Rotterdam Sluiten Deel deze pagina via Facebook Deel deze pagina via Twitter Deel deze pagina via LinkedIn Deel deze pagina via e-mail Link kopiëren Deel deze pagina via X Bewaren en later inschrijven Inschrijven & Bezichtigen Inschrijven Sluiten Bedankt voor uw interesse in deze woning! De volgende stap is om u in te schrijven voor de woning, een bezichtiging aan te vragen en uw docume",
-   "lat": 51.907978,
-   "lng": 4.519895
+   "detail_text": "Te huur: Nieuw en licht appartement in groene wijk Crooswijk Huurprijs: €1200,00 per maand exclusief nutsvoorzieningen en internet Beschikbaar: 01-11-2026 Huurperiode: 3 maanden  Staat: Gemeubileerd  Een moderne woning met veel lichtinval, perfect geschikt voor tijdelijke bewoning in een rustige maar centrale omgeving. Highlights: – Volledig nieuw opgeleverd – Gemeubileerd –… Company Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
   },
   {
    "id": "huispedia-3b8d77b2e3a2",
@@ -6870,7 +6792,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6895,13 +6817,38 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-12T23:09:43+00:00",
+   "last_seen": "2026-12-15T03:43:32+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
    "detail_text": "Kazernestraat 1-A, Gouda: 90 m², 1 slaapkamer, huurprijs € 1.495 per maand. Huispedia Woningwaarde € 358.000 tot € 401.000. Inzicht in élke woning in Nederland",
    "lat": 52.013997,
    "lng": 4.710745
+  },
+  {
+   "id": "vesteda-279fa1654a61",
+   "source": "vesteda",
+   "title": "Appartement Buitenbassinweg 320",
+   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/buitenbassinweg/buitenbassinweg-320-rotterdam-17092",
+   "price": 1450,
+   "price_text": "",
+   "address": "3063 TC Rotterdam (Buitenbassinweg)",
+   "postcode": "3063 TC",
+   "wijk": "Buitenbassinweg",
+   "rooms": 3,
+   "surface": 81,
+   "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/ec/ecf3c2a4c6d19e75d9d04197c0caf83a/o/buitenbassinweg-306-19.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=f59a0a1a0dbc3f8208718f5c6c043d8e003df7d917e4dae27cc86e2a421edf19",
+   "extra": "Vesteda complex Buitenbassinweg",
+   "segment": null,
+   "area": "Rotterdam",
+   "first_seen": "2026-11-04T21:41:50+00:00",
+   "last_seen": "2026-12-13T22:54:44+00:00",
+   "active": true,
+   "missed": 1,
+   "detail_checked": true,
+   "detail_text": "Bent u direct op zoek naar een vrije sector huurappartement met 2 slaapkamers? Dan gaat u zich vast thuis voelen in dit appartement. \r\n\r\nDe woning beschikt over een woonkamer met halfopen keuken, hierdoor blijft u tijdens het koken gezellig in contact me uw gasten. Er zijn twee slaapkamers aanwezig waardoor de woning geschikt is voor een alleenstaande, een stel of voor woningdelers! Vanuit de woonkamer heeft u toegang tot de loggia, een fijne plek om te genieten van het uitzicht en de omgeving.\r\n\r\nIn de buurt van Buitenbassinweg vind je diverse voorzieningen. Zo kun je heerlijk wandelen langs de Nieuwe Maas en genieten van het groen in Kralinger-Esch. Ook zijn er gezellige cafés en restaurants in de omgeving. Kortom, een ideale plek voor een bewoner die van rust, natuur en stadsleven houdt!\r\n\r\nSchrijf u gratis in voor deze huurwoning in Rotterdam en wie weet is dit binnenkort uw nieuwe thuis! Home Huurwoningen Rotterdam Buitenbassinweg Buitenbassinweg 320 Rotterdam Buitenbassinweg 320 Rotterdam Buitenbassinweg € 1450,- huurprijs p.m. 2 slaapkamer(s) 81 m² oppervlakte Delen Buitenbassinweg 320, Rotterdam Sluiten Deel deze pagina via Facebook Deel deze pagina via Twitter Deel deze pagina via LinkedIn Deel deze pagina via e-mail Link kopiëren Deel deze pagina via X Bewaren en later inschrijven Inschrijven & Bezichtigen Inschrijven Sluiten Bedankt voor uw interesse in deze woning! De volgende stap is om u in te schrijven voor de woning, een bezichtiging aan te vragen en uw docume",
+   "lat": 51.907978,
+   "lng": 4.519895
   },
   {
    "id": "vbt-b9558488989d",
@@ -6923,7 +6870,7 @@
    "first_seen": "2026-11-04T21:41:50+00:00",
    "last_seen": "2026-12-08T19:34:44+00:00",
    "active": false,
-   "missed": 8,
+   "missed": 9,
    "detail_checked": true,
    "detail_text": "vb&t Verhuurmakelaars: Appartement Vest 7 Gouda te huur ✓ Bouwjaar 2018 ✓ NVM Makelaar ✓ Beschikbaar 6+ Vest 7-D 2801 VC Gouda Ruim driekamerappartement in Gouda! Indeling: Entree Je kan met de trap of met de lift naar de woning toe gaan! In de woning aangekomen, kom je als eerst in de hal. Vanuit de hal heb je toegang tot alle vertrekken in de woning! Denk aan een berging toilet, badkamer, de twee slaapkamers en de woonkamer. Berging De berging zit bij binnenkomst direct aan je rechter hand. In de berging zitten de aansluitingen voor de wasmachine en de droger. Ook heb je hier de CV-ketel en de installatie van de mechanische ventilatie. Uiteraard is er voldoende plek over om je spulletjes op te bergen! Toilet Naast de berging zit het afzonderlijk toilet. Deze is in zijn geheel betegeld en heeft een fonteintje, om de handen te wassen. Badkamer In de badkamer heb je een dubbele wastafel met spiegel en een inloopdouche. Door de mengkranen is de temperatuur erg gemakkelijk in te stellen! Net zoals het toilet is de badkamer in zijn geheel betegeld. Slaapkamers De woning telt twee slaapkamers. Deze zijn ongeveer 15 m² en 12 m². Woonkamer Last but not least, de woonkamer van het appartement! Het is een hele grote woonkamer, meer dan 80 m²! Wat gelijk opvalt is de hoekvormige keuken die je hier hebt. De keuken heeft alle potentie om een heerlijke maaltijd te bereiden. Denk aan inbouwapparatuur zoals: - Vaatwasser - Combi oven - Kookgelegenheid - Afzuigkap - Koelkast en vriezer Balko"
   },
