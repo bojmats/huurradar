@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:18:09+00:00",
+ "updated": "2026-12-20T13:26:34+00:00",
  "projecten": [
   {
    "id": "handmatig-a8545f71c01e",
@@ -16,7 +16,7 @@
    "image": null,
    "categorie": "Student & jongeren",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-5b353cfdb669",
@@ -33,7 +33,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-c764e76c433d",
@@ -50,7 +50,7 @@
    "image": null,
    "categorie": "Student & jongeren",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-936c80400d2f",
@@ -67,7 +67,7 @@
    "image": null,
    "categorie": "Tijdelijk & flex",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "vesteda-p-c7ad3c749a11",
@@ -85,7 +85,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/15/156d6a6bb3c8b24622d1ca2d8c8077f7/o/1454092-stekelbrem-44-02.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=ef95991ce814501a5ed8f5dbee0bacb24cfe707f479bdfeb91b42357ad2a8590"
   },
   {
@@ -104,7 +104,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-12-18T13:57:13+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/fe/fe7ac5bbfd6f811f709e5886cf5f5af8/o/buitenbassinweg-306-01.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=1fe4e894cd1b9aa859c8e0a71b211ae63f349a3ab9e3d1c4ac718296c63b25c2"
   },
   {
@@ -122,7 +122,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "vesteda-p-1b3ab45b0df2",
@@ -140,7 +140,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/3b/3b1a1053671ee0dad3f9af4a69eabdf2/o/112015-de-hoge-heren-serviced-apartments-ft2080.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=221b9ea3a501ab084330b88d0941b819372ac73bdfac4ddbafd27c47ff104d7a"
   },
   {
@@ -158,7 +158,7 @@
    "image": null,
    "categorie": "Transformatie & sloop/nieuwbouw",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-2fb1edc1304a",
@@ -175,7 +175,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-3e098dbc86fb",
@@ -192,7 +192,7 @@
    "image": null,
    "categorie": "Inschrijven bij verhuurder",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-dc8c9d07daf8",
@@ -209,7 +209,7 @@
    "image": null,
    "categorie": "Inschrijven bij verhuurder",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-825edda2602a",
@@ -226,7 +226,7 @@
    "image": null,
    "categorie": "Transformatie & sloop/nieuwbouw",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-61c3195f97bc",
@@ -243,7 +243,7 @@
    "image": null,
    "categorie": "Tijdelijk & flex",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "woonstad-p-415e0839210d",
@@ -261,7 +261,7 @@
    "categorie": "Transformatie & sloop/nieuwbouw",
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "woonstad-p-5f2106f130f1",
@@ -279,7 +279,7 @@
    "categorie": "Tijdelijk & flex",
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-e5531c3d0315",
@@ -296,7 +296,7 @@
    "image": null,
    "categorie": "Inschrijven bij verhuurder",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-11a7b63f7b98",
@@ -313,7 +313,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "woonstad-p-87f4a890aebb",
@@ -331,7 +331,7 @@
    "categorie": "Nieuwbouw",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "vesteda-p-ece99a8082b0",
@@ -349,7 +349,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/e3/e397c51846b87cebd1b929b927a941a0/o/parktoren-prinsenland-exterieur-1.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=9e7095a4b7be64d113754879c89e6d066e3894001beb4618c0d666a304a5f299"
   },
   {
@@ -367,7 +367,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-bbfb3a510571",
@@ -384,7 +384,7 @@
    "image": null,
    "categorie": "Inschrijven bij verhuurder",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-890dd441408e",
@@ -401,7 +401,7 @@
    "image": null,
    "categorie": "Tijdelijk & flex",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "vesteda-p-9f098d62d19e",
@@ -419,7 +419,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/8c/8c2d2d4881be00070bed550aaf624f95/o/15707-voc-plein-egw-rotterdam-1-.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=64915278b814ad6645cf5b32e5f7392b90661ae2ef135faa6c5d4b1ac7a4d185"
   },
   {
@@ -438,7 +438,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:17:08+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/5a/5ab835842abf80c7a03444e715ed4763/o/15703-voc-plein-app-rotterdam-1-.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=279702654990c5b1a4926a312a847f1ad33df36968e40d2329320023d2e9e90b"
   },
   {
@@ -456,7 +456,7 @@
    "image": null,
    "categorie": "Inschrijven bij verhuurder",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "vesteda-p-5001ccb5f1e3",
@@ -474,7 +474,7 @@
    "categorie": "Inschrijven bij verhuurder",
    "area": "Rotterdam",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00",
+   "last_seen": "2026-12-20T13:26:34+00:00",
    "image": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/b2/b2de8dcb9d74f90dd05ff997f5d53490/o/10738-zevenkamp-rotterdam-vrije-sector-huurwoningen-ft2742.jpg?rmode=pad&width=1080&height=720&bgcolor=fff&hmac=1214c364d8e9227c127cf93a1f5cf0c52227093d843491cb862f90969535325a"
   },
   {
@@ -492,7 +492,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-1190bde818b0",
@@ -509,7 +509,7 @@
    "image": null,
    "categorie": "Inschrijven bij verhuurder",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-f0486f56f114",
@@ -526,7 +526,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-8068ea152495",
@@ -543,7 +543,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-a65dff4c534f",
@@ -560,7 +560,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-0d3b282e41ca",
@@ -577,7 +577,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-943e586a85ab",
@@ -594,7 +594,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-04T21:46:11+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-2e8ac32229a5",
@@ -611,7 +611,7 @@
    "image": null,
    "categorie": "Tijdelijk & flex",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   },
   {
    "id": "handmatig-d996ea5c040d",
@@ -628,7 +628,7 @@
    "image": null,
    "categorie": "Nieuwbouw",
    "first_seen": "2026-11-30T21:19:09+00:00",
-   "last_seen": "2026-12-19T20:18:09+00:00"
+   "last_seen": "2026-12-20T13:26:34+00:00"
   }
  ]
 }
