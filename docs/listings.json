@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:40:58+00:00",
+ "updated": "2027-01-01T15:51:53+00:00",
  "criteria": {
   "max_prijs": 1500,
   "min_kamers": 0,
@@ -36,10 +36,10 @@
   },
   "huispedia": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "mijndak": {
-   "ok": true,
+   "ok": false,
    "count": 0
   },
   "verra": {
@@ -80,11 +80,6 @@
   }
  },
  "scans": [
-  {
-   "time": "2026-12-22T22:03:03+00:00",
-   "new": 2,
-   "modus": "cloud"
-  },
   {
    "time": "2026-12-23T08:05:28+00:00",
    "new": 7,
@@ -229,6 +224,11 @@
    "time": "2026-12-31T22:40:58+00:00",
    "new": 0,
    "modus": "cloud"
+  },
+  {
+   "time": "2027-01-01T15:51:53+00:00",
+   "new": 0,
+   "modus": "cloud"
   }
  ],
  "listings": [
@@ -251,7 +251,7 @@
    "lng": 4.4952225,
    "area": "Rotterdam",
    "first_seen": "2026-12-31T15:20:37+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -274,7 +274,7 @@
    "lng": 4.4740532,
    "area": "Rotterdam",
    "first_seen": "2026-12-31T15:20:37+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -297,7 +297,7 @@
    "lng": 4.4740239,
    "area": "Rotterdam",
    "first_seen": "2026-12-31T15:20:37+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -536,7 +536,7 @@
    "first_seen": "2026-12-30T15:15:05+00:00",
    "last_seen": "2026-12-30T23:24:25+00:00",
    "active": false,
-   "missed": 2,
+   "missed": 3,
    "lat": 52.035856,
    "lng": 4.634612
   },
@@ -561,7 +561,7 @@
    "first_seen": "2026-12-30T15:15:05+00:00",
    "last_seen": "2026-12-30T23:24:25+00:00",
    "active": false,
-   "missed": 2
+   "missed": 3
   },
   {
    "id": "huurwoningen-6efd1d7de93a",
@@ -804,7 +804,7 @@
    "segment": null,
    "area": "Waddinxveen",
    "first_seen": "2026-12-29T15:49:12+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.030257,
@@ -918,7 +918,7 @@
    "city": "gouda",
    "area": "Gouda",
    "first_seen": "2026-12-28T17:53:13+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.006392,
@@ -942,7 +942,7 @@
    "city": "gouda",
    "area": "Gouda",
    "first_seen": "2026-12-28T17:53:13+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.006135,
@@ -969,7 +969,7 @@
    "first_seen": "2026-12-28T17:53:13+00:00",
    "last_seen": "2026-12-28T17:53:13+00:00",
    "active": false,
-   "missed": 6,
+   "missed": 7,
    "detail_checked": true,
    "detail_text": "Appartement te huur €700 euro Spoorsingel, Rotterdam. Vind Appartement te huur in Spoorsingel, Rotterdam voor €700/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Spoorsingel > Appartement 2428528 Spoorsingel Gemeubileerd Appartement te huur • Spoorsingel, Rotterdam • 2 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte the location is good and it is in the back of Rotterdam central station, the finishing is good there are two bedrooms for two persons, one for one room, It means two persons share this apartment. Wat je krijgt Gedeelde woonkamer Gedeelde keuken Gedeelde badkamer Gedeeld toilet Internet beschikbaar Onbekend energielabel Geen huisdieren toegestaan Wat je betaalt Huur (exclusief vaste lasten) € 700 Borg € 900 Extra kosten € 250 Waste disposal tax , Sewage treatment tax Waar je woont Spoorsingel, Rotterdam Verhuurders ideale huurder Aantal huurders 1 personen Leeftijd 18 - 25 jaar Geslacht Niet belangrijk Bezigheid Student Gesproken talen Engels Verblijfsduur 6 maanden Over de verhuurder Fuxing Je moet ingelogd zijn om meer details te zien Account maken Inloggen € 700 /maand Excl. vaste lasten 60 m² Gemeubileerd appartement Beschikbaar vanaf 1 feb 2027 tot 31 aug 2027 Bezichtiging mogelijk Vraag de verhuurder om een bezichtiging Fuxing Particuliere verhuurder • Laatst gezien op 28 dec 2026 Contacteer verhuurder Weet wanneer er soortgelijke woningen online komen Vind je dit wat? Schrijf je in "
   },
@@ -1166,7 +1166,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-12-24T22:00:21+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.927228,
@@ -1189,7 +1189,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-12-24T22:00:21+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.949135,
@@ -1214,7 +1214,7 @@
    "first_seen": "2026-12-24T22:00:21+00:00",
    "last_seen": "2026-12-29T22:44:08+00:00",
    "active": false,
-   "missed": 4,
+   "missed": 5,
    "lat": 51.927124,
    "lng": 4.485084
   },
@@ -1393,7 +1393,7 @@
    "first_seen": "2026-12-24T14:53:20+00:00",
    "last_seen": "2026-12-30T15:15:05+00:00",
    "active": false,
-   "missed": 3,
+   "missed": 4,
    "lat": 51.922195,
    "lng": 4.50959
   },
@@ -1440,7 +1440,7 @@
    "first_seen": "2026-12-23T21:57:32+00:00",
    "last_seen": "2026-12-30T23:24:25+00:00",
    "active": false,
-   "missed": 2,
+   "missed": 3,
    "lat": 51.922415,
    "lng": 4.509733
   },
@@ -1575,7 +1575,7 @@
    "first_seen": "2026-12-23T14:56:19+00:00",
    "last_seen": "2026-12-29T15:49:12+00:00",
    "active": false,
-   "missed": 5
+   "missed": 6
   },
   {
    "id": "huurwoningen-6b22ded6bf5a",
@@ -1750,7 +1750,7 @@
    "segment": null,
    "area": "Rotterdam",
    "first_seen": "2026-12-22T22:03:03+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.949135,
@@ -1777,7 +1777,7 @@
    "first_seen": "2026-12-22T22:03:03+00:00",
    "last_seen": "2026-12-22T22:03:03+00:00",
    "active": false,
-   "missed": 17,
+   "missed": 18,
    "detail_checked": true,
    "detail_text": "Appartement te huur €247 euro Goudsesingel, Rotterdam. Vind Appartement te huur in Goudsesingel, Rotterdam voor €247/maand via Kamernet. Plan vandaag nog een bezichtiging! Kamernet > Appartementen Rotterdam > Appartementen Goudsesingel > Appartement 2427484 Goudsesingel Gestoffeerd Appartement te huur • Goudsesingel, Rotterdam • 5 uur geleden geplaatst Delen Bewaren Toon alles Over de woonruimte Dit lichte en ruime 3-slaapkamerappartement is gelegen aan de Goudsesingel en is te huur vanaf 1 januari 2027 voor een periode van maximaal 18 maanden. Het appartement bevindt zich op de vierde verdieping en beschikt dankzij de grote raampartijen over veel natuurlijk licht en een prachtig uitzicht over de groene, met bomen omzoomde Goudsesingel. De woning is ideaal gelegen in het hart van Rotterdam, op loopafstand van zowel metrostation Oostplein als station Blaak. Hierdoor zijn er uitstekende verbindingen met het openbaar vervoer, waaronder metro, tram, bus en trein. De omgeving behoort tot een van de levendigste wijken van Rotterdam, met tal van hippe cafés, restaurants, bars, winkels en supermarkten in de directe omgeving. Het appartement beschikt over drie slaapkamers, een aparte keuken, een ruime woonkamer met toegang tot een balkon op het zuiden, een moderne badkamer en een separaat toilet. Daarnaast is er een ruime privéberging op de vijfde verdieping, die bereikbaar is met de lift. Details: Beschikbaar vanaf 1 januari 2027 Huurperiode: maximaal 18 maanden (minimaal 6 maanden) "
   },
@@ -2086,7 +2086,7 @@
    "first_seen": "2026-12-22T15:02:58+00:00",
    "last_seen": "2026-12-30T15:15:05+00:00",
    "active": false,
-   "missed": 3,
+   "missed": 4,
    "lat": 51.918697,
    "lng": 4.469566
   },
@@ -2109,7 +2109,7 @@
    "first_seen": "2026-12-22T15:02:58+00:00",
    "last_seen": "2026-12-28T17:53:13+00:00",
    "active": false,
-   "missed": 6,
+   "missed": 7,
    "lat": 51.915181,
    "lng": 4.431333
   },
@@ -2196,7 +2196,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-21T16:55:17+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.927824,
@@ -2223,7 +2223,7 @@
    "first_seen": "2026-12-21T16:55:17+00:00",
    "last_seen": "2026-12-27T21:27:50+00:00",
    "active": false,
-   "missed": 7
+   "missed": 8
   },
   {
    "id": "pararius-0c1dbd334d65",
@@ -2312,7 +2312,7 @@
    "first_seen": "2026-12-20T13:26:34+00:00",
    "last_seen": "2026-12-20T20:35:21+00:00",
    "active": false,
-   "missed": 21
+   "missed": 22
   },
   {
    "id": "pararius-a0490c6cde8f",
@@ -2397,7 +2397,7 @@
    "segment": "vrije sector",
    "area": "Rotterdam",
    "first_seen": "2026-12-18T21:11:22+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 51.915,
@@ -2416,13 +2416,13 @@
    "rooms": 3,
    "surface": 71,
    "image": "https://cdn.realmark.cloud/marketsuite/media/projects/4002/publicPhotos/9dfddaa2-562f-4509-bf0d-0b04eb628794/42b39bba-9917-47ed-ae43-4501fc3.webp",
-   "extra": "Burgemeester van Walsumweg. 01 januari 2027. Inschrijving via MyProperty nodig.",
+   "extra": "Burgemeester van Walsumweg. Per direct beschikbaar. Inschrijving via MyProperty nodig.",
    "segment": null,
    "lat": 51.9218942,
    "lng": 4.496788,
    "area": "Rotterdam",
    "first_seen": "2026-12-18T21:11:22+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -2557,7 +2557,7 @@
    "first_seen": "2026-12-18T13:57:13+00:00",
    "last_seen": "2026-12-22T15:02:58+00:00",
    "active": false,
-   "missed": 18
+   "missed": 19
   },
   {
    "id": "pararius-e8349e22affe",
@@ -2798,7 +2798,7 @@
    "lng": 4.70338133,
    "area": "Gouda",
    "first_seen": "2026-12-17T14:25:23+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -2821,7 +2821,7 @@
    "lng": 4.48465016,
    "area": "Rotterdam",
    "first_seen": "2026-12-17T14:25:23+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -2844,7 +2844,7 @@
    "first_seen": "2026-12-17T14:25:23+00:00",
    "last_seen": "2026-12-22T22:03:03+00:00",
    "active": false,
-   "missed": 17,
+   "missed": 18,
    "lat": 52.030066,
    "lng": 4.703381
   },
@@ -3220,7 +3220,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-16T18:00:54+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3243,7 +3243,7 @@
    "lng": 4.48465016,
    "area": "Rotterdam",
    "first_seen": "2026-12-16T18:00:54+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3266,7 +3266,7 @@
    "lng": 4.45068856,
    "area": "Rotterdam",
    "first_seen": "2026-12-16T18:00:54+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3289,7 +3289,7 @@
    "first_seen": "2026-12-16T18:00:54+00:00",
    "last_seen": "2026-12-30T15:15:05+00:00",
    "active": false,
-   "missed": 3,
+   "missed": 4,
    "lat": 51.934336,
    "lng": 4.541429
   },
@@ -3360,7 +3360,7 @@
    "first_seen": "2026-12-16T02:58:14+00:00",
    "last_seen": "2026-12-21T16:55:17+00:00",
    "active": false,
-   "missed": 20
+   "missed": 21
   },
   {
    "id": "pararius-f72b15bbdbe3",
@@ -3709,7 +3709,7 @@
    "segment": null,
    "area": "Waddinxveen",
    "first_seen": "2026-12-12T13:11:10+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.039466,
@@ -3732,7 +3732,7 @@
    "segment": null,
    "area": "Reeuwijk",
    "first_seen": "2026-12-12T13:11:10+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.055304,
@@ -3757,7 +3757,7 @@
    "first_seen": "2026-12-12T13:11:10+00:00",
    "last_seen": "2026-12-28T17:53:13+00:00",
    "active": false,
-   "missed": 6,
+   "missed": 7,
    "lat": 52.030367,
    "lng": 4.636653
   },
@@ -3780,7 +3780,7 @@
    "first_seen": "2026-12-12T13:11:10+00:00",
    "last_seen": "2026-12-28T17:53:13+00:00",
    "active": false,
-   "missed": 6,
+   "missed": 7,
    "lat": 52.039369,
    "lng": 4.647007
   },
@@ -3803,7 +3803,7 @@
    "lng": 4.50847377,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3826,7 +3826,7 @@
    "lng": 4.44079963,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3849,7 +3849,7 @@
    "lng": 4.53799954,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3872,7 +3872,7 @@
    "lng": 4.53915765,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3895,7 +3895,7 @@
    "lng": 4.49708868,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -3918,7 +3918,7 @@
    "lng": 4.47750299,
    "area": "Rotterdam",
    "first_seen": "2026-12-12T12:57:28+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -4001,12 +4001,12 @@
    "rooms": 3,
    "surface": 88,
    "image": "https://vbtverhuurmakelaars.nl/images/a6981d-w300-s-fwj/plateelstraat-76",
-   "extra": "Soort object: Appartement Woonoppervlakte: 88 m² Kamers: 3 Kamers Servicekosten: € 80,- per maand Huurtermijn (min.): 12 Maanden Beschikbaar: 1 januari 2027 Aantal reacties: 74 Bij deze woning is het huren van een parkeerplaats inbegrepen: Bij deze woning is het huren van een parkeerplaats inbegrepen status: Beschikbaar",
+   "extra": "Soort object: Appartement Woonoppervlakte: 88 m² Kamers: 3 Kamers Servicekosten: € 80,- per maand Huurtermijn (min.): 12 Maanden Beschikbaar: Per direct Aantal reacties: 74 Bij deze woning is het huren van een parkeerplaats inbegrepen: Bij deze woning is het huren van een parkeerplaats inbegrepen status: Beschikbaar",
    "segment": null,
    "city": "Gouda",
    "area": "Gouda",
    "first_seen": "2026-12-11T00:16:21+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.009171,
@@ -4031,7 +4031,7 @@
    "first_seen": "2026-12-11T00:16:21+00:00",
    "last_seen": "2026-12-29T22:44:08+00:00",
    "active": false,
-   "missed": 4,
+   "missed": 5,
    "lat": 51.949135,
    "lng": 4.555593
   },
@@ -4472,7 +4472,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -4495,7 +4495,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -4518,7 +4518,7 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-12-08T19:34:44+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -4694,7 +4694,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-12-07T20:49:12+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "lat": 52.007805,
@@ -4719,7 +4719,7 @@
    "first_seen": "2026-12-07T20:49:12+00:00",
    "last_seen": "2026-12-23T21:57:32+00:00",
    "active": false,
-   "missed": 15,
+   "missed": 16,
    "lat": 51.934797,
    "lng": 4.490343
   },
@@ -4742,7 +4742,7 @@
    "first_seen": "2026-12-07T20:49:12+00:00",
    "last_seen": "2026-12-21T23:37:17+00:00",
    "active": false,
-   "missed": 19,
+   "missed": 20,
    "lat": 51.938729,
    "lng": 4.480876
   },
@@ -5001,13 +5001,13 @@
    "rooms": 2,
    "surface": 53,
    "image": "https://cdn.realmark.cloud/marketsuite/media/projects/3950/publicPhotos/e77356f6-0d78-455e-a9da-0549ee274046/fcb2af8c-9a66-4c23-83d6-b195723a.webp",
-   "extra": "SAWA. 01 januari 2027. Inschrijving via MyProperty nodig.",
+   "extra": "SAWA. Per direct beschikbaar. Inschrijving via MyProperty nodig.",
    "segment": null,
    "lat": 51.9025023,
    "lng": 4.460032,
    "area": "Rotterdam",
    "first_seen": "2026-12-04T23:56:48+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -5140,7 +5140,7 @@
    "first_seen": "2026-12-04T09:11:28+00:00",
    "last_seen": "2026-12-23T21:57:32+00:00",
    "active": false,
-   "missed": 15,
+   "missed": 16,
    "lat": 52.007977,
    "lng": 4.670979
   },
@@ -5164,7 +5164,7 @@
    "first_seen": "2026-12-04T09:11:28+00:00",
    "last_seen": "2026-12-21T23:37:17+00:00",
    "active": false,
-   "missed": 17,
+   "missed": 18,
    "lat": 52.01637,
    "lng": 4.698285
   },
@@ -5203,13 +5203,13 @@
    "rooms": 3,
    "surface": 76,
    "image": "https://cdn.realmark.cloud/marketsuite/media/projects/4036/publicPhotos/51325c46-55e8-4ca4-b3f6-f0af7f9ae3c4/8520261f-fc9b-401a-9520-78d246b.webp",
-   "extra": "70 LUX. 01 januari 2027. Inschrijving via MyProperty nodig.",
+   "extra": "70 LUX. Per direct beschikbaar. Inschrijving via MyProperty nodig.",
    "segment": null,
    "lat": 52.0629773,
    "lng": 4.4921353,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -5228,15 +5228,17 @@
    "rooms": 1,
    "surface": 78,
    "image": "https://cdn.realmark.cloud/marketsuite/media/projects/4036/publicPhotos/6a6d4256-b87e-495a-8ccf-b266fb91a881/92b3b399-21cd-4cea-94d9-a3f85c1.webp",
-   "extra": "70 LUX. 01 januari 2027. Inschrijving via MyProperty nodig.",
+   "extra": "70 LUX. Per direct beschikbaar. Inschrijving via MyProperty nodig.",
    "segment": null,
    "lat": 52.06299,
    "lng": 4.492139,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
-   "missed": 0
+   "missed": 0,
+   "detail_checked": true,
+   "detail_text": "Luxemburglaan 16 F | Zoetermeer | Driekamerappartement (77m²) \n\nLuxe en duurzaam wonen in het Hart van Zoetermeer – 70LUX \n\nWelkom bij 70LUX, een iconisch nieuwbouwproject gelegen in het bruisende Stadshart van Zoetermeer. Deze 70 meter hoge woontoren biedt 134 hoogwaardige huurappartementen, variërend van 2- tot 4-kamerwoningen met oppervlakten tussen de 45 en 131 m². De appartementen combineren luxe afwerking met duurzaamheid en comfort.\n\nKenmerken van de woning:\n- Woonoppervlakte: 78,6 m²\n- Aantal kamers: 3 (2 slaapkamers)\n- Verdieping: 9e verdieping\n- Hoogwaardige afwerking\n- Keuken: moderne keuken voorzien van een elektrische kookplaat, combioven, koelkast met vriesvak en vaatwasser\n- Sanitair: luxe badkamer met inloopdouche en handdoekradiator\n- Klimaatbeheersing: volledige vloerverwarming en -koeling voor optimaal comfort\n- Voorzieningen: inpandige parkeergarage met mogelijkheid tot het huren van een eigen parkeerplaats\n- Fietsen- en scooterstalling\n- Glasvezelinternet, videofooninstallatie en lift\n- Pakketbrievenbus voor veilige ontvangst van uw post en pakketten\n\nLocatie:\nGelegen direct naast het populaire Winkelcentrum Stadshart en op loopafstand van goede openbaarvervoersverbindingen, biedt 70LUX een unieke woonervaring in het centrum van Zoetermeer.\n\nAan deze advertentie kunnen geen rechten worden ontleend. De verstrekte informatie is met zorg samengesteld, maar kan onvolledig of onjuist zijn. Prijzen, beschikbaarheid en voorwaarden zijn onder voorbehoud en kunnen"
   },
   {
    "id": "schep-eb2b24564fea",
@@ -5251,13 +5253,13 @@
    "rooms": 2,
    "surface": 49,
    "image": "https://cdn.realmark.cloud/marketsuite/media/projects/4036/publicPhotos/becf21d9-3939-4ec8-9f21-9bce994d4d54/ca955123-2ef9-477a-b4b3-03f2814.webp",
-   "extra": "70 LUX. 01 januari 2027. Inschrijving via MyProperty nodig.",
+   "extra": "70 LUX. Per direct beschikbaar. Inschrijving via MyProperty nodig.",
    "segment": null,
    "lat": 52.0629752,
    "lng": 4.4921168,
    "area": "Zoetermeer",
    "first_seen": "2026-12-03T09:07:22+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0
   },
@@ -6097,11 +6099,11 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
-   "detail_text": "Te huur: Woning aan het Middellandplein Huurprijs: €1550,00 all-in  Staat: Gemeubileerd Beschikbaar per: 01-02-2027 Huurperiode: Maximaal 12 maanden (SHORTSTAY) Het Middellandplein is een levendig plein met een mix van karakteristieke woningen, gezellige cafés en diverse winkels. Dankzij de centrale ligging en de gemoedelijke sfeer is dit een fijne plek om… Comments Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "detail_text": "Te huur: Woning aan het Middellandplein Huurprijs: €1550,00 all-in  Staat: Gemeubileerd Beschikbaar per: 01-02-2027 Huurperiode: Maximaal 12 maanden (SHORTSTAY) Het Middellandplein is een levendig plein met een mix van karakteristieke woningen, gezellige cafés en diverse winkels. Dankzij de centrale ligging en de gemoedelijke sfeer is dit een fijne plek om… Company Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
   },
   {
    "id": "househunting-7b1a82145792",
@@ -6122,11 +6124,11 @@
    "lng": 4.45843688,
    "area": "Rotterdam",
    "first_seen": "2026-11-30T21:07:40+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
-   "detail_text": "Te huur: Gemeubileerde shortstay woning aan het Middellandplein Huurprijs: € 1.500,- per maand (all-in) Beschikbaar: 14-01-2027 Huurtermijn: maximaal 12 maanden (shortstay) Staat: volledig gemeubileerd Wonen aan het Middellandplein betekent wonen op een levendig en karakteristiek plein, omringd door gezellige horecagelegenheden, winkels en goede voorzieningen. De buurt voelt levendig maar tegelijkertijd… LinkedIn Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
+   "detail_text": "Te huur: Gemeubileerde shortstay woning aan het Middellandplein Huurprijs: € 1.500,- per maand (all-in) Beschikbaar: 14-01-2027 Huurtermijn: maximaal 12 maanden (shortstay) Staat: volledig gemeubileerd Wonen aan het Middellandplein betekent wonen op een levendig en karakteristiek plein, omringd door gezellige horecagelegenheden, winkels en goede voorzieningen. De buurt voelt levendig maar tegelijkertijd… Facebook Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
   },
   {
    "id": "pararius-7ab62404bd89",
@@ -6437,7 +6439,7 @@
    "first_seen": "2026-11-30T20:18:15+00:00",
    "last_seen": "2026-12-29T22:44:08+00:00",
    "active": false,
-   "missed": 4,
+   "missed": 5,
    "detail_checked": true,
    "detail_text": "Licht en Modern Appartement – Short Stay! Huurprijs: €1545,- per maand (all-in) beschikbaar per: 12-02-2026 Staat: Gemeubileerd Huurperiode: maximaal 12 maanden (Short Stay) capaciteit: maximaal 1 persoon Highlights: -Instapklaar appartement op toplocatie -Veel natuurlijk licht in de woonkamer -Slaapkamer met comfortabel tweepersoonsbed -Moderne keuken voorzien van combi-oven, koelkast en wasmachine… LinkedIn Dit veld is bedoeld voor validatiedoeleinden en moet niet worden gewijzigd. Naam * Email * Telefoonnummer Uw bericht CAPTCHA"
   },
@@ -6462,7 +6464,7 @@
    "first_seen": "2026-11-24T18:56:13+00:00",
    "last_seen": "2026-12-29T22:44:08+00:00",
    "active": false,
-   "missed": 4,
+   "missed": 5,
    "detail_checked": true,
    "detail_text": "Bekijk het actuele aanbod huurwoningen van makelaars aangesloten bij Vastgoed Nederland en vind snel een passende huurwoning. "
   },
@@ -6508,7 +6510,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-23T19:17:09+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6535,7 +6537,7 @@
    "first_seen": "2026-11-20T16:12:28+00:00",
    "last_seen": "2026-12-31T22:40:58+00:00",
    "active": true,
-   "missed": 0,
+   "missed": 1,
    "detail_checked": true,
    "detail_text": "Vest 7-D, Gouda: 84 m², 2 slaapkamers, huurprijs € 1.422 per maand. Huispedia Woningwaarde € 435.000 tot € 478.000. Inzicht in élke woning in Nederland",
    "lat": 52.009663,
@@ -6558,7 +6560,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6583,7 +6585,7 @@
    "segment": null,
    "area": "Zoetermeer",
    "first_seen": "2026-11-18T16:29:27+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6610,7 +6612,7 @@
    "first_seen": "2026-11-18T16:29:27+00:00",
    "last_seen": "2026-12-20T20:35:21+00:00",
    "active": false,
-   "missed": 21,
+   "missed": 22,
    "detail_checked": true,
    "detail_text": "Groenhovenweg 161, Gouda: 92 m², 2 slaapkamers, huurprijs € 1.500 per maand. Huispedia Woningwaarde € 369.000 tot € 409.000. Inzicht in élke woning in Nederland",
    "lat": 52.025302,
@@ -6660,7 +6662,7 @@
    "lng": 4.49083775,
    "area": "Zoetermeer",
    "first_seen": "2026-11-10T15:37:54+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6685,7 +6687,7 @@
    "lng": 4.4873082,
    "area": "Zoetermeer",
    "first_seen": "2026-11-04T22:38:53+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6708,7 +6710,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6733,7 +6735,7 @@
    "segment": null,
    "area": "Gouda",
    "first_seen": "2026-11-04T21:41:50+00:00",
-   "last_seen": "2026-12-31T22:40:58+00:00",
+   "last_seen": "2027-01-01T15:51:53+00:00",
    "active": true,
    "missed": 0,
    "detail_checked": true,
@@ -6761,7 +6763,7 @@
    "first_seen": "2026-11-04T21:41:50+00:00",
    "last_seen": "2026-12-23T14:56:19+00:00",
    "active": false,
-   "missed": 16,
+   "missed": 17,
    "lat": 52.009852,
    "lng": 4.703683
   },
